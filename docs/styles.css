@@ -396,6 +396,16 @@ p { margin: 0 0 14px; color: var(--muted); }
 .strip-free {
   border-block-start: 3px solid var(--free-ink);
 }
+.strip-link {
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 160ms var(--ease-out), transform 140ms var(--ease-out), box-shadow 160ms var(--ease-out);
+}
+.strip-link:hover {
+  border-color: var(--free-ink);
+  transform: translateY(-2px);
+  box-shadow: var(--frame-shadow);
+}
 
 .strip-featured {
   border-block-start: 3px solid var(--accent);
@@ -475,6 +485,35 @@ p { margin: 0 0 14px; color: var(--muted); }
 }
 .pill-free { background: var(--free-bg); color: var(--free-ink); }
 .pill-pro { background: var(--tint); color: var(--accent); }
+.pill-neutral { background: var(--pane); color: var(--ink); }
+
+/* Download Section */
+.download-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 22px;
+  align-items: stretch;
+}
+.download-card {
+  display: flex;
+  flex-direction: column;
+}
+.download-primary {
+  border-block-start: 4px solid var(--free-ink);
+  box-shadow: var(--frame-shadow);
+}
+.download-meta {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-block-end: 14px;
+}
+.download-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-block-start: 22px;
+}
 
 .boundary-summary {
   font-size: 15px;
@@ -656,6 +695,7 @@ p { margin: 0 0 14px; color: var(--muted); }
 @media (max-width: 1080px) {
   .hero-grid,
   .boundary-grid,
+  .download-grid,
   .workflow-panel,
   .sponsor-banner,
   .afdian-card {
