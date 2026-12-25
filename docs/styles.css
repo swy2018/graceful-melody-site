@@ -487,12 +487,13 @@ p { margin: 0 0 14px; color: var(--muted); }
 .pill-pro { background: var(--tint); color: var(--accent); }
 .pill-neutral { background: var(--pane); color: var(--ink); }
 
-/* Download Section */
+/* Dual-Platform Download Section (Windows & macOS) */
 .download-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 22px;
   align-items: stretch;
+  margin-block-end: 20px;
 }
 .download-card {
   display: flex;
@@ -501,6 +502,9 @@ p { margin: 0 0 14px; color: var(--muted); }
 .download-primary {
   border-block-start: 4px solid var(--free-ink);
   box-shadow: var(--frame-shadow);
+}
+.download-mac {
+  border-block-start: 4px solid var(--border-strong);
 }
 .download-meta {
   font-size: 14.5px;
@@ -512,8 +516,20 @@ p { margin: 0 0 14px; color: var(--muted); }
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  margin-block-start: 22px;
+  margin-block-start: auto;
+  padding-block-start: 22px;
 }
+.release-foot {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 24px;
+  align-items: center;
+}
+.release-foot p {
+  margin: 0;
+  font-size: 14.5px;
+}
+.release-foot strong { color: var(--ink); }
 
 .boundary-summary {
   font-size: 15px;
@@ -696,6 +712,7 @@ p { margin: 0 0 14px; color: var(--muted); }
   .hero-grid,
   .boundary-grid,
   .download-grid,
+  .release-foot,
   .workflow-panel,
   .sponsor-banner,
   .afdian-card {
