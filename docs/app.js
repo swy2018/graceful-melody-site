@@ -1,6 +1,6 @@
 const WORKFLOWS = {
   omr: {
-    image: "assets/screen-omr-split.png",
+    image: "assets/screen-omr-split.webp",
     zh: {
       title: "原稿双屏同步校对与小节置信度定位",
       description:
@@ -25,7 +25,7 @@ const WORKFLOWS = {
     },
   },
   split: {
-    image: "assets/screen-split-drawer.png",
+    image: "assets/screen-split-drawer.webp",
     zh: {
       title: "交响总谱分谱制作与职业乐团谱务台",
       description:
@@ -50,7 +50,7 @@ const WORKFLOWS = {
     },
   },
   engrave: {
-    image: "assets/screen-main.png",
+    image: "assets/screen-main.webp",
     zh: {
       title: "原生 60fps 精修画布与实时乐理校验",
       description:
@@ -75,7 +75,7 @@ const WORKFLOWS = {
     },
   },
   dark: {
-    image: "assets/screen-dark-alt.png",
+    image: "assets/screen-dark-alt.webp",
     zh: {
       title: "乐池暗色视觉模式与五线谱 / 简谱出版",
       description:
