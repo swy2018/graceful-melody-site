@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F4EE">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#181615">
+  <meta name="description" content="丝竹雅韵 Graceful Melody：面向专业交响乐团与指挥谱务的原生精修与 AI 识谱工作台。开源桌面壳层融合原生制谱核心与闭源旗舰 GracefulOMR Pro，已入驻爱发电。">
+  <title>丝竹雅韵 · Graceful Melody — 交响乐团专业精修与 AI 识谱工作台</title>
+  <link rel="icon" href="assets/graceful-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+
+  <header class="site-header" id="site-header">
+    <div class="shell header-inner" id="header-inner">
+      <a class="brand" href="#top" aria-label="丝竹雅韵 Graceful Melody 首页">
+        <img src="assets/graceful-icon.png" width="38" height="38" alt="">
+        <span class="brand-name">丝竹雅韵 <small>Graceful Melody</small></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          id="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+          data-zh="导航菜单"
+          data-en="Menu"
+        >导航菜单</button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="#workflows" data-zh="四大工作流" data-en="Workflows">四大工作流</a></li>
+          <li><a href="#architecture" data-zh="开源与 Pro" data-en="Open-Core &amp; Pro">开源与 Pro</a></li>
+          <li><a href="#pricing" data-zh="授权与爱发电" data-en="Licensing &amp; Afdian">授权与爱发电</a></li>
+          <li><a href="#faq" data-zh="常见问题" data-en="FAQ">常见问题</a></li>
+          <li>
+            <button type="button" id="language" class="lang-btn" aria-label="Switch language">EN</button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero shell" id="top">
+      <div class="hero-copy">
+        <p class="hero-kicker" data-zh="Urtext Light · Windows 原生 C++20 交响谱务工作台 · 已入驻爱发电" data-en="Urtext Light · Native C++20 Orchestral Score Studio · Official on Afdian">Urtext Light · Windows 原生 C++20 交响谱务工作台 · 已入驻爱发电</p>
+        <h1 data-zh="从纸质手稿，到音乐厅演出谱。" data-en="From paper manuscripts to concert-ready parts.">从纸质手稿，到音乐厅演出谱。</h1>
+        <p class="lead" data-zh="专为交响乐团指挥、演奏家与专业谱务打造的开源原生工作台。前端以 60fps 精修画布、总谱分谱拆合、首席弓法批量传递与简谱互转接管电子谱全流程；搭配自研旗舰 GracefulOMR Pro 识别复杂交响总谱、手写稿与手机拍照谱。" data-en="An open-source native studio built for symphony orchestras, conductors, and librarians. Edit at 60fps, split divisi parts with optimized page turns, propagate concertmaster bowings, and pair with proprietary GracefulOMR Pro for complex full scores and handwritten manuscripts.">专为交响乐团指挥、演奏家与专业谱务打造的开源原生工作台。前端以 60fps 精修画布、总谱分谱拆合、首席弓法批量传递与简谱互转接管电子谱全流程；搭配自研旗舰 GracefulOMR Pro 识别复杂交响总谱、手写稿与手机拍照谱。</p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#pricing">
+            <span data-zh="查看授权与爱发电" data-en="Licensing &amp; Afdian">查看授权与爱发电</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="button button-secondary" href="#workflows" data-zh="浏览实机工作流" data-en="Explore Workflows">浏览实机工作流</a>
+        </div>
+
+        <p class="afdian-inline" data-zh="官方认证声明：丝竹雅韵（Graceful Melody）已入驻爱发电（afdian.com），开源桌面端遵循 GNU GPL v3.0 协议，GracefulOMR Pro 提供 3 次免费试用与软件内自动激活。" data-en="Official Notice: Graceful Melody (丝竹雅韵) is officially listed on Afdian (afdian.com). Desktop app is GNU GPL v3.0; GracefulOMR Pro includes 3 free trials and automatic in-app activation.">官方认证声明：丝竹雅韵（Graceful Melody）<strong>已入驻爱发电（afdian.com）</strong>，开源桌面端遵循 GNU GPL v3.0 协议，GracefulOMR Pro 提供 3 次免费试用与软件内自动激活。</p>
+      </div>
+
+      <figure class="studio-frame hero-frame">
+        <a href="assets/screen-main.png" target="_blank" rel="noopener">
+          <img
+            src="assets/screen-main.png"
+            width="1920"
+            height="1044"
+            fetchpriority="high"
+            alt="丝竹雅韵 Graceful Melody Windows 原生 Urtext Light 实机精修工作台"
+            data-alt-zh="丝竹雅韵 Graceful Melody Windows 原生 Urtext Light 实机精修工作台"
+            data-alt-en="Real Graceful Melody Windows native Urtext Light score workspace"
+          >
+        </a>
+        <figcaption data-zh="Windows 原生 60fps 实机界面 · Urtext Light 暖象牙谱纸视觉体系，左侧直达精修、识谱、拆合、简谱与符号库，完整保留原生制谱编辑与即时撤销历史。" data-en="Real Windows native 60fps interface · Urtext Light warm score-paper shell uniting score editing, AI OMR, part splitting, Jianpu conversion, and symbol dictionary.">Windows 原生 60fps 实机界面 · Urtext Light 暖象牙谱纸视觉体系，左侧直达精修、识谱、拆合、简谱与符号库，完整保留原生制谱编辑与即时撤销历史。</figcaption>
+      </figure>
+    </section>
+
+    <section class="shell section-block" id="workflows" aria-labelledby="workflows-heading">
+      <div class="section-header">
+        <h2 id="workflows-heading" data-zh="电子谱精修与 AI 识谱，收进同一张谱台。" data-en="AI transcription and orchestral preparation on one desk.">电子谱精修与 AI 识谱，收进同一张谱台。</h2>
+        <p data-zh="先通过 OMR 识谱或直接导入现成 MusicXML / MSCZ 电子谱，随即在同一原生画布内完成总谱拆分、翻页优化、移调转调号、谱务校勘与弓法同步。" data-en="Start from scanned manuscripts via OMR or open existing MusicXML / MSCZ scores, then split parts, optimize page turns, transpose, diff errata, and propagate bowings in one native canvas.">先通过 OMR 识谱或直接导入现成 MusicXML / MSCZ 电子谱，随即在同一原生画布内完成总谱拆分、翻页优化、移调转调号、谱务校勘与弓法同步。</p>
+      </div>
+
+      <div class="tabs-shell">
+        <div class="workflow-tabs" role="tablist" aria-label="核心工作流预览">
+          <button type="button" role="tab" id="tab-omr" aria-selected="true" aria-controls="workflow-panel" data-feature="omr" data-zh="AI 乐谱识别与对照" data-en="AI OMR &amp; Compare">AI 乐谱识别与对照</button>
+          <button type="button" role="tab" id="tab-split" aria-selected="false" aria-controls="workflow-panel" tabindex="-1" data-feature="split" data-zh="总谱拆合与乐团谱务" data-en="Parts &amp; Librarian">总谱拆合与乐团谱务</button>
+          <button type="button" role="tab" id="tab-engrave" aria-selected="false" aria-controls="workflow-panel" tabindex="-1" data-feature="engrave" data-zh="原生 60fps 精修移调" data-en="60fps Engraving">原生 60fps 精修移调</button>
+          <button type="button" role="tab" id="tab-dark" aria-selected="false" aria-controls="workflow-panel" tabindex="-1" data-feature="dark" data-zh="乐池暗色与简谱互转" data-en="Pit Dark &amp; Jianpu">乐池暗色与简谱互转</button>
+        </div>
+      </div>
+
+      <div id="workflow-panel" role="tabpanel" aria-labelledby="tab-omr" class="workflow-panel">
+        <div class="surface-card workflow-copy">
+          <h3 id="workflow-title">原稿双屏对照与小节置信度热力图</h3>
+          <p id="workflow-description">识别 PDF、高分辨率扫描件与手机拍照谱后，自动打开原稿并排对照视图，按小节标出绿 / 黄 / 红三色置信度热力图，点击可疑小节直接跳转至对应谱面修订。</p>
+          <dl class="spec-ledger">
+            <div>
+              <dt data-zh="识谱引擎" data-en="Engines">识谱引擎</dt>
+              <dd id="workflow-engine">GracefulOMR Pro 旗舰闭源模型 + 内置开源 HOMR 基础引擎</dd>
+            </div>
+            <div>
+              <dt data-zh="适用谱源" data-en="Inputs">适用谱源</dt>
+              <dd id="workflow-input">交响总谱 PDF、铅笔标注分谱、复杂手写稿与拍照谱</dd>
+            </div>
+            <div>
+              <dt data-zh="校对工具" data-en="Review">校对工具</dt>
+              <dd id="workflow-review">原稿双屏同步翻页、小节红黄绿热力图、个人手写符号库</dd>
+            </div>
+            <div>
+              <dt data-zh="输出格式" data-en="Output">输出格式</dt>
+              <dd id="workflow-output">标准 MusicXML 4.0，直接进入原生画布精修与导出 PDF</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="studio-frame">
+          <a id="workflow-image-link" href="assets/screen-omr-split.png" target="_blank" rel="noopener">
+            <img
+              id="workflow-image"
+              src="assets/screen-omr-split.png"
+              width="1440"
+              height="810"
+              loading="lazy"
+              alt="丝竹雅韵原稿双屏对照与 OMR 校对实机界面"
+            >
+          </a>
+          <figcaption id="workflow-caption">Windows 实机界面 · OMR 原稿并排对照与小节置信度定位，点击图片可查看原图。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="shell section-block split-feature" id="architecture" aria-labelledby="arch-heading">
+      <div class="split-copy">
+        <h2 id="arch-heading" data-zh="开源桌面壳层 + 闭源旗舰识谱模型。" data-en="Open-source desktop shell. Proprietary flagship OMR.">开源桌面壳层 + 闭源旗舰识谱模型。</h2>
+        <p data-zh="丝竹雅韵采用清晰的 Open-Core 双轨架构：桌面端客户端完整遵循 GNU GPL v3.0 协议开源，内置免费的开源 HOMR 基础识谱以及全套交响乐团电子谱精修与谱务工具；自研闭源的 GracefulOMR Pro 通过独立进程 HTTP 协议接入，专为复杂总谱、手写稿与高难排练谱提供高精度识谱。" data-en="Graceful Melody follows a clean open-core split: the desktop application is open source under GNU GPL v3.0 with built-in free HOMR baseline OMR and the full orchestral librarian suite, while proprietary GracefulOMR Pro connects out-of-process over HTTP for complex full scores and manuscripts.">丝竹雅韵采用清晰的 Open-Core 双轨架构：桌面端客户端完整遵循 GNU GPL v3.0 协议开源，内置免费的开源 HOMR 基础识谱以及全套交响乐团电子谱精修与谱务工具；自研闭源的 GracefulOMR Pro 通过独立进程 HTTP 协议接入，专为复杂总谱、手写稿与高难排练谱提供高精度识谱。</p>
+        <ul class="fact-list">
+          <li data-zh="开源桌面端免费提供：60fps 原生制谱画布、总谱分谱拆合、智能翻页点与提示音符（Cue Notes）、首席弓法一键同步、Vi-de 删节、排练层剥离、总分谱勘误对比、简谱互转与 Rust 乐理校验。" data-en="Free in the open-source desktop app: 60fps engraving canvas, divisi part splitting, cue notes, concertmaster bowing propagation, Vi-de cuts, Urtext rehearsal layers, errata diff, Jianpu conversion, and Rust theory checks.">开源桌面端免费提供：60fps 原生制谱画布、总谱分谱拆合、智能翻页点与提示音符（Cue Notes）、首席弓法一键同步、Vi-de 删节、排练层剥离、总分谱勘误对比、简谱互转与 Rust 乐理校验。</li>
+          <li data-zh="闭源 GracefulOMR Pro 旗舰引擎：面向交响总谱、密集连音与手写稿深度训练，每位用户无需注册即可免费试用 3 次，识别失败不扣次数。" data-en="Proprietary GracefulOMR Pro flagship engine: trained for orchestral scores and manuscripts, with 3 free trials per device and automatic trial refund on any error.">闭源 GracefulOMR Pro 旗舰引擎：面向交响总谱、密集连音与手写稿深度训练，每位用户无需注册即可免费试用 3 次，识别失败不扣次数。</li>
+          <li data-zh="纯本地制谱编辑：除调用云端 GracefulOMR Pro 识谱与激活验证外，所有乐谱编辑、拆合、勘误与 PDF 导出均在本机离线完成。" data-en="Local-first editing: all score engraving, part splitting, errata diffing, and PDF export run locally on your machine.">纯本地制谱编辑：除调用云端 GracefulOMR Pro 识谱与激活验证外，所有乐谱编辑、拆合、勘误与 PDF 导出均在本机离线完成。</li>
+        </ul>
+      </div>
+
+      <figure class="studio-frame">
+        <a href="assets/screen-split-drawer.png" target="_blank" rel="noopener">
+          <img
+            src="assets/screen-split-drawer.png"
+            width="1440"
+            height="810"
+            loading="lazy"
+            alt="丝竹雅韵交响总谱拆合与专业乐团谱务台实机界面"
+            data-alt-zh="丝竹雅韵交响总谱拆合与专业乐团谱务台实机界面"
+            data-alt-en="Real Graceful Melody orchestral part splitting and librarian desk interface"
+          >
+        </a>
+        <figcaption data-zh="Windows 实机界面 · 总谱拆分、翻页点优化、批量导出分谱 PDF 与乐团谱务台。" data-en="Real Windows interface · Part splitting, page-turn optimization, batch PDF export, and orchestral librarian desk.">Windows 实机界面 · 总谱拆分、翻页点优化、批量导出分谱 PDF 与乐团谱务台。</figcaption>
+      </figure>
+    </section>
+
+    <section class="shell section-block" id="pricing" aria-labelledby="pricing-heading">
+      <div class="section-header">
+        <h2 id="pricing-heading" data-zh="GracefulOMR Pro 透明定价与爱发电入驻。" data-en="GracefulOMR Pro pricing &amp; Afdian availability.">GracefulOMR Pro 透明定价与爱发电入驻。</h2>
+        <p data-zh="每台设备默认提供 3 次 GracefulOMR Pro 免费体验；按需选购天卡、月卡或年卡密钥，每枚密钥支持绑定 2 台常用设备，首次激活时开始计时。" data-en="Every device starts with 3 free GracefulOMR Pro trials. Choose Day, Monthly, or Annual passes—each key binds up to 2 devices and begins its duration clock upon first activation.">每台设备默认提供 3 次 GracefulOMR Pro 免费体验；按需选购天卡、月卡或年卡密钥，每枚密钥支持绑定 2 台常用设备，首次激活时开始计时。</p>
+      </div>
+
+      <div class="pricing-grid">
+        <article class="surface-card plan-card">
+          <div class="plan-top">
+            <h3 data-zh="天卡 · 24 小时" data-en="Day Pass · 24h">天卡 · 24 小时</h3>
+            <p class="plan-price">¥28 <span class="usd">/ $4.99</span></p>
+          </div>
+          <p class="plan-desc" data-zh="适合单场音乐会应急赶谱、临时总谱电子化与高强度排练前冲刺。" data-en="Ideal for urgent concert prep, one-off manuscript digitization, and rehearsal sprints.">适合单场音乐会应急赶谱、临时总谱电子化与高强度排练前冲刺。</p>
+          <ul class="plan-points">
+            <li data-zh="24 小时不限次调用 GracefulOMR Pro" data-en="24-hour unlimited GracefulOMR Pro access">24 小时不限次调用 GracefulOMR Pro</li>
+            <li data-zh="支持绑定 2 台设备，付款后软件内自动激活" data-en="Up to 2 devices · automatic in-app activation">支持绑定 2 台设备，付款后软件内自动激活</li>
+          </ul>
+        </article>
+
+        <article class="surface-card plan-card plan-featured">
+          <div class="plan-top">
+            <h3 data-zh="月卡 · 30 天" data-en="Monthly Pass · 30 Days">月卡 · 30 天</h3>
+            <p class="plan-price">¥58 <span class="usd">/ $9.99</span></p>
+          </div>
+          <p class="plan-desc" data-zh="适合乐季排练周期内的指挥、演奏家、高校音乐系与独立编曲师。" data-en="Built for season rehearsals, conductors, soloists, conservatories, and arrangers.">适合乐季排练周期内的指挥、演奏家、高校音乐系与独立编曲师。</p>
+          <ul class="plan-points">
+            <li data-zh="30 天不限次调用 GracefulOMR Pro" data-en="30-day unlimited GracefulOMR Pro access">30 天不限次调用 GracefulOMR Pro</li>
+            <li data-zh="含原稿置信度热力图与多候选自动重排" data-en="Measure confidence heatmap &amp; Best-of-N reranking">含原稿置信度热力图与多候选自动重排</li>
+          </ul>
+        </article>
+
+        <article class="surface-card plan-card">
+          <div class="plan-top">
+            <h3 data-zh="年卡 · 365 天" data-en="Annual Pass · 365 Days">年卡 · 365 天</h3>
+            <p class="plan-price">¥598 <span class="usd">/ $99.99</span></p>
+          </div>
+          <p class="plan-desc" data-zh="面向职业交响乐团谱务组与高频制谱工作室，覆盖全年演出季。" data-en="Designed for professional symphony librarians and year-round engraving studios.">面向职业交响乐团谱务组与高频制谱工作室，覆盖全年演出季。</p>
+          <ul class="plan-points">
+            <li data-zh="365 天不限次调用 GracefulOMR Pro" data-en="365-day unlimited GracefulOMR Pro access">365 天不限次调用 GracefulOMR Pro</li>
+            <li data-zh="全年模型精度升级免费直享" data-en="Includes all model accuracy upgrades year-round">全年模型精度升级免费直享</li>
+          </ul>
+        </article>
+      </div>
+
+      <aside class="surface-card afdian-card" id="afdian" aria-labelledby="afdian-heading">
+        <div class="afdian-copy">
+          <h3 id="afdian-heading" data-zh="已入驻爱发电 · 支持支付宝与微信自动激活" data-en="Official Creator on Afdian · Automatic In-App Activation">已入驻爱发电 · 支持支付宝与微信自动激活</h3>
+          <p data-zh="丝竹雅韵（Graceful Melody）开发者已入驻爱发电（afdian.com）。用户可在软件内直接选择天卡、月卡或年卡，通过爱发电完成支付宝或微信赞助付款后，软件将在数秒内自动核单并激活 GracefulOMR Pro 授权，全程无需手动复制粘贴密钥。" data-en="The creator of Graceful Melody (丝竹雅韵) is officially listed on Afdian (afdian.com). Choose Day, Monthly, or Annual pass directly inside the app; after paying via Alipay or WeChat Pay on Afdian, your GracefulOMR Pro license activates automatically within seconds.">丝竹雅韵（Graceful Melody）开发者<strong>已入驻爱发电（afdian.com）</strong>。用户可在软件内直接选择天卡、月卡或年卡，通过爱发电完成支付宝或微信赞助付款后，软件将在数秒内自动核单并激活 GracefulOMR Pro 授权，全程无需手动复制粘贴密钥。</p>
+          <p class="status-note" data-zh="当前进度：Windows x64（Windows 10 / 11）正式版 v1.0 正在进行最终旗舰 OMR 模型训练与全功能实机验收，正式发布后将在此页同步公开安装包下载与 SHA-256 校验。" data-en="Release status: Windows x64 (Windows 10 / 11) v1.0 is currently in final flagship OMR training and end-to-end QA. Signed/verified downloads and SHA-256 checksums will appear here upon formal release.">当前进度：Windows x64（Windows 10 / 11）正式版 v1.0 正在进行最终旗舰 OMR 模型训练与全功能实机验收，正式发布后将在此页同步公开安装包下载与 SHA-256 校验。</p>
+        </div>
+        <div class="afdian-actions">
+          <a class="button button-primary" href="https://afdian.com" target="_blank" rel="noopener">
+            <span data-zh="前往爱发电支持我们" data-en="Visit Afdian">前往爱发电支持我们</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <span class="creator-tag" data-zh="官方认证：本项目已入驻爱发电" data-en="Verified: Official on Afdian">官方认证：本项目已入驻爱发电</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="shell section-block" id="faq" aria-labelledby="faq-heading">
+      <div class="section-header">
+        <h2 id="faq-heading" data-zh="常见问题" data-en="Frequently asked questions">常见问题</h2>
+        <p data-zh="关于开源协议、免费试用、付款自动激活与乐谱隐私的直接说明。" data-en="Straight answers on open-source licensing, free trials, automatic activation, and score privacy.">关于开源协议、免费试用、付款自动激活与乐谱隐私的直接说明。</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="surface-card faq-item" name="faq" open>
+          <summary data-zh="不购买 GracefulOMR Pro 可以免费使用丝竹雅韵吗？" data-en="Can I use Graceful Melody for free without GracefulOMR Pro?">不购买 GracefulOMR Pro 可以免费使用丝竹雅韵吗？</summary>
+          <p data-zh="可以。丝竹雅韵桌面端完全开源免费（GNU GPL v3.0），内置开源 HOMR 基础识谱引擎，且所有电子谱 60fps 精修、总谱分谱拆合、移调转调号、首席弓法传递、勘误对比、简谱互转与 PDF 导出功能均无限制免费使用；此外还赠送 3 次 GracefulOMR Pro 旗舰识谱免费体验。" data-en="Yes. The desktop app is free and open source under GNU GPL v3.0, including built-in HOMR open-source OMR and every electronic score editing, part-splitting, bowing propagation, errata diff, Jianpu, and PDF export tool—plus 3 free trials of GracefulOMR Pro.">可以。丝竹雅韵桌面端完全开源免费（GNU GPL v3.0），内置开源 HOMR 基础识谱引擎，且所有电子谱 60fps 精修、总谱分谱拆合、移调转调号、首席弓法传递、勘误对比、简谱互转与 PDF 导出功能均无限制免费使用；此外还赠送 3 次 GracefulOMR Pro 旗舰识谱免费体验。</p>
+        </details>
+
+        <details class="surface-card faq-item" name="faq">
+          <summary data-zh="在爱发电付款后需要手动复制激活码吗？" data-en="Do I need to copy-paste license keys after paying on Afdian?">在爱发电付款后需要手动复制激活码吗？</summary>
+          <p data-zh="不需要。在软件内点击购买后，手机扫码或浏览器完成付款，软件会自动与服务端核单并完成本机激活；同时界面会提供一键复制备用密钥按钮，方便你在自己的第 2 台电脑上激活使用。" data-en="No. After purchasing from inside the app and completing checkout on Afdian, the app automatically verifies payment and activates your license within seconds, while offering a one-click copy button if you want to activate a second device.">不需要。在软件内点击购买后，手机扫码或浏览器完成付款，软件会自动与服务端核单并完成本机激活；同时界面会提供一键复制备用密钥按钮，方便你在自己的第 2 台电脑上激活使用。</p>
+        </details>
+
+        <details class="surface-card faq-item" name="faq">
+          <summary data-zh="我的私人乐谱或未出版总谱会被保存吗？" data-en="Are my private or unpublished scores stored on any server?">我的私人乐谱或未出版总谱会被保存吗？</summary>
+          <p data-zh="所有电子谱编辑、拆合、勘误与本地 HOMR 识谱 100% 在本机离线运行，不会上传任何乐谱。使用云端 GracefulOMR Pro 识谱时，仅上传你指定的页码在临时目录完成推理并在请求结束后立即销毁，服务端不保留用户乐谱文件。" data-en="All score editing, splitting, errata diffing, and built-in HOMR OMR run 100% locally offline. When using cloud GracefulOMR Pro, only selected pages are processed in an ephemeral temp directory and immediately deleted after returning MusicXML.">所有电子谱编辑、拆合、勘误与本地 HOMR 识谱 100% 在本机离线运行，不会上传任何乐谱。使用云端 GracefulOMR Pro 识谱时，仅上传你指定的页码在临时目录完成推理并在请求结束后立即销毁，服务端不保留用户乐谱文件。</p>
+        </details>
+
+        <details class="surface-card faq-item" name="faq">
+          <summary data-zh="目前支持哪些操作系统？" data-en="Which operating systems are supported?">目前支持哪些操作系统？</summary>
+          <p data-zh="首个正式版重点面向 Windows 10 / 11（64 位 x64）提供完整原生安装包与 GPU/CPU 加速支持；macOS 等其他平台将在 v1.0 稳定后逐步规划。" data-en="The initial v1.0 release focuses on Windows 10 / 11 (64-bit x64) with a native installer; additional platforms will be planned after v1.0 stabilizes.">首个正式版重点面向 Windows 10 / 11（64 位 x64）提供完整原生安装包与 GPU/CPU 加速支持；macOS 等其他平台将在 v1.0 稳定后逐步规划。</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <a class="brand" href="#top">
+          <img src="assets/graceful-icon.png" width="32" height="32" alt="">
+          <span class="brand-name">丝竹雅韵 <small>Graceful Melody</small></span>
+        </a>
+        <p class="footer-tagline" data-zh="丝竹雅韵（Graceful Melody）官方网站 · 本项目已入驻爱发电（afdian.com）· 开源客户端遵循 GNU GPL v3.0 协议。" data-en="Official website of Graceful Melody (丝竹雅韵) · Officially listed on Afdian (afdian.com) · Open-source client under GNU GPL v3.0.">丝竹雅韵（Graceful Melody）官方网站 · 本项目<strong>已入驻爱发电（afdian.com）</strong>· 开源客户端遵循 GNU GPL v3.0 协议。</p>
+      </div>
+      <div class="footer-links">
+        <a href="#workflows" data-zh="四大工作流" data-en="Workflows">四大工作流</a>
+        <a href="#pricing" data-zh="授权与定价" data-en="Pricing">授权与定价</a>
+        <a href="https://afdian.com" target="_blank" rel="noopener" data-zh="爱发电主页" data-en="Afdian">爱发电主页</a>
+        <a href="https://github.com/swy2018" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
