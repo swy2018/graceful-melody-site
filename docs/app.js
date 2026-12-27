@@ -1,3 +1,4 @@
+(() => {
 const WORKFLOWS = {
   omr: {
     image: "assets/screen-omr-split.webp",
@@ -101,10 +102,28 @@ const WORKFLOWS = {
   },
 };
 
-let currentLang = "zh";
+function detectInitialLang() {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const q = (params.get("lang") || "").toLowerCase();
+    if (q === "zh" || q === "en") return q;
+  } catch {
+    // Ignore malformed query
+  }
+  try {
+    const saved = (localStorage.getItem("gm_site_lang") || "").toLowerCase();
+    if (saved === "zh" || saved === "en") return saved;
+  } catch {
+    // Storage unavailable (e.g. strict privacy mode)
+  }
+  const navLang = (navigator.language || "zh").toLowerCase();
+  return navLang.startsWith("zh") ? "zh" : "en";
+}
+
+let currentLang = detectInitialLang();
 let currentFeature = "omr";
 
-const langBtn = document.getElementById("language");
+const langOpts = Array.from(document.querySelectorAll("[data-set-lang]"));
 const header = document.getElementById("site-header");
 const headerInner = document.getElementById("header-inner");
 const siteMenu = document.getElementById("site-menu");
@@ -141,22 +160,48 @@ function renderWorkflow(key) {
   caption.textContent = copy.caption;
 }
 
-function applyLanguage(lang) {
-  currentLang = lang;
-  document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+function applyLanguage(lang, persist = false) {
+  currentLang = lang === "en" ? "en" : "zh";
+  document.documentElement.lang = currentLang === "zh" ? "zh-CN" : "en";
   document.title =
-    lang === "zh"
+    currentLang === "zh"
       ? "丝竹雅韵 · Graceful Melody — 交响乐团制谱谱务工作台 & GracefulOMR Pro"
       : "Graceful Melody — Orchestral Engraving & Library Studio & GracefulOMR Pro";
 
+  const metaDesc = document.querySelector('meta[name="description"]');
+  if (metaDesc) {
+    metaDesc.setAttribute(
+      "content",
+      currentLang === "zh"
+        ? "丝竹雅韵（Graceful Melody）是面向职业交响乐团指挥、谱务、演奏家及音乐从业者的开源桌面制谱与谱务工作台（GNU GPL v3.0）；GracefulOMR Pro 为独立授权的专有交响光学乐谱识别引擎。已入驻爱发电（afdian.com/a/swy2026）。"
+        : "Graceful Melody Studio is a free, open-source (GNU GPL v3.0) orchestral engraving and symphony librarian desktop workstation; GracefulOMR Pro is our independently licensed proprietary symphonic OMR engine."
+    );
+  }
+
   for (const el of document.querySelectorAll("[data-zh][data-en]")) {
-    el.textContent = el.dataset[lang];
+    el.textContent = el.dataset[currentLang];
   }
   for (const img of document.querySelectorAll("img[data-alt-zh][data-alt-en]")) {
-    img.alt = lang === "zh" ? img.dataset.altZh : img.dataset.altEn;
+    img.alt = currentLang === "zh" ? img.dataset.altZh : img.dataset.altEn;
   }
-  if (langBtn) {
-    langBtn.textContent = lang === "zh" ? "EN" : "中文";
+  for (const btn of langOpts) {
+    btn.setAttribute("aria-pressed", String(btn.dataset.setLang === currentLang));
+  }
+  if (persist) {
+    try {
+      localStorage.setItem("gm_site_lang", currentLang);
+    } catch {
+      // Ignore storage failures
+    }
+    try {
+      if (window.location.protocol === "http:" || window.location.protocol === "https:") {
+        const url = new URL(window.location.href);
+        url.searchParams.set("lang", currentLang);
+        window.history.replaceState(null, "", url.toString());
+      }
+    } catch {
+      // Ignore history API failures
+    }
   }
   renderWorkflow(currentFeature);
   syncNavLayout(true);
@@ -179,9 +224,9 @@ for (const tab of tabs) {
   });
 }
 
-if (langBtn) {
-  langBtn.addEventListener("click", () => {
-    applyLanguage(currentLang === "zh" ? "en" : "zh");
+for (const btn of langOpts) {
+  btn.addEventListener("click", () => {
+    applyLanguage(btn.dataset.setLang, true);
   });
 }
 
@@ -237,8 +282,7 @@ if ("ResizeObserver" in window && header) {
   ro.observe(header);
 }
 window.addEventListener("load", () => syncNavLayout(true));
-syncNavLayout(true);
-renderWorkflow(currentFeature);
+applyLanguage(currentLang, false);
 
 if (siteMenu) {
   for (const link of siteMenu.querySelectorAll("a")) {
@@ -257,3 +301,4 @@ if (siteMenu) {
     });
   }
 }
+})();

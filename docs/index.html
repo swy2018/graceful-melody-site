@@ -10,7 +10,7 @@
   <title>丝竹雅韵 · Graceful Melody — 交响乐团制谱谱务工作台 &amp; GracefulOMR Pro</title>
   <link rel="icon" href="assets/graceful-icon.png">
   <link rel="stylesheet" href="styles.css">
-  <script type="module" src="app.js"></script>
+  <script defer src="app.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#content" data-zh="跳至正文" data-en="Skip to content">跳至正文</a>
@@ -19,10 +19,23 @@
     <div class="shell header-inner" id="header-inner">
       <a class="brand" href="#top" aria-label="丝竹雅韵 Graceful Melody">
         <img src="assets/graceful-icon.png" width="38" height="38" alt="">
-        <span class="brand-name">丝竹雅韵 <small>· Graceful Melody</small></span>
+        <span class="brand-name"><span data-zh="丝竹雅韵" data-en="Graceful Melody">丝竹雅韵</span> <small data-zh="· Graceful Melody" data-en="· 丝竹雅韵">· Graceful Melody</small></span>
       </a>
 
       <nav class="site-nav" aria-label="Primary">
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="#download" data-zh="免费下载" data-en="Download">免费下载</a></li>
+          <li><a href="#free-vs-pro" data-zh="产品架构" data-en="Architecture">产品架构</a></li>
+          <li><a href="#workflows" data-zh="谱务与制谱流程" data-en="Workflows">谱务与制谱流程</a></li>
+          <li><a href="#pricing" data-zh="OMR Pro 授权" data-en="OMR Pro Licensing">OMR Pro 授权</a></li>
+          <li><a href="#faq" data-zh="使用说明" data-en="FAQ">使用说明</a></li>
+        </ul>
+
+        <div class="lang-switch" id="language" role="group" aria-label="Language / 语言切换">
+          <button type="button" class="lang-opt" data-set-lang="zh" aria-pressed="true">中文</button>
+          <button type="button" class="lang-opt" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+
         <button
           class="menu-button"
           id="menu-button"
@@ -33,17 +46,6 @@
           data-zh="菜单"
           data-en="Menu"
         >菜单</button>
-
-        <ul id="site-menu" class="site-menu" popover="auto">
-          <li><a href="#download" data-zh="免费下载" data-en="Download">免费下载</a></li>
-          <li><a href="#free-vs-pro" data-zh="产品架构" data-en="Architecture">产品架构</a></li>
-          <li><a href="#workflows" data-zh="谱务与制谱流程" data-en="Workflows">谱务与制谱流程</a></li>
-          <li><a href="#pricing" data-zh="OMR Pro 授权" data-en="OMR Pro Licensing">OMR Pro 授权</a></li>
-          <li><a href="#faq" data-zh="使用说明" data-en="FAQ">使用说明</a></li>
-          <li>
-            <button type="button" id="language" class="lang-btn" aria-label="Switch language">EN</button>
-          </li>
-        </ul>
       </nav>
     </div>
   </header>
@@ -128,11 +130,11 @@
             <p class="boundary-summary" data-zh="面向已有 MusicXML / MSCZ 电子谱的交响乐团、室内乐团及音乐从业者，全部制谱编辑、分谱制作、谱务协作与出版导出能力均永久免费开放。" data-en="For symphony orchestras, chamber ensembles, and musicians working with MusicXML / MSCZ scores. All engraving, part preparation, librarian, and publishing capabilities are permanently free.">面向已有 MusicXML / MSCZ 电子谱的交响乐团、室内乐团及音乐从业者，全部制谱编辑、分谱制作、谱务协作与出版导出能力均永久免费开放。</p>
           </div>
           <ul class="detail-list">
-            <li data-zh="原生 60fps 精修画布：深度整合开源制谱内核，支持精细音符与表情记号录入、选区级谱号转换、八度移位、移调乐器转调号、原调/移调谱即时切换及完整事务撤销。" data-en="Native 60fps engraving canvas: note and articulation entry, selection-aware clef &amp; octave conversion, key-preserving transposition, concert/transposed switching, and transactional undo."><strong>原生 60fps 精修画布</strong>：深度整合开源制谱内核，支持精细音符与表情记号录入、选区级谱号转换、八度移位、移调乐器转调号、原调/移调谱即时切换及完整事务撤销。</li>
-            <li data-zh="交响分谱制作与出版排页：总谱一键拆分各声部分谱与弦乐 Divisi 分部，自动规划双面演出安全翻页点、在长休止后插入提示音符（Cue Notes），支持批量导出分谱 PDF 与 MSCZ。" data-en="Orchestral part extraction &amp; layout: one-click part and divisi splitting, duplex-safe page-turn planning, automatic cue notes after extended rests, and batch PDF / MSCZ export."><strong>交响分谱制作与出版排页</strong>：总谱一键拆分各声部分谱与弦乐 Divisi 分部，自动规划双面演出安全翻页点、在长休止后插入提示音符（Cue Notes），支持批量导出分谱 PDF 与 MSCZ。</li>
-            <li data-zh="乐团谱务协作台：弦乐首席弓法、指法与连线跨声部一键传递；支持保留原小节号的 Vi-de 演出删节；支持排练批注层与干净 Urtext 净谱一键切换，并生成总分谱三级勘误对照清单。" data-en="Orchestra librarian desk: concertmaster bowing/slur propagation across string sections, bar-number-preserving Vi-de cuts, rehearsal-layer stripping to clean Urtext, and structured score-vs-parts errata diffs."><strong>乐团谱务协作台</strong>：弦乐首席弓法、指法与连线跨声部一键传递；支持保留原小节号的 Vi-de 演出删节；支持排练批注层与干净 Urtext 净谱一键切换，并生成总分谱三级勘误对照清单。</li>
-            <li data-zh="简谱互转与乐理校验：内置五线谱与数字简谱双向转换、A4 出版级简谱 PDF 排版、个人常用记号字典，以及基于 Rust 的毫秒级拍号与声部时值校验。" data-en="Jianpu publishing &amp; theory verification: bidirectional Staff ↔ Jianpu conversion with A4 print PDF output, custom symbol library, and millisecond Rust meter/duration checks."><strong>简谱互转与乐理校验</strong>：内置五线谱与数字简谱双向转换、A4 出版级简谱 PDF 排版、个人常用记号字典，以及基于 Rust 的毫秒级拍号与声部时值校验。</li>
-            <li data-zh="内置本地开源基础识谱（HOMR）：完全离线运行，适用于印刷清晰的常规单声部短谱基础转换。" data-en="Built-in open-source baseline OMR (HOMR): runs offline locally for clean, standard single-staff printed excerpts."><strong>内置本地开源基础识谱（HOMR）</strong>：完全离线运行，适用于印刷清晰的常规单声部短谱基础转换。</li>
+            <li><strong data-zh="原生 60fps 精修画布" data-en="Native 60fps engraving canvas">原生 60fps 精修画布</strong><span data-zh="：深度整合开源制谱内核，支持精细音符与表情记号录入、选区级谱号转换、八度移位、移调乐器转调号、原调/移调谱即时切换及完整事务撤销。" data-en=": note and articulation entry, selection-aware clef &amp; octave conversion, key-preserving transposition, concert/transposed switching, and transactional undo.">：深度整合开源制谱内核，支持精细音符与表情记号录入、选区级谱号转换、八度移位、移调乐器转调号、原调/移调谱即时切换及完整事务撤销。</span></li>
+            <li><strong data-zh="交响分谱制作与出版排页" data-en="Orchestral part extraction &amp; layout">交响分谱制作与出版排页</strong><span data-zh="：总谱一键拆分各声部分谱与弦乐 Divisi 分部，自动规划双面演出安全翻页点、在长休止后插入提示音符（Cue Notes），支持批量导出分谱 PDF 与 MSCZ。" data-en=": one-click part and divisi splitting, duplex-safe page-turn planning, automatic cue notes after extended rests, and batch PDF / MSCZ export.">：总谱一键拆分各声部分谱与弦乐 Divisi 分部，自动规划双面演出安全翻页点、在长休止后插入提示音符（Cue Notes），支持批量导出分谱 PDF 与 MSCZ。</span></li>
+            <li><strong data-zh="乐团谱务协作台" data-en="Orchestra librarian desk">乐团谱务协作台</strong><span data-zh="：弦乐首席弓法、指法与连线跨声部一键传递；支持保留原小节号的 Vi-de 演出删节；支持排练批注层与干净 Urtext 净谱一键切换，并生成总分谱三级勘误对照清单。" data-en=": concertmaster bowing/slur propagation across string sections, bar-number-preserving Vi-de cuts, rehearsal-layer stripping to clean Urtext, and structured score-vs-parts errata diffs.">：弦乐首席弓法、指法与连线跨声部一键传递；支持保留原小节号的 Vi-de 演出删节；支持排练批注层与干净 Urtext 净谱一键切换，并生成总分谱三级勘误对照清单。</span></li>
+            <li><strong data-zh="简谱互转与乐理校验" data-en="Jianpu publishing &amp; theory verification">简谱互转与乐理校验</strong><span data-zh="：内置五线谱与数字简谱双向转换、A4 出版级简谱 PDF 排版、个人常用记号字典，以及基于 Rust 的毫秒级拍号与声部时值校验。" data-en=": bidirectional Staff ↔ Jianpu conversion with A4 print PDF output, custom symbol library, and millisecond Rust meter/duration checks.">：内置五线谱与数字简谱双向转换、A4 出版级简谱 PDF 排版、个人常用记号字典，以及基于 Rust 的毫秒级拍号与声部时值校验。</span></li>
+            <li><strong data-zh="内置本地开源基础识谱（HOMR）" data-en="Built-in open-source baseline OMR (HOMR)">内置本地开源基础识谱（HOMR）</strong><span data-zh="：完全离线运行，适用于印刷清晰的常规单声部短谱基础转换。" data-en=": runs offline locally for clean, standard single-staff printed excerpts.">：完全离线运行，适用于印刷清晰的常规单声部短谱基础转换。</span></li>
           </ul>
         </article>
 
@@ -143,11 +145,11 @@
             <p class="boundary-summary" data-zh="面向职业谱务与演出筹备的高精度乐谱数字化引擎，通过独立协议与丝竹雅韵无缝衔接，专注攻克复杂纸质总谱、历史印本与手写稿的电子化难题。" data-en="A high-precision digitization engine engineered for professional music libraries and concert preparation, integrating seamlessly with Graceful Melody Studio to transcribe complex scores, archival prints, and manuscripts.">面向职业谱务与演出筹备的高精度乐谱数字化引擎，通过独立协议与丝竹雅韵无缝衔接，专注攻克复杂纸质总谱、历史印本与手写稿的电子化难题。</p>
           </div>
           <ul class="detail-list">
-            <li data-zh="交响总谱与手写乐谱专项训练：面向多声部管弦大谱表、复杂连音与交叉声部、密集装饰音、铅笔弓法批注及作曲家/抄谱员手写稿深度优化，大幅降低人工录谱成本。" data-en="Trained for symphonic repertoire &amp; manuscripts: handles dense multi-staff orchestral scores, cross-staff beaming, complex tuplets, pencil bowings, and handwritten copyist manuscripts."><strong>交响总谱与手写乐谱专项训练</strong>：面向多声部管弦大谱表、复杂连音与交叉声部、密集装饰音、铅笔弓法批注及作曲家/抄谱员手写稿深度优化，大幅降低人工录谱成本。</li>
-            <li data-zh="馆藏旧印本与现场拍摄稳健还原：针对百年旧版扫描件的纸张透印、油印淡化，以及排练厅现场拍摄的光影不均、纸页弧度与透视畸变进行专项增强。" data-en="Resilient to archival prints &amp; rehearsal photos: engineered for bleed-through, faded lithography, curved pages, shadows, and perspective skew from mobile captures."><strong>馆藏旧印本与现场拍摄稳健还原</strong>：针对百年旧版扫描件的纸张透印、油印淡化，以及排练厅现场拍摄的光影不均、纸页弧度与透视畸变进行专项增强。</li>
-            <li data-zh="乐理自洽多候选择优（RLVR Best-of-N）：在引擎内部对多组候选识别结果执行小节时值、拍号与结构合法性验证，择优输出可直接编排的规范 MusicXML 4.0。" data-en="Music-theory RLVR Best-of-N reranking: validates meter totals and structural syntax across candidate transcriptions before returning clean MusicXML 4.0."><strong>乐理自洽多候选择优（RLVR Best-of-N）</strong>：在引擎内部对多组候选识别结果执行小节时值、拍号与结构合法性验证，择优输出可直接编排的规范 MusicXML 4.0。</li>
-            <li data-zh="小节级置信度标注与原稿联动：输出结果附带逐小节绿 / 黄 / 红置信度评估，直接联动桌面端原稿双屏对照视图，让谱务校对聚焦于少数存疑小节。" data-en="Measure-level confidence telemetry: pairs green/yellow/red measure scoring directly with the studio's side-by-side scan view so proofreading focuses solely on flagged bars."><strong>小节级置信度标注与原稿联动</strong>：输出结果附带逐小节绿 / 黄 / 红置信度评估，直接联动桌面端原稿双屏对照视图，让谱务校对聚焦于少数存疑小节。</li>
-            <li data-zh="灵活按需授权与零留存隐私：支持按音乐会周期、乐季或全年选购激活码，于桌面端输入激活；服务端仅在临时内存中处理选定页码，任务完成即销毁，保障未出版乐谱安全。" data-en="Flexible licensing &amp; zero-retention privacy: purchase Day, Monthly, or Annual activation keys as needed and activate inside the studio; pages are processed ephemerally and discarded immediately to protect unpublished repertoire."><strong>灵活按需授权与零留存隐私</strong>：支持按音乐会周期、乐季或全年选购激活码，于桌面端输入激活；服务端仅在临时内存中处理选定页码，任务完成即销毁，保障未出版乐谱安全。</li>
+            <li><strong data-zh="交响总谱与手写乐谱专项训练" data-en="Trained for symphonic repertoire &amp; manuscripts">交响总谱与手写乐谱专项训练</strong><span data-zh="：面向多声部管弦大谱表、复杂连音与交叉声部、密集装饰音、铅笔弓法批注及作曲家/抄谱员手写稿深度优化，大幅降低人工录谱成本。" data-en=": handles dense multi-staff orchestral scores, cross-staff beaming, complex tuplets, pencil bowings, and handwritten copyist manuscripts.">：面向多声部管弦大谱表、复杂连音与交叉声部、密集装饰音、铅笔弓法批注及作曲家/抄谱员手写稿深度优化，大幅降低人工录谱成本。</span></li>
+            <li><strong data-zh="馆藏旧印本与现场拍摄稳健还原" data-en="Resilient to archival prints &amp; rehearsal photos">馆藏旧印本与现场拍摄稳健还原</strong><span data-zh="：针对百年旧版扫描件的纸张透印、油印淡化，以及排练厅现场拍摄的光影不均、纸页弧度与透视畸变进行专项增强。" data-en=": engineered for bleed-through, faded lithography, curved pages, shadows, and perspective skew from mobile captures.">：针对百年旧版扫描件的纸张透印、油印淡化，以及排练厅现场拍摄的光影不均、纸页弧度与透视畸变进行专项增强。</span></li>
+            <li><strong data-zh="乐理自洽多候选择优（RLVR Best-of-N）" data-en="Music-theory RLVR Best-of-N reranking">乐理自洽多候选择优（RLVR Best-of-N）</strong><span data-zh="：在引擎内部对多组候选识别结果执行小节时值、拍号与结构合法性验证，择优输出可直接编排的规范 MusicXML 4.0。" data-en=": validates meter totals and structural syntax across candidate transcriptions before returning clean MusicXML 4.0.">：在引擎内部对多组候选识别结果执行小节时值、拍号与结构合法性验证，择优输出可直接编排的规范 MusicXML 4.0。</span></li>
+            <li><strong data-zh="小节级置信度标注与原稿联动" data-en="Measure-level confidence telemetry">小节级置信度标注与原稿联动</strong><span data-zh="：输出结果附带逐小节绿 / 黄 / 红置信度评估，直接联动桌面端原稿双屏对照视图，让谱务校对聚焦于少数存疑小节。" data-en=": pairs green/yellow/red measure scoring directly with the studio's side-by-side scan view so proofreading focuses solely on flagged bars.">：输出结果附带逐小节绿 / 黄 / 红置信度评估，直接联动桌面端原稿双屏对照视图，让谱务校对聚焦于少数存疑小节。</span></li>
+            <li><strong data-zh="灵活按需授权与零留存隐私" data-en="Flexible licensing &amp; zero-retention privacy">灵活按需授权与零留存隐私</strong><span data-zh="：支持按音乐会周期、乐季或全年选购激活码，于桌面端输入激活；服务端仅在临时内存中处理选定页码，任务完成即销毁，保障未出版乐谱安全。" data-en=": purchase Day, Monthly, or Annual activation keys as needed and activate inside the studio; pages are processed ephemerally and discarded immediately to protect unpublished repertoire.">：支持按音乐会周期、乐季或全年选购激活码，于桌面端输入激活；服务端仅在临时内存中处理选定页码，任务完成即销毁，保障未出版乐谱安全。</span></li>
           </ul>
         </article>
       </div>
@@ -381,7 +383,7 @@
       <div>
         <a class="brand" href="#top">
           <img src="assets/graceful-icon.png" width="32" height="32" alt="">
-          <span class="brand-name">丝竹雅韵 <small>· Graceful Melody</small></span>
+          <span class="brand-name"><span data-zh="丝竹雅韵" data-en="Graceful Melody">丝竹雅韵</span> <small data-zh="· Graceful Melody" data-en="· 丝竹雅韵">· Graceful Melody</small></span>
         </a>
         <p class="footer-tagline"><span data-zh="丝竹雅韵（Graceful Melody）官方网站 · GNU GPL v3.0 开源交响制谱工作台 × GracefulOMR Pro 专有识别引擎 · 本项目" data-en="Official website of Graceful Melody · GNU GPL v3.0 open-source orchestral studio × GracefulOMR Pro engine · ">丝竹雅韵（Graceful Melody）官方网站 · GNU GPL v3.0 开源交响制谱工作台 × GracefulOMR Pro 专有识别引擎 · 本项目</span><strong><span data-zh="已入驻爱发电（" data-en="Officially on Afdian (">已入驻爱发电（</span><a href="https://afdian.com/a/swy2026" target="_blank" rel="noopener">afdian.com/a/swy2026</a><span data-zh="）" data-en=")">）</span></strong><span data-zh="。" data-en=".">。</span></p>
       </div>
