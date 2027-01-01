@@ -182,6 +182,16 @@
       footerP2: "名称“丝竹雅韵”源自《燕云十六声》（Where Winds Meet）中的乐谱演奏与曲谱雅集玩法。",
       footerRel: "版本发布",
       footerAfdian: "爱发电授权",
+      faqTitle: "常见问题",
+      faqLead: "关于开源协议、OMR 乐谱识别边界、跨平台支持与未出版乐谱隐私保护的简明说明。",
+      faqQ1: "丝竹雅韵（Graceful Melody）是免费的吗？",
+      faqA1: "桌面谱务工作站遵循 GNU GPL v3.0 协议永久免费开源，包含融合 MuseScore 4.7.8 制谱核心、交响乐团谱务台、五线谱 ↔ 简谱互转、Rust 校验与内置离线 HOMR 基础识谱。可选的云端 GracefulOMR Pro 引擎每台设备附赠 3 次免费试识。",
+      faqQ2: "它与 HOMR、Audiveris 等其他 OMR 乐谱识别软件有什么区别？",
+      faqA2: "GracefulOMR Pro 在 5 项标准与实战基准上综合领先开源基线：D3 古典印谱达 97.41%（较 HOMR +5.49%），未见手写与多行总谱达基线 4.57 倍，莫扎特 K.155 馆藏倾斜四重奏实现 256/256 音符全对，非乐谱负样本 4/4 零误识。",
+      faqQ3: "支持哪些系统与乐谱输入输出格式？",
+      faqA3: "同时提供 Windows x64（.exe）与 macOS Apple Silicon（.dmg）自包含安装包，无需另装 MuseScore 或 Python。支持 PDF、PNG、JPG、.mscz、.musicxml、.mxl 输入，导出标准 MusicXML、.mscz、双面分谱册 PDF 与 A4 矢量简谱 PDF。",
+      faqQ4: "上传乐谱到 GracefulOMR Pro 云端识别会泄密吗？",
+      faqA4: "不会。云端仅处理用户主动勾选的页面，返回 MusicXML 后立即销毁内存与临时图像，绝不存储任何未出版乐谱，也不用于模型训练。常规制谱、谱务排版与离线 HOMR 识谱均在本地完成。",
       colLabels: {
         2: "GracefulOMR Pro (8B)",
         3: "内置离线 HOMR",
@@ -371,6 +381,16 @@
       footerP2: "The Chinese name “丝竹雅韵” originates from the music performance and score collection feature in Where Winds Meet (《燕云十六声》).",
       footerRel: "Releases",
       footerAfdian: "Afdian Licensing",
+      faqTitle: "Frequently Asked Questions",
+      faqLead: "Clear answers on licensing, OMR accuracy scope, cross-platform builds, and zero-retention score privacy.",
+      faqQ1: "Is Graceful Melody free to use?",
+      faqA1: "Yes. The desktop orchestral workstation is permanently free and open source under GNU GPL v3.0, including MuseScore 4.7.8 engraving, the full orchestral librarian suite, Staff ↔ Jianpu conversion, ~2 ms Rust validation, and built-in offline HOMR. Every device also receives 3 complimentary GracefulOMR Pro cloud trials.",
+      faqQ2: "How does GracefulOMR Pro compare to HOMR and Audiveris?",
+      faqA2: "Across 5 disjoint benchmarks, GracefulOMR Pro leads open-source baselines: 97.41% strict F1 on D3 classical prints (+5.49% vs. HOMR), 4.57× on unseen handwritten & multi-staff systems, 256/256 exact notes on the coffee-stained Mozart K. 155 quartet scan, and 4/4 zero false notes on non-music controls.",
+      faqQ3: "Which platforms and file formats are supported?",
+      faqA3: "Self-contained installers are provided for Windows x64 (.exe) and macOS Apple Silicon (.dmg) with no separate MuseScore or Python setup. Inputs include PDF, PNG, JPG, .mscz, .musicxml, and .mxl; outputs include MusicXML, .mscz, duplex orchestral part PDFs, and A4 vector Jianpu PDFs.",
+      faqQ4: "Are unpublished orchestral scores stored on the cloud?",
+      faqA4: "No. Only user-selected pages are transmitted for GracefulOMR Pro recognition, and all images and buffers are purged immediately after returning MusicXML — never stored or used for training. Engraving, librarian tasks, and offline HOMR run 100% locally.",
       colLabels: {
         2: "GracefulOMR Pro (8B)",
         3: "Offline HOMR",
@@ -381,7 +401,8 @@
     },
   };
 
-  let currentLang = "zh";
+  const ASSET_BASE = document.documentElement.dataset.assetBase || "assets/";
+  let currentLang = document.documentElement.dataset.staticLang === "en" ? "en" : "zh";
   let currentProofEngine = "pro";
 
   const stage = document.getElementById("compareStage");
@@ -410,8 +431,8 @@
     if (rawImg) rawImg.alt = dict.altRaw;
     if (afterImg) {
       afterImg.src = isHomr
-        ? (currentLang === "en" ? "assets/hero-mozart-homr-en.webp" : "assets/hero-mozart-homr.webp")
-        : "assets/hero-mozart-pro.webp";
+        ? (currentLang === "en" ? `${ASSET_BASE}hero-mozart-homr-en.webp` : `${ASSET_BASE}hero-mozart-homr.webp`)
+        : `${ASSET_BASE}hero-mozart-pro.webp`;
       afterImg.alt = isHomr ? dict.altHomr : dict.altPro;
     }
     if (btnPro) btnPro.setAttribute("aria-pressed", String(!isHomr));
@@ -547,17 +568,23 @@
   }
 
   langButtons.forEach((btn) => {
-    btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
+    btn.addEventListener("click", (e) => {
+      if (btn.tagName === "A") return; // Let static / <-> /en/ navigation work natively for SEO & clean URLs
+      e.preventDefault();
+      applyLanguage(btn.dataset.lang);
+    });
   });
 
+  const staticLang = document.documentElement.dataset.staticLang;
   const params = new URLSearchParams(window.location.search);
   const urlLang = params.get("lang");
-  let initialLang = "zh";
-  try {
-    const saved = localStorage.getItem("gm_site_lang");
-    if (saved === "en" || saved === "zh") initialLang = saved;
-  } catch (_) {}
-  if (urlLang === "en" || urlLang === "zh") initialLang = urlLang;
-  applyLanguage(initialLang);
+  if (staticLang === "en") {
+    applyLanguage("en");
+  } else if (urlLang === "en" && !window.location.pathname.endsWith("/en/")) {
+    // Keep ?lang=en links working cleanly while serving static English content when crawled
+    applyLanguage("en");
+  } else {
+    applyLanguage("zh");
+  }
   setSplit(50);
 })();

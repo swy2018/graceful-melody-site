@@ -1,12 +1,114 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-asset-base="assets/">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>丝竹雅韵 · Graceful Melody v1.0.0-beta1 — 专业交响乐团谱务工作站与光学乐谱识别引擎</title>
-  <meta name="description" id="metaDesc" content="丝竹雅韵 Graceful Melody v1.0.0-beta1：面向交响乐团、音乐学院与专业制谱机构的一体化桌面谱务工作站与光学乐谱识别引擎。原生融合 MuseScore 4.7.8 与 Rust 乐理校验，支持 Windows x64 与 macOS Apple Silicon，内置 10 国音乐学院术语界面。">
+  <title>丝竹雅韵 Graceful Melody — 专业交响乐团谱务工作站与光学乐谱识别（OMR）引擎</title>
+  <meta name="description" id="metaDesc" content="丝竹雅韵（Graceful Melody）v1.0.0-beta1：免费开源的专业交响乐团谱务工作站与高精度光学乐谱识别（OMR）引擎。原生融合 MuseScore 4.7.8 与毫秒级 Rust 乐理校验，支持 PDF/扫描/手写乐谱转 MusicXML、分谱制作、五线谱转简谱，兼容 Windows x64 与 macOS Apple Silicon。">
+  <meta name="keywords" content="丝竹雅韵,Graceful Melody,谱务软件,交响乐团谱务,光学乐谱识别,OMR,乐谱识别,五线谱识别,手写乐谱识别,五线谱转简谱,PDF转MusicXML,MuseScore,分谱制作,制谱软件,苏晚颜软件工作室">
+  <meta name="author" content="Wanyan Su (苏晚颜软件工作室)">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://swy2018.github.io/graceful-melody-site/">
+  <link rel="alternate" hreflang="zh-CN" href="https://swy2018.github.io/graceful-melody-site/">
+  <link rel="alternate" hreflang="en" href="https://swy2018.github.io/graceful-melody-site/en/">
+  <link rel="alternate" hreflang="x-default" href="https://swy2018.github.io/graceful-melody-site/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="丝竹雅韵 · Graceful Melody">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="丝竹雅韵 Graceful Melody — 专业交响乐团谱务工作站与光学乐谱识别引擎">
+  <meta property="og:description" content="原生融合 MuseScore 4.7.8 与 Rust 校验的开源谱务工作站，搭载 5 项基准领先的 GracefulOMR Pro 识别引擎，支持 Win/macOS 与 10 国音乐学院术语。">
+  <meta property="og:url" content="https://swy2018.github.io/graceful-melody-site/">
+  <meta property="og:image" content="https://swy2018.github.io/graceful-melody-site/assets/og-zh.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="丝竹雅韵 Graceful Melody — 莫扎特 K.155 四声部馆藏扫谱 256/256 音符全对实测">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="丝竹雅韵 Graceful Melody — 专业谱务工作站与 OMR 乐谱识别引擎">
+  <meta name="twitter:description" content="GPL v3.0 开源桌面谱务工作站 + 5 项基准领先 OMR 引擎，支持 PDF/扫谱转 MusicXML、分谱排版与五线谱↔简谱互转。">
+  <meta name="twitter:image" content="https://swy2018.github.io/graceful-melody-site/assets/og-zh.jpg">
   <link rel="icon" type="image/png" href="assets/graceful-icon.png">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "苏晚颜软件工作室 · Wanyan Su Software Studio",
+        "url": "https://swy2018.github.io/graceful-melody-site/",
+        "logo": "https://swy2018.github.io/graceful-melody-site/assets/graceful-icon.png",
+        "sameAs": [
+          "https://github.com/swy2018/graceful-melody",
+          "https://afdian.com/a/swy2026"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "丝竹雅韵 · Graceful Melody",
+        "alternateName": ["Graceful Melody", "丝竹雅韵"],
+        "applicationCategory": "MultimediaApplication",
+        "applicationSubCategory": "Music Notation & Optical Music Recognition (OMR)",
+        "operatingSystem": "Windows 10, Windows 11 (x64), macOS (Apple Silicon arm64)",
+        "softwareVersion": "1.0.0-beta1",
+        "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+        "isAccessibleForFree": true,
+        "inLanguage": ["zh-CN", "zh-TW", "en", "ja", "ko", "fr", "de", "it", "es", "ru"],
+        "url": "https://swy2018.github.io/graceful-melody-site/",
+        "downloadUrl": "https://github.com/swy2018/graceful-melody/releases/tag/v1.0.0-beta1",
+        "codeRepository": "https://github.com/swy2018/graceful-melody",
+        "screenshot": "https://swy2018.github.io/graceful-melody-site/assets/og-zh.jpg",
+        "description": "面向交响乐团、音乐学院与专业制谱机构的一体化桌面谱务工作站与光学乐谱识别（OMR）引擎，融合 MuseScore 4.7.8、Rust 毫秒级校验、分谱出版与五线谱/简谱互转。",
+        "author": {
+          "@type": "Person",
+          "name": "Wanyan Su"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "CNY"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "丝竹雅韵（Graceful Melody）是免费的吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "桌面谱务工作站遵循 GNU GPL v3.0 协议永久免费开源，包含融合 MuseScore 4.7.8 制谱核心、交响乐团谱务台、五线谱↔简谱互转、Rust 校验与内置离线 HOMR 基础识谱。可选的云端 GracefulOMR Pro 引擎每台设备附赠 3 次免费试识。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "它与其他 OMR 乐谱识别软件（HOMR、Audiveris）有什么区别？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GracefulOMR Pro 在 5 项标准与实战基准上综合领先开源基线：D3 古典印谱达 97.41%（较 HOMR +5.49%），未见手写与多行总谱达基线 4.57 倍，莫扎特 K.155 馆藏倾斜四重奏实现 256/256 音符全对，非乐谱负样本 4/4 零误识。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "支持哪些系统与输入输出格式？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "同时提供 Windows x64（.exe）与 macOS Apple Silicon（.dmg）自包含安装包，无需另装 MuseScore 或 Python。支持 PDF、PNG、JPG、.mscz、.musicxml、.mxl 输入，导出标准 MusicXML、.mscz、双面分谱册 PDF 与 A4 矢量简谱 PDF。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "上传乐谱到 GracefulOMR Pro 云端识别会泄密吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不会。云端仅处理用户主动勾选的页面，返回 MusicXML 后立即销毁内存与临时图像，绝不存储任何未出版乐谱，也不用于模型训练。常规制谱、谱务排版与离线 HOMR 识谱均在本地完成。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">跳至正文内容</a>
@@ -32,8 +134,8 @@
 
       <div class="nav-actions">
         <div class="lang-switch" id="langSwitchGroup" role="group" aria-label="界面语言切换">
-          <button type="button" class="lang-btn" data-lang="zh" aria-pressed="true">中文</button>
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <a class="lang-btn" href="./" hreflang="zh-CN" data-lang="zh" aria-pressed="true">中文</a>
+          <a class="lang-btn" href="en/" hreflang="en" data-lang="en" aria-pressed="false">EN</a>
         </div>
         <a class="btn btn-primary btn-sm nav-cta-desktop" href="#download" data-i18n="navCta">下载 v1.0.0-beta1</a>
       </div>
@@ -676,6 +778,35 @@
               数据安全与零留存承诺：云端仅处理用户主动勾选的乐谱页面，返回 MusicXML 后立即销毁内存与临时图像，不存储任何未出版乐谱，亦不用于模型训练。
             </p>
           </article>
+        </div>
+      </div>
+    </section>
+    <!-- Band 6: Searchable Conservatory & Licensing FAQ -->
+    <section id="faq" class="faq-band">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="faqTitle">常见问题</h2>
+            <p data-i18n="faqLead">关于开源协议、OMR 乐谱识别边界、跨平台支持与未出版乐谱隐私保护的简明说明。</p>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary data-i18n="faqQ1">丝竹雅韵（Graceful Melody）是免费的吗？</summary>
+            <p data-i18n="faqA1">桌面谱务工作站遵循 GNU GPL v3.0 协议永久免费开源，包含融合 MuseScore 4.7.8 制谱核心、交响乐团谱务台、五线谱 ↔ 简谱互转、Rust 校验与内置离线 HOMR 基础识谱。可选的云端 GracefulOMR Pro 引擎每台设备附赠 3 次免费试识。</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faqQ2">它与 HOMR、Audiveris 等其他 OMR 乐谱识别软件有什么区别？</summary>
+            <p data-i18n="faqA2">GracefulOMR Pro 在 5 项标准与实战基准上综合领先开源基线：D3 古典印谱达 97.41%（较 HOMR +5.49%），未见手写与多行总谱达基线 4.57 倍，莫扎特 K.155 馆藏倾斜四重奏实现 256/256 音符全对，非乐谱负样本 4/4 零误识。</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faqQ3">支持哪些系统与乐谱输入输出格式？</summary>
+            <p data-i18n="faqA3">同时提供 Windows x64（.exe）与 macOS Apple Silicon（.dmg）自包含安装包，无需另装 MuseScore 或 Python。支持 PDF、PNG、JPG、.mscz、.musicxml、.mxl 输入，导出标准 MusicXML、.mscz、双面分谱册 PDF 与 A4 矢量简谱 PDF。</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faqQ4">上传乐谱到 GracefulOMR Pro 云端识别会泄密吗？</summary>
+            <p data-i18n="faqA4">不会。云端仅处理用户主动勾选的页面，返回 MusicXML 后立即销毁内存与临时图像，绝不存储任何未出版乐谱，也不用于模型训练。常规制谱、谱务排版与离线 HOMR 识谱均在本地完成。</p>
+          </details>
         </div>
       </div>
     </section>
