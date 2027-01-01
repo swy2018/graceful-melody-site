@@ -73,32 +73,32 @@
         <div class="proof-plate">
           <div class="proof-plate-bar">
             <div class="proof-plate-title">
-              <strong data-i18n="proofTitle">四声部馆藏扫谱实测 · 贝多芬《大赋格》Op. 133</strong>
-              <span data-i18n="proofSub">倾斜 + 便利贴遮挡 + 变拍移调，拖动中轴线对比云端直出与离线基线</span>
+              <strong data-i18n="proofTitle">四声部馆藏扫谱实测 · 莫扎特《第二弦乐四重奏》K.155</strong>
+              <span data-i18n="proofSub">倾斜 + 咖啡渍原稿，两款引擎均完整出谱（红框标出离线 HOMR 错识处）</span>
             </div>
             <div class="proof-mode-toggle" id="proofToggleGroup" role="group" aria-label="对比引擎切换">
               <button type="button" class="proof-mode-btn" id="btnProofPro" aria-pressed="true" data-i18n="proofBtnPro">GracefulOMR Pro</button>
-              <button type="button" class="proof-mode-btn homr-btn" id="btnProofHomr" aria-pressed="false" data-i18n="proofBtnHomr">对比离线 HOMR</button>
+              <button type="button" class="proof-mode-btn homr-btn" id="btnProofHomr" aria-pressed="false" data-i18n="proofBtnHomr">对比离线 HOMR（红框标错）</button>
             </div>
           </div>
 
           <div class="compare-stage" id="compareStage" data-engine="pro">
-            <img class="compare-layer" id="compareRawImg" src="assets/hero-beethoven-raw.webp" alt="贝多芬《大赋格》Op. 133 馆藏劣化扫描全页原图（含明显倾斜、黄色便利贴遮挡与纸面水印）" width="960" height="1280" fetchpriority="high" decoding="sync">
+            <img class="compare-layer" id="compareRawImg" src="assets/hero-mozart-raw.webp" alt="莫扎特第二弦乐四重奏 K.155 馆藏劣化扫描全页原图（含倾斜、反光、咖啡渍与便利贴）" width="960" height="1280" fetchpriority="high" decoding="sync">
             <div class="compare-after-wrap" id="compareAfterWrap">
-              <img class="compare-layer" id="compareAfterImg" src="assets/hero-beethoven-pro.webp" alt="GracefulOMR Pro 单次实时识别输出的贝多芬《大赋格》Op. 133 四声部总谱（164/164 音符、98.17% 起音准确、100% 四声部对齐）" width="960" height="1280" fetchpriority="high" decoding="sync">
+              <img class="compare-layer" id="compareAfterImg" src="assets/hero-mozart-pro.webp" alt="GracefulOMR Pro 单次实时识别输出的四声部总谱（256/256 音符严格匹配 100.0%，含中音谱号与三连音）" width="960" height="1280" fetchpriority="high" decoding="sync">
             </div>
             <div class="compare-divider" aria-hidden="true"></div>
             <div class="compare-handle" aria-hidden="true">
               <svg class="ico" viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg>
             </div>
             <span class="compare-tag compare-tag-left" data-i18n="proofTagLeft">馆藏劣化扫描原图</span>
-            <span class="compare-tag compare-tag-right" id="proofTagRight" data-i18n="proofTagPro">GracefulOMR Pro · 四声部完整直出</span>
+            <span class="compare-tag compare-tag-right" id="proofTagRight" data-i18n="proofTagPro">GracefulOMR Pro · 100% 音符还原</span>
             <input type="range" class="compare-range" id="compareRange" min="6" max="94" value="50" aria-label="拖动对比馆藏扫描原图与识别输出">
           </div>
 
           <div class="proof-plate-foot">
-            <span id="proofFootText" data-i18n="proofFootPro">23/23 小节 · 164/164 音符（起音 98.17% / 严格 F1 86.59%）· 完整保留中音谱号、颤音、延长号与 6/8→3/4→2/4 换调换拍</span>
-            <span class="proof-verdict-pill" id="proofVerdictPill" data-i18n="proofPillPro">164/164 音符 · 同页 HOMR 报错 0 输出</span>
+            <span id="proofFootText" data-i18n="proofFootPro">13 小节四声部全页单次直出 · 256/256 音符严格 F1 = 100.0% · 含中音谱号、3# 调号、三连音与强弱记号</span>
+            <span class="proof-verdict-pill" id="proofVerdictPill" data-i18n="proofPillPro">256/256 音符全对 · 0 语法错误</span>
           </div>
         </div>
       </div>
@@ -181,17 +181,17 @@
               </tr>
               <tr>
                 <th scope="row">
-                  <span data-i18n="row3Name">贝多芬《大赋格》Op. 133（馆藏劣化四声部总谱）</span>
-                  <span class="bench-sub" data-i18n="row3Sub">4 声部（含中音谱号）· 倾斜 + 黄色便利贴遮挡 + 6/8→3/4→2/4 变拍移调</span>
+                  <span data-i18n="row3Name">莫扎特《第二弦乐四重奏》K.155（馆藏劣化全页）</span>
+                  <span class="bench-sub" data-i18n="row3Sub">4 声部弦乐总谱（含中音谱号）· 倾斜 + 咖啡渍 + 反光（两引擎均出谱对照）</span>
                 </th>
                 <td class="cell-pro">
-                  <span class="score-main" data-i18n="row3ProMain">起音 98.17%（164/164）</span>
-                  <span class="score-meta" data-i18n="row3ProMeta">严格 F1 86.59% · 23/23 小节与 4 声部 100% 对齐 · 0 语法错（同批莫扎特 K.155 达 256/256 = 100.0%）</span>
+                  <span class="score-main" data-i18n="row3ProMain">100.0%（256/256）</span>
+                  <span class="score-meta" data-i18n="row3ProMeta">13 小节四声部零差错还原 · 0 语法错误直出 MusicXML / PDF</span>
                 </td>
-                <td><span class="score-rival" data-i18n="row3Homr">0.00%（报错中止 · 0 输出）</span></td>
+                <td><span class="score-rival" data-i18n="row3Homr">0.00%（压成单行 · 漏调/错拍/乱切谱号）</span></td>
                 <td><span class="score-rival">—</span></td>
                 <td><span class="score-rival">—</span></td>
-                <td><span class="win-badge" data-i18n="row3Win">完整直出 vs 引擎崩溃</span></td>
+                <td><span class="win-badge" data-i18n="row3Win">256 音符逐字全对</span></td>
               </tr>
               <tr>
                 <th scope="row">
