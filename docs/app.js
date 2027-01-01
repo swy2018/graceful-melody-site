@@ -409,7 +409,9 @@
     if (stage) stage.dataset.engine = currentProofEngine;
     if (rawImg) rawImg.alt = dict.altRaw;
     if (afterImg) {
-      afterImg.src = isHomr ? "assets/hero-mozart-homr.webp" : "assets/hero-mozart-pro.webp";
+      afterImg.src = isHomr
+        ? (currentLang === "en" ? "assets/hero-mozart-homr-en.webp" : "assets/hero-mozart-homr.webp")
+        : "assets/hero-mozart-pro.webp";
       afterImg.alt = isHomr ? dict.altHomr : dict.altPro;
     }
     if (btnPro) btnPro.setAttribute("aria-pressed", String(!isHomr));
