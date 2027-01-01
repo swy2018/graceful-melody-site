@@ -1,11 +1,11 @@
-<!doctype html>
-<html lang="en" data-static-lang="en" data-asset-base="../assets/">
+<!DOCTYPE html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Graceful Melody — Orchestral Score Preparation Workstation &amp; OMR Engine</title>
-  <meta name="description" id="metaDesc" content="Graceful Melody (丝竹雅韵) v1.0.0-beta2: Open-source orchestral score preparation workstation &amp; Optical Music Recognition (OMR) engine for symphony orchestras, music libraries, and conservatories. Built on MuseScore 4.7.8 &amp; Rust for Windows x64 and macOS Apple Silicon.">
-  <meta name="keywords" content="Graceful Melody,Optical Music Recognition,OMR software,orchestral score preparation,music librarian software,sheet music OCR,PDF to MusicXML,MuseScore alternative,handwritten sheet music recognition,Staff to Jianpu,Wanyan Su">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Graceful Melody — Orchestral Score Workstation &amp; Optical Music Recognition</title>
+  <meta name="description" content="Graceful Melody is an open-source orchestral score preparation workstation and high-accuracy optical music recognition (OMR) studio for Windows and macOS. Convert scans to MusicXML, publish concert parts, and convert Staff &amp; Jianpu.">
+  <meta name="keywords" content="Graceful Melody,orchestral score workstation,music librarian software,optical music recognition,OMR,PDF to MusicXML,part extraction,MuseScore,Staff to Jianpu,Wanyan Su Software Studio">
   <meta name="author" content="Wanyan Su (Wanyan Su Software Studio)">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://swy2018.github.io/graceful-melody-site/en/">
@@ -13,19 +13,19 @@
   <link rel="alternate" hreflang="en" href="https://swy2018.github.io/graceful-melody-site/en/">
   <link rel="alternate" hreflang="x-default" href="https://swy2018.github.io/graceful-melody-site/en/">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Graceful Melody">
+  <meta property="og:site_name" content="Graceful Melody · 丝竹雅韵">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="zh_CN">
-  <meta property="og:title" content="Graceful Melody — Orchestral Score Workstation &amp; OMR Engine">
-  <meta property="og:description" content="GPL v3.0 orchestral workstation integrating MuseScore 4.7.8 &amp; ~2 ms Rust checks, paired with GracefulOMR Pro leading all 5 OMR benchmarks (Mozart K.155 256/256 exact).">
+  <meta property="og:title" content="Graceful Melody — From archival scan to concert stand">
+  <meta property="og:description" content="Open-source orchestral score workstation and high-accuracy OMR studio for Windows and macOS in 10 conservatory languages.">
   <meta property="og:url" content="https://swy2018.github.io/graceful-melody-site/en/">
   <meta property="og:image" content="https://swy2018.github.io/graceful-melody-site/assets/og-en.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Graceful Melody — Mozart K. 155 4-part archival quartet 256/256 notes exact">
+  <meta property="og:image:alt" content="Graceful Melody — Mozart K. 155 archival 4-part scan recognized with 256/256 notes exact">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Graceful Melody — Orchestral Score Workstation &amp; OMR Engine">
-  <meta name="twitter:description" content="Free GPL v3.0 workstation for symphony libraries &amp; conservatories, plus 5-benchmark-leading PDF/scan-to-MusicXML OMR on Windows &amp; macOS.">
+  <meta name="twitter:title" content="Graceful Melody — Orchestral Score Workstation &amp; OMR">
+  <meta name="twitter:description" content="Free GPL v3.0 orchestral librarian workstation paired with high-accuracy optical music recognition for Windows &amp; macOS.">
   <meta name="twitter:image" content="https://swy2018.github.io/graceful-melody-site/assets/og-en.jpg">
   <link rel="icon" type="image/png" href="../assets/graceful-icon.png">
   <link rel="stylesheet" href="../styles.css">
@@ -46,51 +46,56 @@
       {
         "@type": "SoftwareApplication",
         "name": "Graceful Melody",
-        "alternateName": ["丝竹雅韵", "Graceful Melody Workstation"],
+        "alternateName": ["丝竹雅韵", "Graceful Melody Studio"],
         "applicationCategory": "MultimediaApplication",
         "applicationSubCategory": "Music Notation & Optical Music Recognition (OMR)",
         "operatingSystem": "Windows 10, Windows 11 (x64), macOS (Apple Silicon arm64)",
         "softwareVersion": "1.0.0-beta2",
         "license": "https://www.gnu.org/licenses/gpl-3.0.html",
         "isAccessibleForFree": true,
-        "inLanguage": ["en", "de", "fr", "it", "es", "ru", "ja", "ko", "zh-CN", "zh-TW"],
+        "inLanguage": ["en", "zh-CN", "zh-TW", "ja", "ko", "fr", "de", "it", "es", "ru"],
         "url": "https://swy2018.github.io/graceful-melody-site/en/",
         "downloadUrl": "https://github.com/swy2018/graceful-melody/releases/tag/v1.0.0-beta2",
         "codeRepository": "https://github.com/swy2018/graceful-melody",
         "screenshot": "https://swy2018.github.io/graceful-melody-site/assets/og-en.jpg",
-        "description": "Open-source orchestral score preparation workstation and multimodal Optical Music Recognition (OMR) engine for symphony orchestras, music libraries, conductors, and conservatories.",
-        "author": {
-          "@type": "Person",
-          "name": "Wanyan Su"
-        },
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        }
+        "description": "Open-source orchestral score preparation workstation and high-accuracy optical music recognition studio for symphony orchestras, conductors, conservatories, and engravers.",
+        "author": { "@type": "Person", "name": "Wanyan Su" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Is Graceful Melody free to use?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Yes. The desktop orchestral workstation is permanently free and open source under GNU GPL v3.0, including MuseScore 4.7.8 engraving, the full orchestral librarian suite, Staff ↔ Jianpu conversion, ~2 ms Rust validation, and built-in offline HOMR. Every device also receives 3 complimentary GracefulOMR Pro cloud trials."}
+            "name": "Is the Graceful Melody desktop workstation free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The desktop workstation is permanently free and open source under GNU GPL v3.0, including full music engraving, orchestral librarian tools, Staff/Jianpu conversion, instant theory validation, and built-in offline HOMR OMR. Optional cloud GracefulOMR Pro includes 3 free trials per device (up to 10 pages each)."
+            }
           },
           {
             "@type": "Question",
-            "name": "How does GracefulOMR Pro compare to HOMR and Audiveris?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Across 5 disjoint benchmarks, GracefulOMR Pro leads open-source baselines: 97.41% strict F1 on D3 classical prints (+5.49% vs. HOMR), 4.57× on unseen handwritten & multi-staff systems, 256/256 exact notes on the coffee-stained Mozart K. 155 quartet scan, and 4/4 zero false notes on non-music controls."}
+            "name": "How does GracefulOMR Pro compare to free offline OMR tools?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Across five unseen benchmarks, GracefulOMR Pro reaches 97.41% on classical printed scores, 82.52% on 1890s historical piano prints, 4.57× the offline baseline on handwritten multi-staff scores, and 256/256 exact notes on a degraded archival Mozart K. 155 quartet scan."
+            }
           },
           {
             "@type": "Question",
-            "name": "Which platforms and file formats are supported?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Self-contained installers are provided for Windows x64 (.exe) and macOS Apple Silicon (.dmg) with no separate MuseScore or Python setup. Inputs include PDF, PNG, JPG, .mscz, .musicxml, and .mxl; outputs include MusicXML, .mscz, duplex orchestral part PDFs, and A4 vector Jianpu PDFs."}
+            "name": "Which operating systems and file formats are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Self-contained installers are provided for Windows x64 (.exe) and macOS Apple Silicon (.dmg) with no separate MuseScore or Python installation required. Imports PDF, PNG, JPG, .mscz, MusicXML, and .mxl; exports MusicXML, .mscz, duplex part-book PDFs, and vector Jianpu PDFs."
+            }
           },
           {
             "@type": "Question",
-            "name": "Are unpublished orchestral scores stored on the cloud?",
-            "acceptedAnswer": {"@type": "Answer", "text": "No. Only user-selected pages are transmitted for GracefulOMR Pro recognition, and all images and buffers are purged immediately after returning MusicXML — never stored or used for training. Engraving, librarian tasks, and offline HOMR run 100% locally."}
+            "name": "Are unpublished scores kept private when using cloud OMR?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Only the pages you select are transmitted and deleted immediately after recognition completes—never stored or used for training. All engraving, part publishing, and offline HOMR run locally on your machine."
+            }
           }
         ]
       }
@@ -99,446 +104,330 @@
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
     <div class="wrap nav-bar">
       <a class="brand-link" href="#top" aria-label="Graceful Melody">
-        <img class="brand-logo" src="../assets/graceful-icon.png" alt="Graceful Melody emblem" width="34" height="34">
-        <span class="brand-text">
-          <span class="brand-name" data-i18n="brandName">Graceful Melody · 丝竹雅韵</span>
-          <span class="brand-ver">v1.0.0-beta2 · Win &amp; macOS</span>
-        </span>
+        <img class="brand-logo" src="../assets/graceful-icon.png" alt="" width="32" height="32">
+        <span class="brand-name">Graceful Melody</span>
       </a>
 
-      <nav id="mainNav" aria-label="Main navigation">
+      <nav aria-label="Primary navigation">
         <ul class="nav-links">
-          <li><a href="#benchmarks" data-i18n="navBench">Benchmarks</a></li>
-          <li><a href="#workflows" data-i18n="navWorkflow">Workflows</a></li>
-          <li><a href="#platforms" data-i18n="navPlatform">Platforms &amp; Locales</a></li>
-          <li><a href="#download" data-i18n="navDownload">Download &amp; Licensing</a></li>
+          <li><a href="#proof">Benchmarks</a></li>
+          <li><a href="#workflows">Workflows</a></li>
+          <li><a href="#studio">Platforms &amp; Languages</a></li>
+          <li><a href="#download">Download</a></li>
         </ul>
       </nav>
 
       <div class="nav-actions">
-        <div class="lang-switch" id="langSwitchGroup" role="group" aria-label="Interface language switcher">
-          <a class="lang-btn" href="../" hreflang="zh-CN" data-lang="zh" aria-pressed="false">中文</a>
-          <a class="lang-btn" href="./" hreflang="en" data-lang="en" aria-pressed="true">EN</a>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <a class="lang-btn" href="../" hreflang="zh-CN">中文</a>
+          <a class="lang-btn" href="./" hreflang="en" aria-current="page">EN</a>
         </div>
-        <a class="btn btn-primary btn-sm nav-cta-desktop" href="#download" data-i18n="navCta">Download v1.0.0-beta2</a>
+        <a class="btn btn-primary btn-sm nav-cta-desktop" href="#download">Download Free</a>
       </div>
     </div>
   </header>
 
   <main id="main">
-    <!-- Band 1: Hero & Interactive Manuscript Comparison -->
+    <!-- Band 1: Monumental Focused Hero + Full-Span Interactive Proof Plate -->
     <section id="top" class="hero-band">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <h1 data-i18n="heroTitle">Orchestral Score Preparation Workstation<br>&amp; Optical Music Recognition Engine</h1>
-          <p class="hero-lead" data-i18n="heroLead">Graceful Melody unites a native 60fps engraving workspace (integrating MuseScore 4.7.8), millisecond Rust score validation, concert-grade orchestral part publishing, and multimodal optical music recognition (OMR)—helping symphony libraries, conductors, principals, and conservatories turn manuscripts, archival prints, and digital scores into performance-ready parts.</p>
-
-          <div class="hero-cta-row">
-            <a class="btn btn-primary" href="#download">
-              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
-              <span data-i18n="heroPrimaryCta">Download Workstation (Win / macOS)</span>
-            </a>
-            <a class="btn btn-secondary" href="#benchmarks">
-              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h16M8 15v-4m4 4V8m4 7v-6"/></svg>
-              <span data-i18n="heroSecondaryCta">Review 5-Benchmark Report</span>
-            </a>
+      <div class="wrap">
+        <div class="hero-header">
+          <h1 class="hero-title">From archival scan<br>to concert stand.</h1>
+          <div class="hero-side">
+            <p class="hero-lead">
+              Graceful Melody unites full engraving, concert-grade orchestral part publishing, and high-accuracy optical music recognition in one desktop workstation.
+            </p>
+            <div class="hero-cta-row">
+              <a class="btn btn-primary" href="#download">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+                <span>Download Free</span>
+              </a>
+              <a class="btn btn-secondary" href="#proof">See OMR Benchmarks</a>
+            </div>
+            <p class="hero-meta">Open Source (GNU GPL v3.0) · Windows &amp; macOS · 10 Conservatory Languages</p>
           </div>
-
-          <ul class="hero-spec-list">
-            <li><span class="spec-dot emerald" aria-hidden="true"></span><span data-i18n="heroSpec1"><strong>Open-Source GNU GPL v3.0 Workstation</strong> (includes offline HOMR)</span></li>
-            <li><span class="spec-dot" aria-hidden="true"></span><span data-i18n="heroSpec2"><strong>Leads Baseline Across All 5 Benchmarks</strong> (4.57× on handwritten multi-staff)</span></li>
-            <li><span class="spec-dot emerald" aria-hidden="true"></span><span data-i18n="heroSpec3"><strong>Windows x64 &amp; macOS Apple Silicon</strong> unified native build</span></li>
-            <li><span class="spec-dot" aria-hidden="true"></span><span data-i18n="heroSpec4"><strong>10 Conservatory-Proofread Languages</strong> (10,800 curated strings)</span></li>
-          </ul>
         </div>
 
-        <!-- Interactive Before / After Verified Archival Quartet Proof Plate -->
-        <div class="proof-plate">
-          <div class="proof-plate-bar">
-            <div class="proof-plate-title">
-              <strong data-i18n="proofTitle">4-Part Archival Quartet Evaluation · Mozart String Quartet K.155</strong>
-              <span data-i18n="proofSub">Both engines render full scores without crashing — red boxes mark HOMR’s real recognition errors</span>
-            </div>
-            <div class="proof-mode-toggle" id="proofToggleGroup" role="group" aria-label="Comparison engine toggle">
-              <button type="button" class="proof-mode-btn" id="btnProofPro" aria-pressed="true" data-i18n="proofBtnPro">GracefulOMR Pro</button>
-              <button type="button" class="proof-mode-btn homr-btn" id="btnProofHomr" aria-pressed="false" data-i18n="proofBtnHomr">Compare Offline HOMR (Red Boxes)</button>
-            </div>
-          </div>
-
-          <div class="compare-stage" id="compareStage" data-engine="pro">
-            <img class="compare-layer" id="compareRawImg" src="../assets/hero-mozart-raw.webp" alt="Archival degraded scan of Mozart String Quartet No. 2 K.155 (4-part score with tilt, glare, coffee stain, and sticky note)" width="960" height="1280" fetchpriority="high" decoding="sync">
-            <div class="compare-after-wrap" id="compareAfterWrap">
-              <img class="compare-layer" id="compareAfterImg" src="../assets/hero-mozart-pro.webp" alt="Single-pass live GracefulOMR Pro transcription matching 256/256 notes (100.0% strict F1) across Violin I, Violin II, Alto-clef Viola, and Cello" width="960" height="1280" fetchpriority="high" decoding="sync">
+        <div class="proof-stage">
+          <div class="compare-viewport" id="compareStage" data-engine="pro">
+            <img class="compare-img" src="../assets/hero-mozart-raw.webp" alt="Mozart String Quartet K. 155 degraded archival scan with skew, glare, and coffee stain" width="960" height="1280" fetchpriority="high" decoding="sync">
+            <div class="compare-after">
+              <img class="compare-img" id="compareAfterImg"
+                   src="../assets/hero-mozart-pro.webp"
+                   data-src-pro="../assets/hero-mozart-pro.webp"
+                   data-src-homr="../assets/hero-mozart-homr-en.webp"
+                   alt="GracefulOMR Pro single-pass 4-part transcription with 256 of 256 notes exact"
+                   data-alt-pro="GracefulOMR Pro single-pass 4-part transcription with 256 of 256 notes exact"
+                   data-alt-homr="Offline HOMR transcription with red boxes marking collapsed staff, missing key signature, and clef errors"
+                   width="960" height="1280" fetchpriority="high" decoding="sync">
             </div>
             <div class="compare-divider" aria-hidden="true"></div>
             <div class="compare-handle" aria-hidden="true">
               <svg class="ico" viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg>
             </div>
-            <span class="compare-tag compare-tag-left" data-i18n="proofTagLeft">Degraded Archival Scan</span>
-            <span class="compare-tag compare-tag-right" id="proofTagRight" data-i18n="proofTagPro">GracefulOMR Pro · 100.0% Note F1</span>
-            <input type="range" class="compare-range" id="compareRange" min="6" max="94" value="50" aria-label="Drag to compare raw handwritten scan with OMR transcription">
+            <span class="compare-tag compare-tag-left">Archival Scan</span>
+            <span class="compare-tag compare-tag-right" id="proofTagRight"
+                  data-pro="GracefulOMR Pro"
+                  data-homr="Offline HOMR (Errors)">GracefulOMR Pro</span>
+            <input type="range" class="compare-range" id="compareRange" min="6" max="94" value="50" aria-label="Drag to compare archival scan and recognized score">
           </div>
 
-          <div class="proof-plate-foot">
-            <span id="proofFootText" data-i18n="proofFootPro">13-bar 4-part recovery · 256/256 notes exact (100.0% strict F1) · Alto clef, 3# key, triplets &amp; dynamics intact</span>
-            <span class="proof-verdict-pill" id="proofVerdictPill" data-i18n="proofPillPro">256/256 Notes Exact · 0 Syntax Errors</span>
+          <div class="proof-dossier">
+            <div class="proof-dossier-top">
+              <h2 class="proof-work-title">Mozart String Quartet No. 2, K. 155</h2>
+              <p class="proof-work-sub">Degraded archival scan with skew, glare, and coffee stains. Drag the divider to inspect single-pass recognition with zero manual edits.</p>
+              <div class="proof-toggle" role="group" aria-label="Switch OMR engine comparison">
+                <button type="button" class="proof-btn" id="btnProofPro" aria-pressed="true">GracefulOMR Pro</button>
+                <button type="button" class="proof-btn is-rival" id="btnProofHomr" aria-pressed="false">Offline HOMR</button>
+              </div>
+              <div class="proof-verdict-box">
+                <span class="proof-pill" id="proofVerdictPill"
+                      data-pro="256/256 Notes Exact · 0 Syntax Errors"
+                      data-homr="0.00% · Structure Broken">256/256 Notes Exact · 0 Syntax Errors</span>
+                <p class="proof-verdict-text" id="proofFootText"
+                   data-pro="All 13 bars across four staves in one pass: Alto clef, 3-sharp key signature, triplets, and dynamics intact."
+                   data-homr="Offline HOMR collapses four parts onto a single staff with missing key signature, phantom meter shifts, and clef flips (boxed in red).">All 13 bars across four staves in one pass: Alto clef, 3-sharp key signature, triplets, and dynamics intact.</p>
+              </div>
+            </div>
+            <ul class="proof-checks">
+              <li><span>Ensemble</span><strong>4-part string score (incl. Alto clef)</strong></li>
+              <li><span>Key &amp; Rhythm</span><strong>A major (3♯) · Triplets intact</strong></li>
+              <li><span>Output</span><strong>Valid MusicXML ready for parts</strong></li>
+            </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Band 2: Five-Benchmark Empirical Evaluation -->
-    <section id="benchmarks" class="bench-band">
+    <!-- Band 2: Empirical OMR Benchmarks -->
+    <section id="proof" class="band band-stone">
       <div class="wrap">
-        <div class="section-head">
-          <div>
-            <h2 data-i18n="benchTitle">Empirical OMR Evaluation Across Five Benchmark Suites</h2>
-            <p data-i18n="benchLead">All results below were measured on strictly disjoint validation sets using the same note-level evaluator. GracefulOMR Pro figures come directly from our <strong>production Alibaba Cloud Singapore gateway (single-pass real-time FP8, zero manual edits)</strong> alongside built-in offline HOMR, Audiveris, SMT, and OEMER.</p>
+        <div class="section-intro">
+          <h2>Measured on real scores.</h2>
+          <p>Every figure below comes from single-pass inference on strictly unseen validation sets using the same note-level evaluator with zero manual edits.</p>
+        </div>
+
+        <div class="ledger-strip" aria-label="Key benchmark highlights">
+          <div class="ledger-item">
+            <div class="ledger-val is-emerald">97.41%</div>
+            <div class="ledger-lbl">Unseen classical prints (D3 · +5.49% vs. HOMR)</div>
+          </div>
+          <div class="ledger-item">
+            <div class="ledger-val">4.57×</div>
+            <div class="ledger-lbl">Unseen handwritten &amp; multi-staff systems vs. baseline</div>
+          </div>
+          <div class="ledger-item">
+            <div class="ledger-val is-emerald">82.52%</div>
+            <div class="ledger-lbl">1890s historical piano prints (OLiMPiC)</div>
+          </div>
+          <div class="ledger-item">
+            <div class="ledger-val">4/4</div>
+            <div class="ledger-lbl">Non-score control pages with zero hallucinated notes</div>
           </div>
         </div>
 
-        <div class="bench-summary-strip" id="benchKpiStrip" aria-label="Benchmark highlights">
-          <div class="bench-kpi">
-            <div class="bench-kpi-val num emerald">97.41%</div>
-            <div class="bench-kpi-lbl" data-i18n="kpi1">D3 unseen classical pages strict note F1 (100% compile, +5.49% vs. HOMR)</div>
-          </div>
-          <div class="bench-kpi">
-            <div class="bench-kpi-val num">4.57×</div>
-            <div class="bench-kpi-lbl" data-i18n="kpi2">Accuracy ratio over built-in baseline on handwritten &amp; multi-staff systems (44.81% vs. 9.80%)</div>
-          </div>
-          <div class="bench-kpi">
-            <div class="bench-kpi-val num emerald">82.52%</div>
-            <div class="bench-kpi-lbl" data-i18n="kpi3">1890s OLiMPiC full-page piano scans strict F1 (+3.07% vs. HOMR)</div>
-          </div>
-          <div class="bench-kpi">
-            <div class="bench-kpi-val num" data-i18n="kpi4Val">4/4 · 0 False Notes</div>
-            <div class="bench-kpi-lbl" data-i18n="kpi4">NorthStar non-music negative-control gate 100% pass with zero hallucinated notes</div>
-          </div>
-        </div>
-
-        <div tabindex="0" role="region" aria-labelledby="bench-caption" class="table-wrapper">
-          <table class="bench-table" id="benchTable">
-            <caption id="bench-caption" data-i18n="benchCaption">Side-by-Side Evaluation of GracefulOMR Pro (Production) and Open-Source OMR Baselines Across Five Suites</caption>
+        <div class="table-scroll" tabindex="0" role="region" aria-labelledby="benchCaption">
+          <table class="bench-table">
+            <caption id="benchCaption">Note-level benchmark comparison between GracefulOMR Pro and open-source OMR engines across five suites</caption>
             <thead>
               <tr>
-                <th scope="col" data-i18n="thBench">Benchmark &amp; Material</th>
-                <th scope="col" class="col-pro" data-i18n="thPro">GracefulOMR Pro (8B)</th>
-                <th scope="col" data-i18n="thHomr">Offline HOMR</th>
-                <th scope="col" data-i18n="thAudiveris">Audiveris</th>
-                <th scope="col" data-i18n="thSmt">SMT / OEMER</th>
-                <th scope="col" data-i18n="thVerdict">Summary</th>
+                <th scope="col">Benchmark &amp; Material</th>
+                <th scope="col" class="col-pro">GracefulOMR Pro</th>
+                <th scope="col">Offline HOMR</th>
+                <th scope="col">Audiveris</th>
+                <th scope="col">SMT / OEMER</th>
+                <th scope="col">Outcome</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <th scope="row">
-                  <span class="mono">D3 disjoint_val</span>
-                  <span class="bench-sub" data-i18n="row1Sub">60 pages · 20 unseen classical works</span>
+                  Classical Printed Scores (D3)
+                  <span class="bench-sub">60 pages · 20 unseen works</span>
                 </th>
                 <td class="cell-pro">
                   <span class="score-main">97.41%</span>
-                  <span class="score-meta" data-i18n="row1ProMeta">100% MusicXML compile (BF16 baseline)</span>
+                  <span class="score-meta">100% valid MusicXML</span>
                 </td>
                 <td><span class="score-rival">91.92%</span></td>
                 <td><span class="score-rival">78.14%</span></td>
                 <td><span class="score-rival">15.81% / —</span></td>
-                <td><span class="win-badge" data-i18n="row1Win">+5.49% vs. Baseline</span></td>
+                <td><span class="win-text">+5.49% lead</span></td>
               </tr>
               <tr>
                 <th scope="row">
-                  <span class="mono">stage4_5_modern_hw_val</span>
-                  <span class="bench-sub" data-i18n="row2Sub">120 unseen modern handwritten &amp; 2–4 staff systems</span>
+                  Modern Handwritten &amp; Multi-Staff
+                  <span class="bench-sub">120 unseen 2–4 staff excerpts</span>
                 </th>
                 <td class="cell-pro">
                   <span class="score-main">44.81%</span>
-                  <span class="score-meta" data-i18n="row2ProMeta">100% syntax · 55.84% onset · 67.54% on 4-staff</span>
+                  <span class="score-meta">67.54% on 4-staff · 100% valid syntax</span>
                 </td>
                 <td><span class="score-rival">9.80%</span></td>
                 <td><span class="score-rival">—</span></td>
                 <td><span class="score-rival">—</span></td>
-                <td><span class="win-badge" data-i18n="row2Win">4.57× Baseline</span></td>
+                <td><span class="win-text">4.57× baseline</span></td>
               </tr>
               <tr>
                 <th scope="row">
-                  <span data-i18n="row3Name">Mozart String Quartet K.155 (Archival ALS Full Page)</span>
-                  <span class="bench-sub" data-i18n="row3Sub">4-part string quartet (incl. Alto clef) · tilt + coffee stain + glare (both engines render)</span>
+                  Mozart String Quartet K. 155
+                  <span class="bench-sub">Skewed, stained 4-part archival scan</span>
                 </th>
                 <td class="cell-pro">
-                  <span class="score-main" data-i18n="row3ProMain">100.0% (256/256)</span>
-                  <span class="score-meta" data-i18n="row3ProMeta">13 bars, 4 staves exact · 0 syntax errors straight to MusicXML / PDF</span>
+                  <span class="score-main">100.0%</span>
+                  <span class="score-meta">256/256 notes exact · 0 syntax errors</span>
                 </td>
-                <td><span class="score-rival" data-i18n="row3Homr">0.00% (1 staff · wrong key/meter/clefs)</span></td>
+                <td><span class="score-rival">0.00%</span><span class="bench-sub">Collapsed to 1 staff</span></td>
                 <td><span class="score-rival">—</span></td>
                 <td><span class="score-rival">—</span></td>
-                <td><span class="win-badge" data-i18n="row3Win">256/256 Notes Exact</span></td>
+                <td><span class="win-text">All 4 parts exact</span></td>
               </tr>
               <tr>
                 <th scope="row">
-                  <span class="mono">OLiMPiC dev</span>
-                  <span class="bench-sub" data-i18n="row4Sub">30 full-page 1890s historical piano scans</span>
+                  1890s Historical Piano (OLiMPiC)
+                  <span class="bench-sub">30 full-page historical scans</span>
                 </th>
                 <td class="cell-pro">
                   <span class="score-main">82.52%</span>
-                  <span class="score-meta" data-i18n="row4ProMeta">100% syntax · 87.58% onset · 93.94% pitch set</span>
+                  <span class="score-meta">87.58% onset · 93.94% pitch set</span>
                 </td>
                 <td><span class="score-rival">79.45%</span></td>
                 <td><span class="score-rival">33.88%</span></td>
                 <td><span class="score-rival">11.12% / 0.33%</span></td>
-                <td><span class="win-badge" data-i18n="row4Win">+3.07% vs. Baseline</span></td>
+                <td><span class="win-text">+3.07% lead</span></td>
               </tr>
               <tr>
                 <th scope="row">
-                  <span class="mono">OMR-NorthStar v0.1</span>
-                  <span class="bench-sub" data-i18n="row5Sub">125 full pages (incl. 600 DPI archival) + 4 negative controls</span>
+                  Mixed Archival Suite (NorthStar)
+                  <span class="bench-sub">125 archival pages + 4 negative controls</span>
                 </th>
                 <td class="cell-pro">
                   <span class="score-main">47.46%</span>
-                  <span class="score-meta" data-i18n="row5ProMeta">Archival ALS 42.11% · HWM 4.87% · NC-Gate 4/4</span>
+                  <span class="score-meta">Archival 42.11% · Controls 4/4 clean</span>
                 </td>
-                <td>
-                  <span class="score-rival">46.19%</span>
-                  <span class="bench-sub" data-i18n="row5HomrMeta">ALS 27.22% · HWM 1.40%</span>
-                </td>
-                <td>
-                  <span class="score-rival">19.74%</span>
-                  <span class="bench-sub">ALS 0.09%</span>
-                </td>
+                <td><span class="score-rival">46.19%</span><span class="bench-sub">Archival 27.22%</span></td>
+                <td><span class="score-rival">19.74%</span><span class="bench-sub">Archival 0.09%</span></td>
                 <td><span class="score-rival">—</span></td>
-                <td><span class="win-badge" data-i18n="row5Win">Overall Lead · ALS +14.89%</span></td>
+                <td><span class="win-text">Archival +14.89%</span></td>
               </tr>
             </tbody>
           </table>
         </div>
 
-        <p class="bench-footnote" data-i18n="benchFootnote">Methodology &amp; Current Scope: Rows 2–5 reflect single-pass live HTTP 200 inference on the Singapore production gateway (no offline resampling); Row 1 is the disjoint BF16 checkpoint benchmark. In v1.0.0-beta2, printed scores, 1890s scans, and degraded multi-part scores achieve high practical note accuracy; on unconstrained wild handwritten manuscripts (HWM), GracefulOMR Pro leads the offline baseline by 3.48–4.57× on rhythm and structure, while note-level pitch still requires verification in the built-in pixel-grounded proofreader and remains a primary focus for upcoming releases.</p>
+        <p class="bench-note">
+          Scope note: Printed classical editions, 1890s historical prints, and degraded multi-part scores achieve high practical note accuracy. On unconstrained handwritten manuscripts, rhythm and multi-staff structure lead the offline baseline by 4.57×, while individual pitches still benefit from measure-by-measure proofreading in the built-in scan comparison pane before rehearsal.
+        </p>
       </div>
     </section>
 
-    <!-- Band 3: Five Real-World Orchestral Workflows -->
-    <section id="workflows" class="workflow-band">
+    <!-- Band 3: Five Orchestral Workflows -->
+    <section id="workflows" class="band band-ivory">
       <div class="wrap">
-        <div class="section-head">
-          <div>
-            <h2 data-i18n="wfTitle">Five Core Orchestral Workflows in Production</h2>
-            <p data-i18n="wfLead">Every image below is captured directly from the native Graceful Melody v1.0.0-beta2 desktop application. Select a tab to inspect each workflow from source intake to concert-ready delivery.</p>
-          </div>
+        <div class="section-intro">
+          <h2>Built for working music libraries.</h2>
+          <p>Every panel reflects real rehearsal-room and publishing tasks—moving cleanly from archival scan to bound concert parts in one studio.</p>
         </div>
 
-        <div class="workflow-tabs-bar" id="wfTablist" focusgroup="tablist nomemory" role="tablist" aria-label="Orchestral workflow scenarios">
-          <button type="button" class="wf-tab" role="tab" id="tab-omr" aria-selected="true" aria-controls="panel-omr" tabindex="0" focusgroupstart data-panel="panel-omr" data-i18n="tabOmr">1. Dual-Engine OMR &amp; Scan Sync</button>
-          <button type="button" class="wf-tab" role="tab" id="tab-rehearsal" aria-selected="false" aria-controls="panel-rehearsal" tabindex="-1" data-panel="panel-rehearsal" data-i18n="tabRehearsal">2. Rehearsal Edits &amp; Rust Validation</button>
-          <button type="button" class="wf-tab" role="tab" id="tab-librarian" aria-selected="false" aria-controls="panel-librarian" tabindex="-1" data-panel="panel-librarian" data-i18n="tabLibrarian">3. Orchestral Librarian &amp; Publishing</button>
-          <button type="button" class="wf-tab" role="tab" id="tab-jianpu" aria-selected="false" aria-controls="panel-jianpu" tabindex="-1" data-panel="panel-jianpu" data-i18n="tabJianpu">4. Bidirectional Staff ↔ Jianpu</button>
-          <button type="button" class="wf-tab" role="tab" id="tab-pit" aria-selected="false" aria-controls="panel-pit" tabindex="-1" data-panel="panel-pit" data-i18n="tabPit">5. Pit Dark Mode &amp; Multilingual UI</button>
+        <div class="wf-tablist" id="wfTablist" focusgroup="tablist nomemory" role="tablist" aria-label="Core workflows">
+          <button type="button" class="wf-tab" role="tab" id="tab-omr" aria-selected="true" tabindex="0" focusgroupstart data-panel="panel-omr">OMR &amp; Scan Sync</button>
+          <button type="button" class="wf-tab" role="tab" id="tab-rehearsal" aria-selected="false" tabindex="-1" data-panel="panel-rehearsal">Rehearsal Editing</button>
+          <button type="button" class="wf-tab" role="tab" id="tab-librarian" aria-selected="false" tabindex="-1" data-panel="panel-librarian">Orchestral Librarian</button>
+          <button type="button" class="wf-tab" role="tab" id="tab-jianpu" aria-selected="false" tabindex="-1" data-panel="panel-jianpu">Staff &amp; Jianpu</button>
+          <button type="button" class="wf-tab" role="tab" id="tab-pit" aria-selected="false" tabindex="-1" data-panel="panel-pit">Pit Dark &amp; Locales</button>
         </div>
 
-        <div class="wf-panels-stack">
-          <!-- Panel 1 -->
+        <div class="wf-panels">
           <div class="wf-panel" role="tabpanel" id="panel-omr" aria-labelledby="tab-omr" tabindex="0">
-            <div class="wf-panel-inner">
-              <figure class="wf-media-frame">
-                <img src="../assets/wf-01-omr-intake.webp" alt="Graceful Melody side-by-side scan comparison and dual-engine OMR workspace" width="1600" height="900" loading="lazy" decoding="async">
-                <figcaption class="wf-media-caption">
-                  <span data-i18n="wf1CapL">Native desktop capture · Side-by-side scan compare &amp; dual-engine OMR</span>
-                  <span class="mono">PDF / PNG / JPG → MusicXML</span>
-                </figcaption>
+            <div class="wf-inner">
+              <figure class="wf-figure">
+                <img src="../assets/wf-01-omr-intake.webp" alt="Dual-engine OMR panel paired with side-by-side original scan comparison" width="1600" height="900" loading="lazy" decoding="async">
+                <figcaption>Original scan viewer synchronized alongside the live score canvas</figcaption>
               </figure>
               <div class="wf-story">
-                <h3 data-i18n="wf1Title">Unified scan comparison and score editing with pixel-grounded callouts</h3>
-                <p class="wf-story-lead" data-i18n="wf1Lead">Consolidate PDF inspection, dual-engine OMR, and editorial proofreading in a single window. Select offline HOMR or cloud GracefulOMR Pro by page complexity and verify uncertain passages directly against the source scan.</p>
-                <ol class="wf-steps">
-                  <li>
-                    <span class="wf-step-num">1</span>
-                    <div>
-                      <strong data-i18n="wf1S1T">Engine &amp; page-range selection per score</strong>
-                      <p data-i18n="wf1S1D">Use built-in offline HOMR for crisp modern prints, or invoke GracefulOMR Pro for manuscripts, archival prints, and multi-staff scores with selective page ranges.</p>
-                    </div>
-                  </li>
-                  <li>
-                    <span class="wf-step-num">2</span>
-                    <div>
-                      <strong data-i18n="wf1S2T">Confidence heatmap &amp; source pixel boxes</strong>
-                      <p data-i18n="wf1S2D">Each GSCORE_UNCERTAIN marker highlights its exact bounding region on the original scan and synchronizes the notation canvas to that measure with zoom and 90° rotation.</p>
-                    </div>
-                  </li>
-                  <li>
-                    <span class="wf-step-num">3</span>
-                    <div>
-                      <strong data-i18n="wf1S3T">Unified global undo stack &amp; stage-ready clearance</strong>
-                      <p data-i18n="wf1S3D">Proofreading actions share a global LIFO undo/redo stack with notation edits; clear reviewed markers in one action before entering part extraction.</p>
-                    </div>
-                  </li>
-                </ol>
-                <div class="wf-output-bar" data-i18n="wf1Out">Deliverable: Standard editable MusicXML / .mscz with audited review trail</div>
+                <h3>Side-by-side proofreading anchored to the source scan</h3>
+                <p>Drop a PDF or photo, choose built-in offline HOMR for crisp prints or GracefulOMR Pro for archival and orchestral material, and proofread measure by measure in one view.</p>
+                <ul class="wf-points">
+                  <li><strong>Page-range recognition</strong><span>Test page 1 of a long conductor score before running the full work.</span></li>
+                  <li><strong>Exact scan-to-measure linkage</strong><span>Click any uncertain spot to jump directly to its matching measure with zoom and 90° rotation.</span></li>
+                  <li><strong>Unified undo and clean handoff</strong><span>Proofreading and engraving share one undo history ready for immediate part layout.</span></li>
+                </ul>
               </div>
             </div>
           </div>
 
-          <!-- Panel 2 -->
           <div class="wf-panel" role="tabpanel" id="panel-rehearsal" aria-labelledby="tab-rehearsal" hidden="until-found">
-            <div class="wf-panel-inner">
-              <figure class="wf-media-frame">
-                <img src="../assets/wf-02-rehearsal-rust.webp" alt="Graceful Melody rehearsal editing panel with clef change, bowing marks, and 2.0 ms Rust validation" width="1600" height="900" loading="lazy" decoding="async">
-                <figcaption class="wf-media-caption">
-                  <span data-i18n="wf2CapL">Native desktop capture · Selection-scoped edits &amp; 2.0ms Rust validation</span>
-                  <span class="mono">symscore_rs · 0 errors · 2.0 ms</span>
-                </figcaption>
+            <div class="wf-inner">
+              <figure class="wf-figure">
+                <img src="../assets/wf-02-rehearsal-rust.webp" alt="In-rehearsal score editing panel with live theory validation" width="1600" height="900" loading="lazy" decoding="async">
+                <figcaption>In-place clef conversion, transposition, bowings, and instant theory validation</figcaption>
               </figure>
               <div class="wf-story">
-                <h3 data-i18n="wf2Title">In-rehearsal clef changes, transposition &amp; markings backed by 2ms Rust checks</h3>
-                <p class="wf-story-lead" data-i18n="wf2Lead">Designed for live rehearsal adjustments: clef conversions, transpositions, and bowing/dynamic annotations apply in-memory with immediate native undo and structural verification.</p>
-                <ol class="wf-steps">
-                  <li>
-                    <span class="wf-step-num">1</span>
-                    <div>
-                      <strong data-i18n="wf2S1T">Canvas selection, bar range &amp; rehearsal-mark scoping</strong>
-                      <p data-i18n="wf2S1D">Drag directly on the score or enter ranges such as 11-14 or B-D to isolate edits strictly within target staves and measure boundaries.</p>
-                    </div>
-                  </li>
-                  <li>
-                    <span class="wf-step-num">2</span>
-                    <div>
-                      <strong data-i18n="wf2S2T">Sub-40ms clef conversion &amp; interval transposition</strong>
-                      <p data-i18n="wf2S2D">Convert Treble, Alto, Tenor, Bass, and 8va/8vb clefs, shift octaves, transpose with key synchronization, and apply standard orchestral bowings and dynamics.</p>
-                    </div>
-                  </li>
-                  <li>
-                    <span class="wf-step-num">3</span>
-                    <div>
-                      <strong data-i18n="wf2S3T">Native Rust validator &amp; rehearsal navigation</strong>
-                      <p data-i18n="wf2S3D">symscore_rs checks measure durations, key consistency, and score integrity in ~2 ms, paired with one-click rehearsal mark jump controls [A]–[I].</p>
-                    </div>
-                  </li>
-                </ol>
-                <div class="wf-output-bar" data-i18n="wf2Out">Deliverable: Validated rehearsal edition + automatic malformed .mxl recovery</div>
+                <h3>Fast rehearsal edits backed by instant theory checks</h3>
+                <p>Respond to podium changes on the spot—apply clefs, transpositions, bowings, and dynamics directly in place without losing undo safety.</p>
+                <ul class="wf-points">
+                  <li><strong>Selection, bar, or rehearsal-mark scope</strong><span>Target an exact passage such as bars 11–14 or letters B–D without touching adjacent sections.</span></li>
+                  <li><strong>Clefs, transpositions, and markings</strong><span>Convert treble, alto, tenor, bass, and octave clefs, transpose with key sync, and stamp orchestral markings.</span></li>
+                  <li><strong>Real-time theory audit</strong><span>Catch beat overflows, key mismatches, and structural errors in milliseconds, plus malformed file repair.</span></li>
+                </ul>
               </div>
             </div>
           </div>
 
-          <!-- Panel 3 -->
           <div class="wf-panel" role="tabpanel" id="panel-librarian" aria-labelledby="tab-librarian" hidden="until-found">
-            <div class="wf-panel-inner">
-              <figure class="wf-media-frame">
-                <img src="../assets/wf-03-librarian-split.webp" alt="Graceful Melody orchestral part split and librarian desk" width="1600" height="900" loading="lazy" decoding="async">
-                <figcaption class="wf-media-caption">
-                  <span data-i18n="wf3CapL">Native desktop capture · Score splitting &amp; orchestral librarian desk</span>
-                  <span class="mono">Verso Turn · Duplex · Cue Clefs · Divisi</span>
-                </figcaption>
+            <div class="wf-inner">
+              <figure class="wf-figure">
+                <img src="../assets/wf-03-librarian-split.webp" alt="Orchestral part extraction and librarian workbench" width="1600" height="900" loading="lazy" decoding="async">
+                <figcaption>Orchestral librarian workbench: page turns, cue notes, bowings, and multi-movement publishing</figcaption>
               </figure>
               <div class="wf-story">
-                <h3 data-i18n="wf3Title">Built-in orchestral librarian suite for large-ensemble part publishing</h3>
-                <p class="wf-story-lead" data-i18n="wf3Lead">Systematizes high-risk publishing tasks routinely performed by symphony music libraries, reducing page-turn errors and part-to-score discrepancies across full ensembles.</p>
-                <ol class="wf-steps">
-                  <li>
-                    <span class="wf-step-num">1</span>
-                    <div>
-                      <strong data-i18n="wf3S1T">Tempo-aware Verso page turns &amp; mirrored duplex gutters</strong>
-                      <p data-i18n="wf3S1D">Calculates rest durations from BPM and meter to position page turns at odd-page bottoms, with mirrored saddle-stitch margins for A4, B4, and 9×12″ concert stock.</p>
-                    </div>
-                  </li>
-                  <li>
-                    <span class="wf-step-num">2</span>
-                    <div>
-                      <strong data-i18n="wf3S2T">Historical crooks, keyless brass &amp; pitched cue clefs</strong>
-                      <p data-i18n="wf3S2D">Inserts transposed 70% cue notes ahead of ≥8-bar multirests with automatic clef switches, plus pitched entry cues for unpitched percussion.</p>
-                    </div>
-                  </li>
-                  <li>
-                    <span class="wf-step-num">3</span>
-                    <div>
-                      <strong data-i18n="wf3S3T">Bowing propagation, Divisi/a 2, Vi-de cuts &amp; errata diff</strong>
-                      <p data-i18n="wf3S3D">Propagates principal string bowings across section parts, handles div. / a 2 round-trips, diffs parts against full scores, and batch-exports PDF and .mscz sets.</p>
-                    </div>
-                  </li>
-                </ol>
-                <div class="wf-output-bar" data-i18n="wf3Out">Deliverable: Press-ready duplex orchestral part books (PDF) &amp; standard-order full score</div>
+                <h3>Concert-grade librarian tools without repetitive handwork</h3>
+                <p>Automate the highest-risk publishing routines in a symphony season so every stand receives readable, consistent parts before first rehearsal.</p>
+                <ul class="wf-points">
+                  <li><strong>Smart page turns and duplex booklets</strong><span>Align odd-page turns to rests (adding V.S. when active) across A4, B4, and 9×12″ concert stock.</span></li>
+                  <li><strong>Transposed cues and historical crooks</strong><span>Insert 70% transposed cue notes with cue clefs before long rests, plus 22 historical crooks and keyless brass.</span></li>
+                  <li><strong>Bowing sync and errata diff</strong><span>Propagate concertmaster bowings, compare full score against parts at concert pitch, and batch-export PDF sets.</span></li>
+                </ul>
               </div>
             </div>
           </div>
 
-          <!-- Panel 4 -->
           <div class="wf-panel" role="tabpanel" id="panel-jianpu" aria-labelledby="tab-jianpu" hidden="until-found">
-            <div class="wf-panel-inner">
-              <figure class="wf-media-frame">
-                <img src="../assets/wf-04-jianpu-vector.webp" alt="Graceful Melody bidirectional Staff and vector Jianpu conversion panel" width="1600" height="900" loading="lazy" decoding="async">
-                <figcaption class="wf-media-caption">
-                  <span data-i18n="wf4CapL">Native desktop capture · Movable/Fixed-Do polyphonic Staff ↔ Jianpu</span>
-                  <span class="mono">Staff ↔ Jianpu · A4 Vector PDF</span>
-                </figcaption>
+            <div class="wf-inner">
+              <figure class="wf-figure">
+                <img src="../assets/wf-04-jianpu-vector.webp" alt="Bidirectional Staff and Jianpu conversion panel with vector PDF export" width="1600" height="900" loading="lazy" decoding="async">
+                <figcaption>Movable-Do and Fixed-Do polyphonic Jianpu preview with round-trip staff conversion</figcaption>
               </figure>
               <div class="wf-story">
-                <h3 data-i18n="wf4Title">Bidirectional polyphonic Staff ↔ Jianpu for ensembles &amp; education</h3>
-                <p class="wf-story-lead" data-i18n="wf4Lead">Serve both Western staff and numbered-notation workflows from one source score: generate movable-Do or fixed-Do Jianpu with vector PDF export, or round-trip Jianpu drafts back to staff notation.</p>
-                <ol class="wf-steps">
-                  <li>
-                    <span class="wf-step-num">1</span>
-                    <div>
-                      <strong data-i18n="wf4S1T">Movable-Do &amp; Fixed-Do polyphonic rendering</strong>
-                      <p data-i18n="wf4S1D">Preserves key signatures, accidentals, octave dots, dotted rhythms, ties, and multi-voice alignment with an integrated zoomable preview.</p>
-                    </div>
-                  </li>
-                  <li>
-                    <span class="wf-step-num">2</span>
-                    <div>
-                      <strong data-i18n="wf4S2T">Editable Jianpu draft to standard 5-line staff</strong>
-                      <p data-i18n="wf4S2D">Edit or paste Jianpu text in the draft pane and convert directly into standard staff notation on the central canvas for full editing and playback.</p>
-                    </div>
-                  </li>
-                  <li>
-                    <span class="wf-step-num">3</span>
-                    <div>
-                      <strong data-i18n="wf4S3T">Publication-grade A4 vector Jianpu PDF</strong>
-                      <p data-i18n="wf4S3D">Pure vector typography and beam underlines remain sharp at any display magnification or commercial print resolution.</p>
-                    </div>
-                  </li>
-                </ol>
-                <div class="wf-output-bar" data-i18n="wf4Out">Deliverable: Press-ready A4 vector Jianpu PDF &amp; editable standard staff score</div>
+                <h3>Seamless Staff ↔ Jianpu conversion for cross-tradition ensembles</h3>
+                <p>Serve Western orchestral players, traditional Chinese ensembles, choirs, and classrooms from a single master score.</p>
+                <ul class="wf-points">
+                  <li><strong>Movable-Do and Fixed-Do rendering</strong><span>Preserves accidentals, octave dots, ties, rhythms, and polyphonic voice alignment.</span></li>
+                  <li><strong>Round-trip draft editing</strong><span>Edit numbered notation text and convert back to standard 5-line staff for full playback and engraving.</span></li>
+                  <li><strong>Publication-grade A4 vector PDF</strong><span>Crisp vector typography and rhythm underlines that stay razor-sharp in print.</span></li>
+                </ul>
               </div>
             </div>
           </div>
 
-          <!-- Panel 5 -->
           <div class="wf-panel" role="tabpanel" id="panel-pit" aria-labelledby="tab-pit" hidden="until-found">
-            <div class="wf-panel-inner">
-              <figure class="wf-media-frame">
-                <img src="../assets/wf-05-dark-pit.webp" alt="Graceful Melody low-glare orchestra pit dark theme and language switcher" width="1600" height="900" loading="lazy" decoding="async">
-                <figcaption class="wf-media-caption">
-                  <span data-i18n="wf5CapL">Native desktop capture · Low-glare Pit Dark theme &amp; 10-language switcher</span>
-                  <span class="mono">60fps Qt6 · Dark Studio · 10 Locales</span>
-                </figcaption>
+            <div class="wf-inner">
+              <figure class="wf-figure">
+                <img src="../assets/wf-05-dark-pit.webp" alt="Low-glare orchestra pit dark studio theme" width="1600" height="900" loading="lazy" decoding="async">
+                <figcaption>Low-glare dark workspace crafted for orchestra pits and late-night score prep</figcaption>
               </figure>
               <div class="wf-story">
-                <h3 data-i18n="wf5Title">Low-glare orchestra pit theme &amp; zero-restart 10-language collaboration</h3>
-                <p class="wf-story-lead" data-i18n="wf5Lead">Supports both daytime library preparation and dimly lit orchestra pits, enabling international touring ensembles to switch interface languages live without closing open scores.</p>
-                <ol class="wf-steps">
-                  <li>
-                    <span class="wf-step-num">1</span>
-                    <div>
-                      <strong data-i18n="wf5S1T">Warm Urtext Light &amp; Pit Dark studio themes</strong>
-                      <p data-i18n="wf5S1D">Dark chrome minimizes backstage glare during rehearsals while preserving clear contrast across the score canvas.</p>
-                    </div>
-                  </li>
-                  <li>
-                    <span class="wf-step-num">2</span>
-                    <div>
-                      <strong data-i18n="wf5S2T">Zero-restart 10-language hot switching</strong>
-                      <p data-i18n="wf5S2D">Panels, dialogs, tooltips, and native OS menu bars update instantaneously alongside official MuseScore locale packs.</p>
-                    </div>
-                  </li>
-                  <li>
-                    <span class="wf-step-num">3</span>
-                    <div>
-                      <strong data-i18n="wf5S3T">Crash-safe autosave recovery &amp; diagnostics</strong>
-                      <p data-i18n="wf5S3D">Built-in recovery banner, crash minidump handling, and one-click diagnostic packaging safeguard concert-week edits.</p>
-                    </div>
-                  </li>
-                </ol>
-                <div class="wf-output-bar" data-i18n="wf5Out">Deliverable: Dependable multilingual desktop workstation for touring &amp; resident ensembles</div>
+                <h3>Built for orchestra pits and international ensembles</h3>
+                <p>Switch effortlessly between warm archival ivory and low-glare dark mode, or change interface languages live without restarting.</p>
+                <ul class="wf-points">
+                  <li><strong>Orchestra-pit dark theme</strong><span>Reduces stray screen glare in dark backstage and pit environments while keeping notation legible.</span></li>
+                  <li><strong>Live 10-language switching</strong><span>Switch sidebars, dialogs, and native menus instantly across ten conservatory-verified languages.</span></li>
+                  <li><strong>Built-in SoundFonts and VST3</strong><span>Ships with two preloaded orchestral SoundFonts plus native VST3 hosting out of the box.</span></li>
+                </ul>
               </div>
             </div>
           </div>
@@ -546,220 +435,145 @@
       </div>
     </section>
 
-    <!-- Band 4: Cross-Platform Architecture & 10-Language Conservatory Matrix -->
-    <section id="platforms" class="dossier-band">
+    <!-- Band 4: Cross-Platform & 10-Language Specimen -->
+    <section id="studio" class="band band-stone">
       <div class="wrap">
-        <div class="section-head">
-          <div>
-            <h2 data-i18n="platTitle">Unified Windows &amp; macOS Native Architecture + 10 Conservatory Languages</h2>
-            <p data-i18n="platLead">Both desktop platforms compile from the same C++20/Qt6/Rust/Python codebase for consistent behavior, layouts, and I/O fidelity. All 1,079 UI entries (10,790 strings) are proofread against conservatory terminology.</p>
-          </div>
+        <div class="section-intro">
+          <h2>One workstation across<br>Windows, macOS, and ten languages.</h2>
+          <p>Identical workflows, layouts, and file fidelity on both platforms—proofread against conservatory musical terminology in every locale.</p>
         </div>
 
-        <div class="dossier-split">
-          <div class="dossier-sheet">
-            <h3 data-i18n="archTitle">Cross-Platform Native Stack (Win x64 · macOS Apple Silicon)</h3>
-            <p data-i18n="archDesc">Respects native OS conventions (Ctrl/Cmd shortcuts and macOS global menu bar) while keeping every feature module, librarian algorithm, file format, and OMR workflow consistent across platforms.</p>
-            <dl class="spec-dl">
+        <div class="studio-split">
+          <div>
+            <figure class="parity-figure">
+              <img src="../assets/wf-06-multilang-en.webp" alt="Graceful Melody running live in native English UI" width="1400" height="933" loading="lazy" decoding="async">
+              <figcaption>Switch across all ten languages live from the title bar with synced native menus</figcaption>
+            </figure>
+
+            <dl class="spec-list">
               <div class="spec-row">
-                <dt data-i18n="sp1K">Notation Core</dt>
-                <dd data-i18n="sp1V">60fps C++20 / Qt 6.10.2 deeply integrated with MuseScore 4.7.8 engraving and playback—no separate MuseScore installation required.</dd>
+                <dt>Platforms</dt>
+                <dd>Windows 10/11 (x64) and macOS (Apple Silicon) self-contained installers—no separate MuseScore or Python setup.</dd>
               </div>
               <div class="spec-row">
-                <dt data-i18n="sp2K">Validation &amp; Logic</dt>
-                <dd data-i18n="sp2V">Native Rust binary (symscore_rs) for ~2ms theory and image validation paired with an embedded self-contained Python librarian engine.</dd>
+                <dt>Built-In Core</dt>
+                <dd>Integrates MuseScore Studio 4.7.8 engraving, native VST3 plugins, and two preloaded orchestral SoundFonts.</dd>
               </div>
               <div class="spec-row">
-                <dt data-i18n="sp3K">Self-Contained Kits</dt>
-                <dd data-i18n="sp3V">Zero-setup Windows x64 installer (.exe) and native macOS Apple Silicon bundle (.app / .dmg) ready out of the box.</dd>
-              </div>
-              <div class="spec-row">
-                <dt data-i18n="sp4K">OS Data Hygiene</dt>
-                <dd data-i18n="sp4V">Standard AppData on Windows and ~/Library/Application Support/GracefulMelody on macOS, with isolated profiles and crash recovery.</dd>
-              </div>
-              <div class="spec-row">
-                <dt data-i18n="sp5K">Complete I/O</dt>
-                <dd data-i18n="sp5V">Inputs: .mscz, .musicxml, .mxl, PDF, PNG, JPG. Outputs: duplex part PDFs, vector Jianpu PDF, MusicXML, .mscz, and audio.</dd>
+                <dt>Formats</dt>
+                <dd>Imports PDF, PNG, JPG, .mscz, MusicXML, and .mxl; exports duplex part-book PDFs, vector Jianpu PDFs, MusicXML, and .mscz.</dd>
               </div>
             </dl>
-            <figure class="i18n-proof-figure">
-              <img src="../assets/wf-00-main.webp" alt="Graceful Melody unified desktop workstation" width="1600" height="870" loading="lazy" decoding="async">
-              <figcaption data-i18n="archCap">Unified native workspace: 6-tab left rail, central dual-page score canvas, and right librarian dock stay consistent across Windows and macOS.</figcaption>
-            </figure>
           </div>
 
-          <div class="dossier-sheet">
-            <h3 data-i18n="i18nTitle">10-Language Conservatory Glossary (10,790 Proofread Strings)</h3>
-            <p data-i18n="i18nDesc">Reviewed against conservatory and orchestral conventions across German, French, Italian, English, Japanese, Korean, Russian, Spanish, and Simplified/Traditional Chinese.</p>
-
-            <div class="lang-matrix" id="langMatrix" aria-label="10-language conservatory terminology specimens">
-              <div class="lang-cell">
-                <div class="lang-cell-head"><strong>简体中文</strong><span class="lang-code-tag">zh_CN</span></div>
-                <span class="lang-terms">总谱 · 分谱 · 移调 · 提示音 · 弓法 · 翻谱点</span>
-              </div>
-              <div class="lang-cell">
-                <div class="lang-cell-head"><strong>繁體中文</strong><span class="lang-code-tag">zh_TW</span></div>
-                <span class="lang-terms">總譜 · 分譜 · 移調 · 提示音 · 弓法 · 翻頁點</span>
-              </div>
-              <div class="lang-cell">
-                <div class="lang-cell-head"><strong>English</strong><span class="lang-code-tag">en</span></div>
-                <span class="lang-terms">Full Score · Parts · Transpose · Cue Notes · Bowing</span>
-              </div>
-              <div class="lang-cell">
-                <div class="lang-cell-head"><strong>日本語</strong><span class="lang-code-tag">ja</span></div>
-                <span class="lang-terms">総譜 · パート譜 · 移調 · キュー音符 · ボーイング</span>
-              </div>
-              <div class="lang-cell">
-                <div class="lang-cell-head"><strong>한국어</strong><span class="lang-code-tag">ko</span></div>
-                <span class="lang-terms">총보 · 파트보 · 이조 · 큐 노트 · 보잉</span>
-              </div>
-              <div class="lang-cell">
-                <div class="lang-cell-head"><strong>Français</strong><span class="lang-code-tag">fr</span></div>
-                <span class="lang-terms">Partition · Parties séparées · Petites notes · Coups d’archet</span>
-              </div>
-              <div class="lang-cell">
-                <div class="lang-cell-head"><strong>Deutsch</strong><span class="lang-code-tag">de</span></div>
-                <span class="lang-terms">Partitur · Stimmen · Stichnoten · Strichbezeichnung</span>
-              </div>
-              <div class="lang-cell">
-                <div class="lang-cell-head"><strong>Italiano</strong><span class="lang-code-tag">it</span></div>
-                <span class="lang-terms">Partitura · Parti staccate · Note guida · Arcate</span>
-              </div>
-              <div class="lang-cell">
-                <div class="lang-cell-head"><strong>Español</strong><span class="lang-code-tag">es</span></div>
-                <span class="lang-terms">Partitura · Particellas · Notas guía · Arcos</span>
-              </div>
-              <div class="lang-cell">
-                <div class="lang-cell-head"><strong>Русский</strong><span class="lang-code-tag">ru</span></div>
-                <span class="lang-terms">Партитура · Партии · Реплики · Штрихи</span>
-              </div>
+          <div>
+            <h3 class="specimen-head">Conservatory Terminology Across 10 Locales</h3>
+            <div class="specimen-table">
+              <div class="specimen-row"><span class="specimen-lang">English</span><span class="specimen-terms">Full Score · Parts · Transpose · Cue Notes · Bowing</span></div>
+              <div class="specimen-row"><span class="specimen-lang">Deutsch</span><span class="specimen-terms">Partitur · Stimmen · Transposition · Stichnoten · Striche</span></div>
+              <div class="specimen-row"><span class="specimen-lang">Français</span><span class="specimen-terms">Partition · Parties séparées · Petites notes · Coups d’archet</span></div>
+              <div class="specimen-row"><span class="specimen-lang">Italiano</span><span class="specimen-terms">Partitura · Parti staccate · Note guida · Arcate</span></div>
+              <div class="specimen-row"><span class="specimen-lang">Español</span><span class="specimen-terms">Partitura · Particellas · Notas guía · Arcos</span></div>
+              <div class="specimen-row"><span class="specimen-lang">Русский</span><span class="specimen-terms">Партитура · Партии · Реплики · Штрихи</span></div>
+              <div class="specimen-row"><span class="specimen-lang">日本語</span><span class="specimen-terms">総譜 · パート譜 · 移調 · キュー音符 · ボーイング</span></div>
+              <div class="specimen-row"><span class="specimen-lang">한국어</span><span class="specimen-terms">총보 · 파트보 · 이조 · 큐 음표 · 보잉</span></div>
+              <div class="specimen-row"><span class="specimen-lang">简体中文</span><span class="specimen-terms">总谱 · 分谱 · 移调 · 提示音 · 弓法 · 翻谱点</span></div>
+              <div class="specimen-row"><span class="specimen-lang">繁體中文</span><span class="specimen-terms">總譜 · 分譜 · 移調 · 提示音 · 弓法 · 翻頁點</span></div>
             </div>
-
-            <figure class="i18n-proof-figure">
-              <img src="../assets/wf-06-multilang-en.webp" alt="Graceful Melody live zero-restart English interface" width="1400" height="933" loading="lazy" decoding="async">
-              <figcaption data-i18n="i18nCap">Zero-restart English switch captured live from the workstation—side panels and native OS menus refresh in sync.</figcaption>
-            </figure>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Band 5: Licensing & Download -->
-    <section id="download" class="license-band">
+    <!-- Band 5: Download & Licensing -->
+    <section id="download" class="band band-ivory">
       <div class="wrap">
-        <div class="section-head">
-          <div>
-            <h2 data-i18n="dlTitle">Transparent Open-Source &amp; Cloud Engine Boundaries</h2>
-            <p data-i18n="dlLead">The complete desktop score workstation is permanently free and open source under GNU GPL v3.0. GracefulOMR Pro is offered as an optional independent cloud GPU service with complimentary device trials.</p>
-          </div>
+        <div class="section-intro">
+          <h2>Open-source workstation,<br>optional cloud OMR.</h2>
+          <p>All engraving, orchestral part publishing, Jianpu conversion, and offline OMR are permanently free under GNU GPL v3.0. Cloud GPU recognition is offered separately on demand.</p>
         </div>
 
-        <div class="license-grid">
-          <article class="edition-panel">
-            <div class="edition-top">
-              <h3 data-i18n="edFreeTitle">Graceful Melody Workstation v1.0.0-beta2</h3>
-              <span class="edition-price free" data-i18n="edFreeBadge">GNU GPL v3.0 · Free &amp; Open Source</span>
+        <div class="edition-grid">
+          <article class="edition-card">
+            <div class="edition-head">
+              <h3>Graceful Melody Workstation</h3>
+              <span class="edition-tag is-free">GNU GPL v3.0 · Free</span>
             </div>
-            <p class="edition-desc" data-i18n="edFreeDesc">Runs 100% offline for engraving, orchestral publishing, Staff ↔ Jianpu conversion, and baseline OMR—with zero feature locks, watermarks, or promotional popups.</p>
-            <ul class="edition-list">
-              <li>
-                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
-                <span data-i18n="edFree1">Full 60fps integrated MuseScore 4.7.8 engraving, native VST3 3.7.12 plugin host, and built-in MS Basic + FluidR3Mono GM SoundFonts</span>
-              </li>
-              <li>
-                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
-                <span data-i18n="edFree2">Complete orchestral librarian suite (part split/merge, Verso turns, duplex gutters, cue clefs, bowing propagation, errata diff)</span>
-              </li>
-              <li>
-                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
-                <span data-i18n="edFree3">Bidirectional polyphonic Staff ↔ Jianpu, A4 vector PDF export, and ~2ms Rust validation</span>
-              </li>
-              <li>
-                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
-                <span data-i18n="edFree4">Built-in offline HOMR baseline, pixel-grounded scan proofreader, and 10 conservatory languages</span>
-              </li>
-              <li>
-                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
-                <span data-i18n="edFree5">Every installed device includes 3 complimentary GracefulOMR Pro cloud trials (up to 10 pages each)</span>
-              </li>
+            <p class="edition-lead">Download and work completely offline with zero watermarks, zero feature locks, and zero nag screens.</p>
+            <ul class="check-list">
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>Full engraving core, native VST3 plugins, and two preloaded orchestral SoundFonts</span></li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>Complete orchestral librarian suite (parts, page turns, cues, bowings, errata, booklets)</span></li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>Bidirectional Staff ↔ Jianpu, A4 vector PDF export, and real-time theory validation</span></li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>Built-in offline HOMR plus 3 free GracefulOMR Pro cloud trials per device</span></li>
             </ul>
             <div class="edition-actions">
-              <a class="btn btn-primary" href="https://github.com/swy2018/graceful-melody/releases/tag/v1.0.0-beta2" target="_blank" rel="noopener noreferrer" data-i18n="btnWinDl">Download Windows x64 Installer</a>
-              <a class="btn btn-secondary" href="https://github.com/swy2018/graceful-melody/releases/tag/v1.0.0-beta2" target="_blank" rel="noopener noreferrer" data-i18n="btnMacDl">Download macOS (.dmg)</a>
+              <a class="btn btn-primary" href="https://github.com/swy2018/graceful-melody/releases/tag/v1.0.0-beta2" target="_blank" rel="noopener noreferrer">Windows (.exe)</a>
+              <a class="btn btn-secondary" href="https://github.com/swy2018/graceful-melody/releases/tag/v1.0.0-beta2" target="_blank" rel="noopener noreferrer">macOS (.dmg)</a>
             </div>
-            <p class="privacy-note" data-i18n="edFreeNote">Source code, installers, and SHA-256 checksums published on GitHub (swy2018/graceful-melody).</p>
+            <p class="edition-foot">Current public preview: v1.0.0-beta2 · Source code and checksums published on GitHub.</p>
           </article>
 
-          <article class="edition-panel is-pro">
-            <div class="edition-top">
-              <h3 data-i18n="edProTitle">GracefulOMR Pro Cloud Recognition Service</h3>
-              <span class="edition-price pro" data-i18n="edProBadge">Independent Cloud · 3 Free Trials</span>
+          <article class="edition-card is-pro">
+            <div class="edition-head">
+              <h3>GracefulOMR Pro Cloud</h3>
+              <span class="edition-tag is-pro">3 Free Trials</span>
             </div>
-            <p class="edition-desc" data-i18n="edProDesc">Proprietary 8B vision-geometry OMR engine designed for handwritten scores, historical scans, and multi-staff works—hosted on Alibaba Cloud Singapore for reliable regional and global access.</p>
-            <div class="tier-strip" id="proTierStrip" aria-label="GracefulOMR Pro licensing tiers">
-              <div class="tier-box">
-                <span class="tier-name" data-i18n="tierDay">Day Pass (Urgent Project)</span>
-                <span class="tier-val">¥28</span>
-                <span class="tier-note" data-i18n="tierDayNote">24h unlimited pages</span>
+            <p class="edition-lead">High-accuracy cloud recognition for full orchestral scores, archival scans, and manuscripts (3 free trials per device, up to 10 pages each), accessible directly worldwide.</p>
+            <div class="tier-row">
+              <div class="tier-cell">
+                <span class="tier-name">Day Pass</span>
+                <span class="tier-price">CN¥28</span>
+                <span class="tier-note">24h unlimited pages</span>
               </div>
-              <div class="tier-box featured">
-                <span class="tier-name" data-i18n="tierMonth">Month Pass (Season)</span>
-                <span class="tier-val">¥58</span>
-                <span class="tier-note" data-i18n="tierMonthNote">Instant activation code</span>
+              <div class="tier-cell is-featured">
+                <span class="tier-name">Month Pass</span>
+                <span class="tier-price">CN¥58</span>
+                <span class="tier-note">Best for concert seasons</span>
               </div>
-              <div class="tier-box">
-                <span class="tier-name" data-i18n="tierYear">Year Pass (Institution)</span>
-                <span class="tier-val">¥598</span>
-                <span class="tier-note" data-i18n="tierYearNote">Up to 2 devices</span>
+              <div class="tier-cell">
+                <span class="tier-name">Year Pass</span>
+                <span class="tier-price">CN¥598</span>
+                <span class="tier-note">Up to 2 workstations</span>
               </div>
             </div>
-            <ul class="edition-list">
-              <li>
-                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
-                <span data-i18n="edPro1">Outperforms built-in baseline across all 5 suites (4.57× handwritten multi-staff, 82.52% OLiMPiC, +14.89% archival ALS)</span>
-              </li>
-              <li>
-                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
-                <span data-i18n="edPro2">Accepts up to 45MP (600 DPI archival scans) directly, returning per-bar confidence heatmaps and scan-pixel review markers</span>
-              </li>
-              <li>
-                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
-                <span data-i18n="edPro3">Activate inside the workstation with an Afdian key—no mandatory cloud account required</span>
-              </li>
+            <ul class="check-list">
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>Leads offline OMR across all five benchmarks; accepts archival scans up to 600 DPI</span></li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>No extra cloud account required—paste your activation code directly in Score Intake</span></li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg><span>Zero retention: only selected pages are sent and deleted immediately after recognition</span></li>
             </ul>
             <div class="edition-actions">
-              <a class="btn btn-primary" href="https://afdian.com/a/swy2026" target="_blank" rel="noopener noreferrer" data-i18n="btnAfdian">Get Activation Code on Afdian</a>
+              <a class="btn btn-primary" href="https://afdian.com/a/swy2026" target="_blank" rel="noopener noreferrer">Get Activation Code</a>
             </div>
-            <p class="privacy-note" data-i18n="edProPrivacy">Zero-Retention Data Commitment: Only user-selected pages are transmitted; images and buffers are purged immediately after returning MusicXML and are never stored or used for training.</p>
+            <p class="edition-foot">Codes are delivered automatically via Afdian immediately after checkout.</p>
           </article>
         </div>
       </div>
     </section>
-    <!-- Band 6: Searchable Conservatory & Licensing FAQ -->
-    <section id="faq" class="faq-band">
+
+    <!-- Band 6: Concise FAQ -->
+    <section id="faq" class="band band-stone">
       <div class="wrap">
-        <div class="section-head">
-          <div>
-            <h2 data-i18n="faqTitle">Frequently Asked Questions</h2>
-            <p data-i18n="faqLead">Clear answers on licensing, OMR accuracy scope, cross-platform builds, and zero-retention score privacy.</p>
-          </div>
+        <div class="section-intro">
+          <h2>Frequently asked questions</h2>
+          <p>Licensing, recognition boundaries, platform compatibility, and privacy for unpublished scores.</p>
         </div>
+
         <div class="faq-list">
-          <details class="faq-item" open>
-            <summary data-i18n="faqQ1">Is Graceful Melody free to use?</summary>
-            <p data-i18n="faqA1">Yes. The desktop orchestral workstation is permanently free and open source under GNU GPL v3.0, including MuseScore 4.7.8 engraving, the full orchestral librarian suite, Staff ↔ Jianpu conversion, ~2 ms Rust validation, and built-in offline HOMR. Every device also receives 3 complimentary GracefulOMR Pro cloud trials.</p>
+          <details class="faq-item" name="faq" open>
+            <summary>Is the Graceful Melody desktop workstation free?</summary>
+            <p>Yes. The desktop workstation is permanently free and open source under GNU GPL v3.0, including full engraving, orchestral librarian tools, Staff/Jianpu conversion, instant theory checks, and built-in offline HOMR. Optional cloud GracefulOMR Pro includes 3 free trials per device (up to 10 pages each).</p>
           </details>
-          <details class="faq-item">
-            <summary data-i18n="faqQ2">How does GracefulOMR Pro compare to HOMR and Audiveris?</summary>
-            <p data-i18n="faqA2">Across 5 disjoint benchmarks, GracefulOMR Pro leads open-source baselines: 97.41% strict F1 on D3 classical prints (+5.49% vs. HOMR), 4.57× on unseen handwritten &amp; multi-staff systems, 256/256 exact notes on the coffee-stained Mozart K. 155 quartet scan, and 4/4 zero false notes on non-music controls.</p>
+          <details class="faq-item" name="faq">
+            <summary>How does GracefulOMR Pro differ from offline HOMR?</summary>
+            <p>Built-in offline HOMR is suited to clean printed single-staff passages. GracefulOMR Pro targets orchestral full scores, historical prints, degraded archival scans, and handwritten scores—reaching 97.41% on unseen classical prints and 4.57× the offline baseline on handwritten multi-staff scores.</p>
           </details>
-          <details class="faq-item">
-            <summary data-i18n="faqQ3">Which platforms and file formats are supported?</summary>
-            <p data-i18n="faqA3">Self-contained installers are provided for Windows x64 (.exe) and macOS Apple Silicon (.dmg) with no separate MuseScore or Python setup. Inputs include PDF, PNG, JPG, .mscz, .musicxml, and .mxl; outputs include MusicXML, .mscz, duplex orchestral part PDFs, and A4 vector Jianpu PDFs.</p>
+          <details class="faq-item" name="faq">
+            <summary>Which platforms and file formats are supported?</summary>
+            <p>Self-contained installers are provided for Windows x64 (.exe) and macOS Apple Silicon (.dmg) with no separate MuseScore or Python installation required. Imports PDF, PNG, JPG, .mscz, MusicXML, and .mxl; exports MusicXML, .mscz, duplex part-book PDFs, and vector Jianpu PDFs.</p>
           </details>
-          <details class="faq-item">
-            <summary data-i18n="faqQ4">Are unpublished orchestral scores stored on the cloud?</summary>
-            <p data-i18n="faqA4">No. Only user-selected pages are transmitted for GracefulOMR Pro recognition, and all images and buffers are purged immediately after returning MusicXML — never stored or used for training. Engraving, librarian tasks, and offline HOMR run 100% locally.</p>
+          <details class="faq-item" name="faq">
+            <summary>Are unpublished scores kept private during cloud OMR?</summary>
+            <p>Yes. Only the pages you select are uploaded and deleted immediately once recognition finishes—never stored or used for model training. All engraving, part layout, and offline OMR remain strictly local.</p>
           </details>
         </div>
       </div>
@@ -768,15 +582,16 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <div class="footer-brand">
-        <strong data-i18n="footerTitle">Graceful Melody · 丝竹雅韵 v1.0.0-beta2 · Wanyan Su Software Studio</strong>
-        <p data-i18n="footerP1">Created by Wanyan Su (Wanyan Su Software Studio). The desktop workstation is open-source under GNU GPL v3.0 (integrating MuseScore 4.7.8); GracefulOMR Pro is an independent proprietary cloud OMR service connected via the documented HTTP protocol.</p>
-        <p data-i18n="footerP2">The Chinese name “丝竹雅韵” originates from the music performance and score collection feature in Where Winds Meet (《燕云十六声》).</p>
+      <div class="footer-colophon">
+        <strong>Graceful Melody · 丝竹雅韵 · Wanyan Su Software Studio</strong>
+        <p>Author: Wanyan Su. The desktop workstation is open source under GNU GPL v3.0 and incorporates MuseScore Studio 4.7.8. GracefulOMR Pro is an independent hosted cloud recognition service.</p>
+        <p>The Chinese title “丝竹雅韵” originates from the music performance and score collection feature in <em>Where Winds Meet</em>.</p>
       </div>
       <div class="footer-links">
         <a href="https://github.com/swy2018/graceful-melody" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://github.com/swy2018/graceful-melody/releases/tag/v1.0.0-beta2" target="_blank" rel="noopener noreferrer" data-i18n="footerRel">Releases</a>
-        <a href="https://afdian.com/a/swy2026" target="_blank" rel="noopener noreferrer" data-i18n="footerAfdian">Afdian Licensing</a>
+        <a href="https://github.com/swy2018/graceful-melody/releases/tag/v1.0.0-beta2" target="_blank" rel="noopener noreferrer">Releases</a>
+        <a href="https://afdian.com/a/swy2026" target="_blank" rel="noopener noreferrer">Afdian</a>
+        <a href="../" hreflang="zh-CN">中文</a>
       </div>
     </div>
   </footer>
