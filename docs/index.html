@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>丝竹雅韵 Graceful Melody — 专业交响乐团谱务工作站与光学乐谱识别（OMR）引擎</title>
-  <meta name="description" id="metaDesc" content="丝竹雅韵（Graceful Melody）v1.0.0-beta1：免费开源的专业交响乐团谱务工作站与高精度光学乐谱识别（OMR）引擎。原生融合 MuseScore 4.7.8 与毫秒级 Rust 乐理校验，支持 PDF/扫描/手写乐谱转 MusicXML、分谱制作、五线谱转简谱，兼容 Windows x64 与 macOS Apple Silicon。">
+  <meta name="description" id="metaDesc" content="丝竹雅韵（Graceful Melody）v1.0.0-beta2：免费开源的专业交响乐团谱务工作站与高精度光学乐谱识别（OMR）引擎。原生融合 MuseScore 4.7.8 与毫秒级 Rust 乐理校验，支持 PDF/扫描/手写乐谱转 MusicXML、分谱制作、五线谱转简谱，兼容 Windows x64 与 macOS Apple Silicon。">
   <meta name="keywords" content="丝竹雅韵,Graceful Melody,谱务软件,交响乐团谱务,光学乐谱识别,OMR,乐谱识别,五线谱识别,手写乐谱识别,五线谱转简谱,PDF转MusicXML,MuseScore,分谱制作,制谱软件,苏晚颜软件工作室">
   <meta name="author" content="Wanyan Su (苏晚颜软件工作室)">
   <meta name="robots" content="index,follow,max-image-preview:large">
@@ -50,12 +50,12 @@
         "applicationCategory": "MultimediaApplication",
         "applicationSubCategory": "Music Notation & Optical Music Recognition (OMR)",
         "operatingSystem": "Windows 10, Windows 11 (x64), macOS (Apple Silicon arm64)",
-        "softwareVersion": "1.0.0-beta1",
+        "softwareVersion": "1.0.0-beta2",
         "license": "https://www.gnu.org/licenses/gpl-3.0.html",
         "isAccessibleForFree": true,
         "inLanguage": ["zh-CN", "zh-TW", "en", "ja", "ko", "fr", "de", "it", "es", "ru"],
         "url": "https://swy2018.github.io/graceful-melody-site/",
-        "downloadUrl": "https://github.com/swy2018/graceful-melody/releases/tag/v1.0.0-beta1",
+        "downloadUrl": "https://github.com/swy2018/graceful-melody/releases/tag/v1.0.0-beta2",
         "codeRepository": "https://github.com/swy2018/graceful-melody",
         "screenshot": "https://swy2018.github.io/graceful-melody-site/assets/og-zh.jpg",
         "description": "面向交响乐团、音乐学院与专业制谱机构的一体化桌面谱务工作站与光学乐谱识别（OMR）引擎，融合 MuseScore 4.7.8、Rust 毫秒级校验、分谱出版与五线谱/简谱互转。",
@@ -119,7 +119,7 @@
         <img class="brand-logo" src="assets/graceful-icon.png" alt="丝竹雅韵徽标" width="34" height="34">
         <span class="brand-text">
           <span class="brand-name" data-i18n="brandName">丝竹雅韵 · Graceful Melody</span>
-          <span class="brand-ver">v1.0.0-beta1 · Win &amp; macOS</span>
+          <span class="brand-ver">v1.0.0-beta2 · Win &amp; macOS</span>
         </span>
       </a>
 
@@ -137,7 +137,7 @@
           <a class="lang-btn" href="./" hreflang="zh-CN" data-lang="zh" aria-pressed="true">中文</a>
           <a class="lang-btn" href="en/" hreflang="en" data-lang="en" aria-pressed="false">EN</a>
         </div>
-        <a class="btn btn-primary btn-sm nav-cta-desktop" href="#download" data-i18n="navCta">下载 v1.0.0-beta1</a>
+        <a class="btn btn-primary btn-sm nav-cta-desktop" href="#download" data-i18n="navCta">下载 v1.0.0-beta2</a>
       </div>
     </div>
   </header>
@@ -334,7 +334,7 @@
         </div>
 
         <p class="bench-footnote" data-i18n="benchFootnote">
-          评测与能力边界说明：第 2–5 项均为新加坡线上生产网关单次实时推理实测数据（无离线多次采样）；第 1 项为严格独立未见作品集 BF16 基准。当前 v1.0.0-beta1 在古典印刷谱、百年历史扫谱与复杂倾斜污渍多声部总谱上已达到高实用准确度；对于非受限自由笔迹手写手稿（HWM），虽在节奏型、连线与声部框架上达到基线 3.48–4.57 倍领先，但单音音高仍存在误差，须通过工作站内置的像素级原稿对照校对台完成人工终审（手写音高精度将在后续版本持续专项攻关）。
+          评测与能力边界说明：第 2–5 项均为新加坡线上生产网关单次实时推理实测数据（无离线多次采样）；第 1 项为严格独立未见作品集 BF16 基准。当前 v1.0.0-beta2 在古典印刷谱、百年历史扫谱与复杂倾斜污渍多声部总谱上已达到高实用准确度；对于非受限自由笔迹手写手稿（HWM），虽在节奏型、连线与声部框架上达到基线 3.48–4.57 倍领先，但单音音高仍存在误差，须通过工作站内置的像素级原稿对照校对台完成人工终审（手写音高精度将在后续版本持续专项攻关）。
         </p>
       </div>
     </section>
@@ -346,7 +346,7 @@
           <div>
             <h2 data-i18n="wfTitle">五类核心业务场景实景流程</h2>
             <p data-i18n="wfLead">
-              以下界面均采自丝竹雅韵 v1.0.0-beta1 原生桌面端真实运行截图。切换标签即可查阅从纸质/电子输入、人工复核到分谱交付的完整工作流。
+              以下界面均采自丝竹雅韵 v1.0.0-beta2 原生桌面端真实运行截图。切换标签即可查阅从纸质/电子输入、人工复核到分谱交付的完整工作流。
             </p>
           </div>
         </div>
@@ -697,7 +697,7 @@
         <div class="license-grid">
           <article class="edition-panel">
             <div class="edition-top">
-              <h3 data-i18n="edFreeTitle">丝竹雅韵桌面工作站 v1.0.0-beta1</h3>
+              <h3 data-i18n="edFreeTitle">丝竹雅韵桌面工作站 v1.0.0-beta2</h3>
               <span class="edition-price free" data-i18n="edFreeBadge">GNU GPL v3.0 · 免费开源</span>
             </div>
             <p class="edition-desc" data-i18n="edFreeDesc">
@@ -706,7 +706,7 @@
             <ul class="edition-list">
               <li>
                 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
-                <span data-i18n="edFree1">完整 60fps 融合 MuseScore 4.7.8 制谱编辑、音频回放与导出</span>
+                <span data-i18n="edFree1">完整 60fps 融合 MuseScore 4.7.8 制谱核心、原生 VST3 宿主插件及内置 MS Basic + FluidR3Mono GM 音色库</span>
               </li>
               <li>
                 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
@@ -722,12 +722,12 @@
               </li>
               <li>
                 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
-                <span data-i18n="edFree5">每台安装设备默认附赠 3 次 GracefulOMR Pro 全功能云端试识</span>
+                <span data-i18n="edFree5">每台安装设备默认附赠 3 次 GracefulOMR Pro 云端试识（单次最高 10 页）</span>
               </li>
             </ul>
             <div class="edition-actions">
-              <a class="btn btn-primary" href="https://github.com/swy2018/graceful-melody/releases/tag/v1.0.0-beta1" target="_blank" rel="noopener noreferrer" data-i18n="btnWinDl">下载 Windows x64 安装包</a>
-              <a class="btn btn-secondary" href="https://github.com/swy2018/graceful-melody/releases/tag/v1.0.0-beta1" target="_blank" rel="noopener noreferrer" data-i18n="btnMacDl">下载 macOS (.dmg)</a>
+              <a class="btn btn-primary" href="https://github.com/swy2018/graceful-melody/releases/tag/v1.0.0-beta2" target="_blank" rel="noopener noreferrer" data-i18n="btnWinDl">下载 Windows x64 安装包</a>
+              <a class="btn btn-secondary" href="https://github.com/swy2018/graceful-melody/releases/tag/v1.0.0-beta2" target="_blank" rel="noopener noreferrer" data-i18n="btnMacDl">下载 macOS (.dmg)</a>
             </div>
             <p class="privacy-note" data-i18n="edFreeNote">公开源码、双平台安装包与 SHA-256 校验值均发布于 GitHub（swy2018/graceful-melody）。</p>
           </article>
@@ -815,13 +815,13 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <div class="footer-brand">
-        <strong data-i18n="footerTitle">丝竹雅韵 · Graceful Melody v1.0.0-beta1 · 苏晚颜软件工作室出品</strong>
+        <strong data-i18n="footerTitle">丝竹雅韵 · Graceful Melody v1.0.0-beta2 · 苏晚颜软件工作室出品</strong>
         <p data-i18n="footerP1">作者：Wanyan Su（苏晚颜软件工作室）。桌面谱务工作站依据 GNU GPL v3.0 协议开源，深度融合 MuseScore 4.7.8 制谱引擎；GracefulOMR Pro 为独立托管闭源云端识谱服务，通过公开 HTTP 协议与工作站解耦通信。</p>
         <p data-i18n="footerP2">名称“丝竹雅韵”源自《燕云十六声》（Where Winds Meet）中的乐谱演奏与曲谱雅集玩法。</p>
       </div>
       <div class="footer-links">
         <a href="https://github.com/swy2018/graceful-melody" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://github.com/swy2018/graceful-melody/releases/tag/v1.0.0-beta1" target="_blank" rel="noopener noreferrer" data-i18n="footerRel">版本发布</a>
+        <a href="https://github.com/swy2018/graceful-melody/releases/tag/v1.0.0-beta2" target="_blank" rel="noopener noreferrer" data-i18n="footerRel">版本发布</a>
         <a href="https://afdian.com/a/swy2026" target="_blank" rel="noopener noreferrer" data-i18n="footerAfdian">爱发电授权</a>
       </div>
     </div>
