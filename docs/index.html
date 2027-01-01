@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>丝竹雅韵 · Graceful Melody v1.0.0 — 最强专业谱务工作站 + 最强 OMR 识别引擎</title>
-  <meta name="description" id="metaDesc" content="丝竹雅韵 Graceful Melody v1.0.0：原生 60fps 融合 MuseScore 4.7.8 与 Rust 实时校验的交响乐团专业谱务工作站，搭载 5 项全胜实测的 GracefulOMR Pro 8B 旗舰识谱引擎。Windows &amp; macOS 严格一致，10 国音乐学院词典级多语言。">
+  <title>丝竹雅韵 · Graceful Melody v1.0.0-beta1 — 专业交响乐团谱务工作站与光学乐谱识别引擎</title>
+  <meta name="description" id="metaDesc" content="丝竹雅韵 Graceful Melody v1.0.0-beta1：面向交响乐团、音乐学院与专业制谱机构的一体化桌面谱务工作站与光学乐谱识别引擎。原生融合 MuseScore 4.7.8 与 Rust 乐理校验，支持 Windows x64 与 macOS Apple Silicon，内置 10 国音乐学院术语界面。">
   <link rel="icon" type="image/png" href="assets/graceful-icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -17,15 +17,15 @@
         <img class="brand-logo" src="assets/graceful-icon.png" alt="丝竹雅韵徽标" width="34" height="34">
         <span class="brand-text">
           <span class="brand-name" data-i18n="brandName">丝竹雅韵 · Graceful Melody</span>
-          <span class="brand-ver">v1.0.0 · Win &amp; macOS</span>
+          <span class="brand-ver">v1.0.0-beta1 · Win &amp; macOS</span>
         </span>
       </a>
 
       <nav id="mainNav" aria-label="主导航">
         <ul class="nav-links">
-          <li><a href="#benchmarks" data-i18n="navBench">5 项实测对比</a></li>
-          <li><a href="#workflows" data-i18n="navWorkflow">真实工作流</a></li>
-          <li><a href="#platforms" data-i18n="navPlatform">双平台与 10 国语言</a></li>
+          <li><a href="#benchmarks" data-i18n="navBench">识别评测</a></li>
+          <li><a href="#workflows" data-i18n="navWorkflow">应用场景</a></li>
+          <li><a href="#platforms" data-i18n="navPlatform">平台与语种</a></li>
           <li><a href="#download" data-i18n="navDownload">下载与授权</a></li>
         </ul>
       </nav>
@@ -35,126 +35,126 @@
           <button type="button" class="lang-btn" data-lang="zh" aria-pressed="true">中文</button>
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
         </div>
-        <a class="btn btn-primary btn-sm nav-cta-desktop" href="#download" data-i18n="navCta">免费下载 v1.0.0</a>
+        <a class="btn btn-primary btn-sm nav-cta-desktop" href="#download" data-i18n="navCta">下载 v1.0.0-beta1</a>
       </div>
     </div>
   </header>
 
   <main id="main">
-    <!-- Band 1: Hero Section & Interactive Handwritten Proof -->
+    <!-- Band 1: Hero & Interactive Manuscript Comparison -->
     <section id="top" class="hero-band">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <h1 data-i18n="heroTitle">最强专业谱务工作站，<br>搭载最强 OMR 识别引擎。</h1>
+          <h1 data-i18n="heroTitle">面向交响乐团与音乐出版的<br>谱务工作站与光学乐谱识别引擎</h1>
           <p class="hero-lead" data-i18n="heroLead">
-            专为交响乐团谱务、指挥、首席演奏家与音乐学院打造：C++20/Qt6 原生 60fps 深度融合 MuseScore 4.7.8、Rust 毫秒级乐理校验与柏林爱乐级分谱出版套件；无缝衔接 8B 旗舰云端识谱引擎 GracefulOMR Pro，手写乐谱、1890s 百年老印谱与复杂多行总谱一键转为可编辑 MusicXML。
+            丝竹雅韵将原生 60fps 制谱环境（深度融合 MuseScore 4.7.8）、毫秒级 Rust 乐理校验、职业交响乐团分谱出版工作流与高精度光学乐谱识别（OMR）整合于同一桌面端，帮助谱务团队、指挥、首席演奏家与音乐学院将手写手稿、历史印谱及电子总谱高效转化为可登台使用的演出分谱。
           </p>
 
           <div class="hero-cta-row">
-            <a class="btn btn-brass" href="#download">
+            <a class="btn btn-primary" href="#download">
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
-              <span data-i18n="heroPrimaryCta">免费下载工作站（Win / macOS）</span>
+              <span data-i18n="heroPrimaryCta">获取桌面工作站（Win / macOS）</span>
             </a>
-            <a class="btn btn-ghost-dark" href="#benchmarks">
+            <a class="btn btn-secondary" href="#benchmarks">
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h16M8 15v-4m4 4V8m4 7v-6"/></svg>
-              <span data-i18n="heroSecondaryCta">查看 5 项全胜实测数据</span>
+              <span data-i18n="heroSecondaryCta">查看 5 项基准评测报告</span>
             </a>
           </div>
 
           <ul class="hero-spec-list">
-            <li><span class="spec-dot emerald" aria-hidden="true"></span><span data-i18n="heroSpec1"><strong>工作站 GNU GPL v3.0 永久免费</strong>（内置免费离线 HOMR）</span></li>
-            <li><span class="spec-dot" aria-hidden="true"></span><span data-i18n="heroSpec2"><strong>5/5 基准全面碾压内置 HOMR</strong>（手写多行 4.57 倍领先）</span></li>
-            <li><span class="spec-dot emerald" aria-hidden="true"></span><span data-i18n="heroSpec3"><strong>Windows x64 + macOS Apple Silicon</strong> 严格同功能同界面</span></li>
-            <li><span class="spec-dot" aria-hidden="true"></span><span data-i18n="heroSpec4"><strong>10 国音乐学院词典级多语言</strong>（逐词校对 · 零机翻）</span></li>
+            <li><span class="spec-dot emerald" aria-hidden="true"></span><span data-i18n="heroSpec1"><strong>工作站基于 GNU GPL v3.0 开源免费</strong>（含离线 HOMR 基线）</span></li>
+            <li><span class="spec-dot" aria-hidden="true"></span><span data-i18n="heroSpec2"><strong>5 项公开与实战基准综合领先</strong>（手写多行达基线 4.57 倍）</span></li>
+            <li><span class="spec-dot emerald" aria-hidden="true"></span><span data-i18n="heroSpec3"><strong>Windows x64 与 macOS Apple Silicon</strong> 同源一致架构</span></li>
+            <li><span class="spec-dot" aria-hidden="true"></span><span data-i18n="heroSpec4"><strong>10 语种音乐学院术语体系</strong>（10,790 条人工校对词条）</span></li>
           </ul>
         </div>
 
-        <!-- Bilateral Interactive Before / After Real Manuscript Proof Plate -->
+        <!-- Interactive Before / After Real Manuscript Proof Plate -->
         <div class="proof-plate">
           <div class="proof-plate-bar">
             <div class="proof-plate-title">
-              <strong data-i18n="proofTitle">真实手写原稿实测 · 《马思聪 思乡曲》第 1 页</strong>
-              <span data-i18n="proofSub">拖动中轴线，零后处理对比原稿与新加坡云端实时识谱结果</span>
+              <strong data-i18n="proofTitle">手写乐谱识别实测 · 《马思聪 思乡曲》第 1 页</strong>
+              <span data-i18n="proofSub">拖动中轴线，直接对比原始扫描件与云端单次实时推理输出</span>
             </div>
             <div class="proof-mode-toggle" id="proofToggleGroup" role="group" aria-label="对比引擎切换">
               <button type="button" class="proof-mode-btn" id="btnProofPro" aria-pressed="true" data-i18n="proofBtnPro">GracefulOMR Pro</button>
-              <button type="button" class="proof-mode-btn homr-btn" id="btnProofHomr" aria-pressed="false" data-i18n="proofBtnHomr">对比内置 HOMR</button>
+              <button type="button" class="proof-mode-btn homr-btn" id="btnProofHomr" aria-pressed="false" data-i18n="proofBtnHomr">对比离线 HOMR</button>
             </div>
           </div>
 
           <div class="compare-stage" id="compareStage" data-engine="pro">
-            <img class="compare-layer" id="compareRawImg" src="assets/hero-handwritten-raw.webp" alt="马思聪思乡曲第 1 页真实手写小提琴乐谱原稿扫描图" width="960" height="1280" fetchpriority="high" decoding="sync">
+            <img class="compare-layer" id="compareRawImg" src="assets/hero-handwritten-raw.webp" alt="马思聪思乡曲第 1 页手写小提琴乐谱原稿扫描件" width="960" height="1280" fetchpriority="high" decoding="sync">
             <div class="compare-after-wrap" id="compareAfterWrap">
-              <img class="compare-layer" id="compareAfterImg" src="assets/hero-handwritten-pro.webp" alt="GracefulOMR Pro 云端零后处理识别后零报错直接编译的 53 小节乐谱" width="960" height="1280" fetchpriority="high" decoding="sync">
+              <img class="compare-layer" id="compareAfterImg" src="assets/hero-handwritten-pro.webp" alt="GracefulOMR Pro 单次实时识别并零语法错误编译输出的 53 小节可编辑乐谱" width="960" height="1280" fetchpriority="high" decoding="sync">
             </div>
             <div class="compare-divider" aria-hidden="true"></div>
             <div class="compare-handle" aria-hidden="true">
               <svg class="ico" viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg>
             </div>
-            <span class="compare-tag compare-tag-left" data-i18n="proofTagLeft">原始手写扫描稿</span>
+            <span class="compare-tag compare-tag-left" data-i18n="proofTagLeft">手写原稿扫描件</span>
             <span class="compare-tag compare-tag-right" id="proofTagRight" data-i18n="proofTagPro">GracefulOMR Pro · 22.74s</span>
-            <input type="range" class="compare-range" id="compareRange" min="6" max="94" value="50" aria-label="拖动对比原始手写扫描稿与识别结果">
+            <input type="range" class="compare-range" id="compareRange" min="6" max="94" value="50" aria-label="拖动对比手写原稿扫描件与识别输出">
           </div>
 
           <div class="proof-plate-foot">
-            <span id="proofFootText" data-i18n="proofFootPro">单页全行一次通过 · 53 小节 · 167 音符 · 零报错直接编译为可编辑 MusicXML / PDF</span>
-            <span class="proof-verdict-pill" id="proofVerdictPill" data-i18n="proofPillPro">HTTP 200 · 22.74s · 0 语法报错</span>
+            <span id="proofFootText" data-i18n="proofFootPro">整页单次识别通过 · 53 小节 · 167 音符 · 零语法错误直接编译为可编辑 MusicXML / PDF</span>
+            <span class="proof-verdict-pill" id="proofVerdictPill" data-i18n="proofPillPro">HTTP 200 · 22.74s · 0 语法错误</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Band 2: All-5-Benchmark Live Verified Comparison Table -->
+    <!-- Band 2: Five-Benchmark Empirical Evaluation -->
     <section id="benchmarks" class="bench-band">
       <div class="wrap">
         <div class="section-head">
           <div>
-            <h2 data-i18n="benchTitle">五项公开与实战基准，全线实测领先免费 OMR</h2>
+            <h2 data-i18n="benchTitle">多场景光学乐谱识别（OMR）公开基准实测</h2>
             <p data-i18n="benchLead">
-              以下全部数据来自 <strong>阿里云新加坡 FC 3.0 生产节点（FP8 实时推理，零人工后处理）</strong> 与完全独立未见验证集的实跑 JSON 报告；内置免费 HOMR、Audiveris、SMT、OEMER 均在同一验证集与同一严格音符评测器下同台实测。
+              以下成绩均在严格划分的未见测试集上通过统一音符级评测器测得，GracefulOMR Pro 成绩直接采自<strong>阿里云新加坡生产网关（FP8 单次实时推理，无人工修正）</strong>，与内置离线 HOMR、Audiveris、SMT 及 OEMER 在同一基准下同台对照。
             </p>
           </div>
         </div>
 
-        <div class="bench-summary-strip" id="benchKpiStrip" aria-label="关键实测指标摘要">
+        <div class="bench-summary-strip" id="benchKpiStrip" aria-label="关键评测指标摘要">
           <div class="bench-kpi">
-            <div class="bench-kpi-val num">97.41%</div>
-            <div class="bench-kpi-lbl" data-i18n="kpi1">经典未见乐谱 D3 严格音符 F1（编译 100%，超 HOMR +5.49%）</div>
+            <div class="bench-kpi-val num emerald">97.41%</div>
+            <div class="bench-kpi-lbl" data-i18n="kpi1">经典未见乐谱 D3 严格音符 F1（编译通过率 100%，较 HOMR +5.49%）</div>
           </div>
           <div class="bench-kpi">
-            <div class="bench-kpi-val num brass">4.57×</div>
-            <div class="bench-kpi-lbl" data-i18n="kpi2">现代手写与多行总谱领先内置 HOMR（44.81% vs 9.80%）</div>
+            <div class="bench-kpi-val num">4.57×</div>
+            <div class="bench-kpi-lbl" data-i18n="kpi2">未见手写与多行总谱相对内置基线倍率（44.81% vs 9.80%）</div>
           </div>
           <div class="bench-kpi">
-            <div class="bench-kpi-val num">82.52%</div>
-            <div class="bench-kpi-lbl" data-i18n="kpi3">1890s 百年钢琴印谱 OLiMPiC 严格 F1（超 HOMR +3.07%）</div>
+            <div class="bench-kpi-val num emerald">82.52%</div>
+            <div class="bench-kpi-lbl" data-i18n="kpi3">1890s 百年钢琴印谱 OLiMPiC 严格 F1（较 HOMR +3.07%）</div>
           </div>
           <div class="bench-kpi">
-            <div class="bench-kpi-val num brass" data-i18n="kpi4Val">4/4 · 0 幻觉</div>
-            <div class="bench-kpi-lbl" data-i18n="kpi4">NorthStar 负样本门禁 100% 通过，纯文字/空白页零编造音符</div>
+            <div class="bench-kpi-val num" data-i18n="kpi4Val">4/4 · 0 误识</div>
+            <div class="bench-kpi-lbl" data-i18n="kpi4">NorthStar 非乐谱负样本门禁全部通过，纯文字与空白页零虚构音符</div>
           </div>
         </div>
 
         <div tabindex="0" role="region" aria-labelledby="bench-caption" class="table-wrapper">
           <table class="bench-table" id="benchTable">
             <caption id="bench-caption" data-i18n="benchCaption">
-              GracefulOMR Pro（Stage 4.6 线上生产版）与主流免费 OMR 引擎 5 项基准同台实测对照表（左右滑动或键盘滚动查看完整列）
+              GracefulOMR Pro（线上生产版）与主流开源 OMR 引擎在 5 项标准与实战基准中的同台实测数据
             </caption>
             <thead>
               <tr>
-                <th scope="col" data-i18n="thBench">评测基准与场景</th>
+                <th scope="col" data-i18n="thBench">测试基准与谱面类型</th>
                 <th scope="col" class="col-pro" data-i18n="thPro">GracefulOMR Pro (8B)</th>
-                <th scope="col" data-i18n="thHomr">内置免费 HOMR</th>
+                <th scope="col" data-i18n="thHomr">内置离线 HOMR</th>
                 <th scope="col" data-i18n="thAudiveris">Audiveris</th>
                 <th scope="col" data-i18n="thSmt">SMT / OEMER</th>
-                <th scope="col" data-i18n="thVerdict">实测结论</th>
+                <th scope="col" data-i18n="thVerdict">评测表现</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <th scope="row">
                   <span class="mono">D3 disjoint_val</span>
-                  <span class="bench-sub" data-i18n="row1Sub">60 页 · 20 部完全未见古典乐谱</span>
+                  <span class="bench-sub" data-i18n="row1Sub">60 页 · 20 部未见古典乐谱</span>
                 </th>
                 <td class="cell-pro">
                   <span class="score-main">97.41%</span>
@@ -163,58 +163,58 @@
                 <td><span class="score-rival">91.92%</span></td>
                 <td><span class="score-rival">78.14%</span></td>
                 <td><span class="score-rival">15.81% / —</span></td>
-                <td><span class="win-badge" data-i18n="row1Win">全面领先 +5.49%</span></td>
+                <td><span class="win-badge" data-i18n="row1Win">领先基线 +5.49%</span></td>
               </tr>
               <tr>
                 <th scope="row">
                   <span class="mono">stage4_5_modern_hw_val</span>
-                  <span class="bench-sub" data-i18n="row2Sub">120 条零泄露现代手写 + 2–4 行多声部谱</span>
+                  <span class="bench-sub" data-i18n="row2Sub">120 条未见现代手写与 2–4 行多声部谱</span>
                 </th>
                 <td class="cell-pro">
                   <span class="score-main">44.81%</span>
-                  <span class="score-meta" data-i18n="row2ProMeta">语法 100% · 音高时值 55.84% · 4 行谱 67.54%</span>
+                  <span class="score-meta" data-i18n="row2ProMeta">语法 100% · Onset 55.84% · 4 行总谱 67.54%</span>
                 </td>
                 <td><span class="score-rival">9.80%</span></td>
                 <td><span class="score-rival">—</span></td>
                 <td><span class="score-rival">—</span></td>
-                <td><span class="win-badge" data-i18n="row2Win">4.57× 碾压 HOMR</span></td>
+                <td><span class="win-badge" data-i18n="row2Win">基线 4.57×</span></td>
               </tr>
               <tr>
                 <th scope="row">
                   <span data-i18n="row3Name">真实手写《马思聪 思乡曲》P1</span>
-                  <span class="bench-sub" data-i18n="row3Sub">小提琴独奏手抄谱 · 含指法/弓法/演奏记号</span>
+                  <span class="bench-sub" data-i18n="row3Sub">小提琴独奏手抄谱 · 含指法、弓法与演奏记号</span>
                 </th>
                 <td class="cell-pro">
                   <span class="score-main" data-i18n="row3ProMain">22.74s · 53 小节</span>
-                  <span class="score-meta" data-i18n="row3ProMeta">167 音符 · 零后处理直接编译可编辑 MusicXML / PDF</span>
+                  <span class="score-meta" data-i18n="row3ProMeta">167 音符 · 零语法错误直接编译可编辑 MusicXML / PDF</span>
                 </td>
-                <td><span class="score-rival" data-i18n="row3Homr">误判双行钢琴谱且尾段崩坏</span></td>
+                <td><span class="score-rival" data-i18n="row3Homr">误判为双行钢琴谱且尾段缺失</span></td>
                 <td><span class="score-rival">—</span></td>
                 <td><span class="score-rival">—</span></td>
-                <td><span class="win-badge" data-i18n="row3Win">肉眼级完胜</span></td>
+                <td><span class="win-badge" data-i18n="row3Win">整页结构完整还原</span></td>
               </tr>
               <tr>
                 <th scope="row">
                   <span class="mono">OLiMPiC dev</span>
-                  <span class="bench-sub" data-i18n="row4Sub">30 页 1890s 百年钢琴印谱整页扫描</span>
+                  <span class="bench-sub" data-i18n="row4Sub">30 页 1890s 历史钢琴印谱整页扫描</span>
                 </th>
                 <td class="cell-pro">
                   <span class="score-main">82.52%</span>
-                  <span class="score-meta" data-i18n="row4ProMeta">语法 100% · Onset 87.58% · 音高包 93.94%</span>
+                  <span class="score-meta" data-i18n="row4ProMeta">语法 100% · Onset 87.58% · 音高集 93.94%</span>
                 </td>
                 <td><span class="score-rival">79.45%</span></td>
                 <td><span class="score-rival">33.88%</span></td>
                 <td><span class="score-rival">11.12% / 0.33%</span></td>
-                <td><span class="win-badge" data-i18n="row4Win">严格领先 +3.07%</span></td>
+                <td><span class="win-badge" data-i18n="row4Win">领先基线 +3.07%</span></td>
               </tr>
               <tr>
                 <th scope="row">
                   <span class="mono">OMR-NorthStar v0.1</span>
-                  <span class="bench-sub" data-i18n="row5Sub">125 整页（含 600 DPI 超大图）+ 4 项负样本门禁</span>
+                  <span class="bench-sub" data-i18n="row5Sub">125 整页（含 600 DPI 档案级扫描）+ 4 项负样本</span>
                 </th>
                 <td class="cell-pro">
                   <span class="score-main">47.46%</span>
-                  <span class="score-meta" data-i18n="row5ProMeta">老印谱 ALS 42.11% · 手稿 HWM 4.87% · NC-Gate 4/4</span>
+                  <span class="score-meta" data-i18n="row5ProMeta">历史印谱 ALS 42.11% · 手稿 HWM 4.87% · 负样本 4/4</span>
                 </td>
                 <td>
                   <span class="score-rival">46.19%</span>
@@ -225,250 +225,250 @@
                   <span class="bench-sub">ALS 0.09%</span>
                 </td>
                 <td><span class="score-rival">—</span></td>
-                <td><span class="win-badge" data-i18n="row5Win">总分胜出 · ALS +14.89%</span></td>
+                <td><span class="win-badge" data-i18n="row5Win">综合领先 · ALS +14.89%</span></td>
               </tr>
             </tbody>
           </table>
         </div>
 
         <p class="bench-footnote" data-i18n="benchFootnote">
-          评测说明：以上第 2–5 项均为阿里云新加坡生产网关 live HTTP 200 实跑成绩（FP8 实时推理，无离线多采样作弊）；第 1 项为严格划分未见作品验证集 BF16 基准。历史手稿（HWM）在全行业仍是高难领域，GracefulOMR Pro 达 HOMR 的 3.48 倍并结合工作站内嵌原稿像素级疑点校对工作台完成最后一公里精修。
+          评测口径说明：第 2–5 项均为新加坡线上生产网关单次实时推理实测数据（无离线多次采样）；第 1 项为严格独立未见作品集 BF16 基准。针对历史手稿（HWM）这一行业高难场景，GracefulOMR Pro 在取得内置基线 3.48 倍成绩的基础上，配合工作站内置的原稿像素级定位校对台完成人工终审。
         </p>
       </div>
     </section>
 
-    <!-- Band 3: Real-World Orchestral Workflow Walkthroughs -->
+    <!-- Band 3: Five Real-World Orchestral Workflows -->
     <section id="workflows" class="workflow-band">
       <div class="wrap">
         <div class="section-head">
           <div>
-            <h2 data-i18n="wfTitle">五类真实乐团与排练场景，从纸谱到登台全流程实景</h2>
+            <h2 data-i18n="wfTitle">五类核心业务场景实景流程</h2>
             <p data-i18n="wfLead">
-              以下全部界面均为丝竹雅韵 v1.0.0 原生桌面端真实运行截图，无概念渲染图。点击下方工作流标签，查看每个真实任务从输入原稿到最终成品的完整动线。
+              以下界面均采自丝竹雅韵 v1.0.0-beta1 原生桌面端真实运行截图。切换标签即可查阅从纸质/电子输入、人工复核到分谱交付的完整工作流。
             </p>
           </div>
         </div>
 
-        <div class="workflow-tabs-bar" id="wfTablist" focusgroup="tablist nomemory" role="tablist" aria-label="实际使用场景流程切换">
+        <div class="workflow-tabs-bar" id="wfTablist" focusgroup="tablist nomemory" role="tablist" aria-label="业务场景流程切换">
           <button type="button" class="wf-tab" role="tab" id="tab-omr" aria-selected="true" aria-controls="panel-omr" tabindex="0" focusgroupstart data-panel="panel-omr" data-i18n="tabOmr">1. 双引擎识谱与原稿对照</button>
-          <button type="button" class="wf-tab" role="tab" id="tab-rehearsal" aria-selected="false" aria-controls="panel-rehearsal" tabindex="-1" data-panel="panel-rehearsal" data-i18n="tabRehearsal">2. 排练现场精修与 Rust 校验</button>
-          <button type="button" class="wf-tab" role="tab" id="tab-librarian" aria-selected="false" aria-controls="panel-librarian" tabindex="-1" data-panel="panel-librarian" data-i18n="tabLibrarian">3. 柏林爱乐级拆合与分谱出版</button>
-          <button type="button" class="wf-tab" role="tab" id="tab-jianpu" aria-selected="false" aria-controls="panel-jianpu" tabindex="-1" data-panel="panel-jianpu" data-i18n="tabJianpu">4. 多声部简谱互转与矢量导出</button>
-          <button type="button" class="wf-tab" role="tab" id="tab-pit" aria-selected="false" aria-controls="panel-pit" tabindex="-1" data-panel="panel-pit" data-i18n="tabPit">5. 乐池暗夜模式与 10 国语言</button>
+          <button type="button" class="wf-tab" role="tab" id="tab-rehearsal" aria-selected="false" aria-controls="panel-rehearsal" tabindex="-1" data-panel="panel-rehearsal" data-i18n="tabRehearsal">2. 排练现场修订与 Rust 校验</button>
+          <button type="button" class="wf-tab" role="tab" id="tab-librarian" aria-selected="false" aria-controls="panel-librarian" tabindex="-1" data-panel="panel-librarian" data-i18n="tabLibrarian">3. 乐团分谱出版与谱务台</button>
+          <button type="button" class="wf-tab" role="tab" id="tab-jianpu" aria-selected="false" aria-controls="panel-jianpu" tabindex="-1" data-panel="panel-jianpu" data-i18n="tabJianpu">4. 五线谱与简谱双向转换</button>
+          <button type="button" class="wf-tab" role="tab" id="tab-pit" aria-selected="false" aria-controls="panel-pit" tabindex="-1" data-panel="panel-pit" data-i18n="tabPit">5. 乐池暗夜主题与多语言协同</button>
         </div>
 
         <div class="wf-panels-stack">
-          <!-- Panel 1: OMR Intake & Split Compare -->
+          <!-- Panel 1 -->
           <div class="wf-panel" role="tabpanel" id="panel-omr" aria-labelledby="tab-omr" tabindex="0">
             <div class="wf-panel-inner">
               <figure class="wf-media-frame">
-                <img src="assets/wf-01-omr-intake.webp" alt="丝竹雅韵双引擎 AI 识谱面板与左侧高清原稿对照、中央可编辑五线谱同屏工作视图" width="1600" height="900" loading="lazy" decoding="async">
+                <img src="assets/wf-01-omr-intake.webp" alt="丝竹雅韵原稿高清对照窗格与双引擎识谱工作视图" width="1600" height="900" loading="lazy" decoding="async">
                 <figcaption class="wf-media-caption">
-                  <span data-i18n="wf1CapL">原生界面实拍 · 原稿对照 + 中央乐谱 + 双引擎识谱</span>
+                  <span data-i18n="wf1CapL">原生界面实拍 · 原稿高清对照 + 中央乐谱 + 双引擎识谱</span>
                   <span class="mono">PDF / PNG / JPG → MusicXML</span>
                 </figcaption>
               </figure>
               <div class="wf-story">
-                <h3 data-i18n="wf1Title">纸质/手写总谱进谱，低置信度小节直达原稿像素坐标</h3>
+                <h3 data-i18n="wf1Title">原稿对照与乐谱编辑同屏联动，疑点直达扫描像素坐标</h3>
                 <p class="wf-story-lead" data-i18n="wf1Lead">
-                  不再在两个软件之间来回切屏核对扫描件。拖入 PDF 或手机拍摄照片，一键按需选择免费离线 HOMR 或旗舰云端 GracefulOMR Pro，识别完毕直接同屏对照校谱。
+                  将扫描件检视、双引擎光学识谱与人工校对统一至单一视图。导入 PDF 或拍摄原稿后，按谱面复杂度自由切换本地离线 HOMR 或云端 GracefulOMR Pro，并在同屏完成逐小节复核。
                 </p>
                 <ol class="wf-steps">
                   <li>
                     <span class="wf-step-num">1</span>
                     <div>
-                      <strong data-i18n="wf1S1T">按页段选引擎进谱</strong>
-                      <p data-i18n="wf1S1D">清晰打印谱可用免费离线 HOMR；手写谱、老印谱与交响总谱一键启用 GracefulOMR Pro，支持页码范围定向识别。</p>
+                      <strong data-i18n="wf1S1T">按页段灵活选择识别引擎</strong>
+                      <p data-i18n="wf1S1D">清晰现代印谱可直接使用内置免费离线 HOMR；手写乐谱、历史印谱及复杂多行总谱可调用 GracefulOMR Pro，支持按页码范围定向识别。</p>
                     </div>
                   </li>
                   <li>
                     <span class="wf-step-num">2</span>
                     <div>
-                      <strong data-i18n="wf1S2T">红/黄/绿置信度热力图与像素框定位</strong>
-                      <p data-i18n="wf1S2D">每条 GSCORE_UNCERTAIN 疑点直接高亮原稿精准像素框，点击即同步跳转中央乐谱小节，支持缩放、90° 旋转纠偏与逐条放行。</p>
+                      <strong data-i18n="wf1S2T">小节置信度热力图与像素框精准回溯</strong>
+                      <p data-i18n="wf1S2D">每条低置信度疑点（GSCORE_UNCERTAIN）均绑定原稿像素坐标框，点击即可联动跳转中央乐谱小节，支持缩放、90° 旋转纠偏与逐项确认。</p>
                     </div>
                   </li>
                   <li>
                     <span class="wf-step-num">3</span>
                     <div>
-                      <strong data-i18n="wf1S3T">全局 LIFO 撤销/重做与登台清标</strong>
-                      <p data-i18n="wf1S3D">核对完毕一键剥离校对标记，直接进入分谱提取或排练精修，零格式损耗。</p>
+                      <strong data-i18n="wf1S3T">全局统一撤销栈与出版清标</strong>
+                      <p data-i18n="wf1S3D">校对操作与制谱编辑共享全局 LIFO 撤销/重做链路；核对无误后可一键移除校对标记，直接进入分谱排版流程。</p>
                     </div>
                   </li>
                 </ol>
-                <div class="wf-output-bar" data-i18n="wf1Out">输出成果：可编辑标准 MusicXML / .mscz + 原稿留痕校对清单</div>
+                <div class="wf-output-bar" data-i18n="wf1Out">交付产物：可编辑标准 MusicXML / .mscz 与完整校对留痕</div>
               </div>
             </div>
           </div>
 
-          <!-- Panel 2: Rehearsal Editing & Rust Validation -->
+          <!-- Panel 2 -->
           <div class="wf-panel" role="tabpanel" id="panel-rehearsal" aria-labelledby="tab-rehearsal" hidden="until-found">
             <div class="wf-panel-inner">
               <figure class="wf-media-frame">
-                <img src="assets/wf-02-rehearsal-rust.webp" alt="丝竹雅韵电子谱精修面板，显示第 10 小节选区低音谱号转换、pizz. 与 ff 记号写入以及 Rust 2.0 毫秒 0 错误校验结果" width="1600" height="900" loading="lazy" decoding="async">
+                <img src="assets/wf-02-rehearsal-rust.webp" alt="丝竹雅韵排练精修面板，展示选区谱号转换、力度弓法写入与 Rust 2.0 毫秒校验结果" width="1600" height="900" loading="lazy" decoding="async">
                 <figcaption class="wf-media-caption">
-                  <span data-i18n="wf2CapL">原生界面实拍 · 画布选区联动 + Rust 2.0ms 实时乐理校验</span>
+                  <span data-i18n="wf2CapL">原生界面实拍 · 画布选区联动 + Rust 2.0ms 乐理校验</span>
                   <span class="mono">symscore_rs · 0 errors · 2.0 ms</span>
                 </figcaption>
               </figure>
               <div class="wf-story">
-                <h3 data-i18n="wf2Title">排练现场秒级转谱号、移调与记号写入，Rust 2ms 守住零错音</h3>
+                <h3 data-i18n="wf2Title">排练现场实时转谱号、移调与记号修订，Rust 毫秒级守住乐理合规</h3>
                 <p class="wf-story-lead" data-i18n="wf2Lead">
-                  指挥在排练厅临时要求大提琴 11–14 小节转高音谱号、降 B 调单簧管整体移调或统一补写 pizz./ff 时，画布框选即刻直改内存，全程支持原生撤销。
+                  面向排练厅高频改谱需求，所有谱号转换、音程移调与弓法力度批注均在原生乐谱内存中瞬时执行，并支持完整历史撤销与即时校验。
                 </p>
                 <ol class="wf-steps">
                   <li>
                     <span class="wf-step-num">1</span>
                     <div>
-                      <strong data-i18n="wf2S1T">画布选区 / 小节区间 / 排练号三重精准作用域</strong>
-                      <p data-i18n="wf2S1D">直接在五线谱上框选或输入 11-14、B-D，所有变换严格限制在目标声部与小节边界，不伤及相邻乐句。</p>
+                      <strong data-i18n="wf2S1T">画布选区、小节区间与排练号三重作用域</strong>
+                      <p data-i18n="wf2S1D">支持在乐谱画布直接框选或输入 11-14、B-D 区间，精确限定修改边界，避免误改相邻乐段。</p>
                     </div>
                   </li>
                   <li>
                     <span class="wf-step-num">2</span>
                     <div>
-                      <strong data-i18n="wf2S2T">内存直改谱号与音程移调（实测 &lt;40ms）</strong>
-                      <p data-i18n="wf2S2D">支持高音/中音/次中音/低音及 8va/8vb 谱号互转、原音高/八度变换、同步移调号与常用乐团弓法/力度记号一键落谱。</p>
+                      <strong data-i18n="wf2S2T">亚 40ms 内存直改谱号与音程移调</strong>
+                      <p data-i18n="wf2S2D">涵盖高音、中音、次中音、低音及 8va/8vb 谱号转换、八度平移、同步调号移调以及常用弦乐弓法与力度记号快捷落谱。</p>
                     </div>
                   </li>
                   <li>
                     <span class="wf-step-num">3</span>
                     <div>
-                      <strong data-i18n="wf2S3T">原生 Rust 实时校验与排练号快跳</strong>
-                      <p data-i18n="wf2S3D">内置 Rust 校验引擎 2 毫秒扫描整部总谱拍数溢缺、调号冲突与结构异常，点击排练号 [A]–[I] 毫秒级直达。</p>
+                      <strong data-i18n="wf2S3T">内置 Rust 校验引擎与排练号快跳</strong>
+                      <p data-i18n="wf2S3D">symscore_rs 在约 2 毫秒内扫描整部总谱的时值溢缺、调号冲突与结构异常，并支持排练号 [A]–[I] 一键定位。</p>
                     </div>
                   </li>
                 </ol>
-                <div class="wf-output-bar" data-i18n="wf2Out">输出成果：0 乐理错误排练定稿 + 完整历史撤销链路 + 残损 .mxl 自动修复</div>
+                <div class="wf-output-bar" data-i18n="wf2Out">交付产物：经乐理校验的排练定稿与畸形 .mxl 自动容错修复</div>
               </div>
             </div>
           </div>
 
-          <!-- Panel 3: Berlin Philharmonic Librarian Suite -->
+          <!-- Panel 3 -->
           <div class="wf-panel" role="tabpanel" id="panel-librarian" aria-labelledby="tab-librarian" hidden="until-found">
             <div class="wf-panel-inner">
               <figure class="wf-media-frame">
-                <img src="assets/wf-03-librarian-split.webp" alt="丝竹雅韵交响分谱拆合与乐团谱务台面板，含 divisi 分谱、智能翻谱点优化、双面骑马钉页优化与长休止提示音" width="1600" height="900" loading="lazy" decoding="async">
+                <img src="assets/wf-03-librarian-split.webp" alt="丝竹雅韵交响分谱拆合与乐团谱务台面板" width="1600" height="900" loading="lazy" decoding="async">
                 <figcaption class="wf-media-caption">
-                  <span data-i18n="wf3CapL">原生界面实拍 · 总谱拆合 + 柏林爱乐级乐团谱务台</span>
+                  <span data-i18n="wf3CapL">原生界面实拍 · 总分谱拆合与职业交响乐团谱务台</span>
                   <span class="mono">Verso Turn · Duplex · Cue Clefs · Divisi</span>
                 </figcaption>
               </figure>
               <div class="wf-story">
-                <h3 data-i18n="wf3Title">一套内置乐团谱务台，搞定百人交响乐团全部声部出版</h3>
+                <h3 data-i18n="wf3Title">内建职业乐团谱务套件，覆盖大型编制分谱出版全流程</h3>
                 <p class="wf-story-lead" data-i18n="wf3Lead">
-                  不再手动逐份排版 30 个声部。丝竹雅韵把职业交响乐团谱务每日必做的 10 余项高风险手工工序全部固化为一键批处理与差异校验。
+                  将职业交响乐团谱务部在演出季中反复执行的高风险出版工序系统化，减少人工逐份排版带来的翻谱失误与版本错漏。
                 </p>
                 <ol class="wf-steps">
                   <li>
                     <span class="wf-step-num">1</span>
                     <div>
-                      <strong data-i18n="wf3S1T">速度感知偶页翻谱与双面错位装订留白</strong>
-                      <p data-i18n="wf3S1D">自动避开高密度演奏段，在长休止处安排奇数页底翻谱，并按 B4 / 9×12 英寸乐团开本生成镜像骑马钉装订边距。</p>
+                      <strong data-i18n="wf3S1T">速度感知偶页翻谱与镜像双面装订留白</strong>
+                      <p data-i18n="wf3S1D">结合 BPM 与拍号自动计算可翻谱休止窗口，优先在奇数页底安排翻页，并支持 A4 / B4 / 9×12 英寸交响开本镜像骑马钉装订边距。</p>
                     </div>
                   </li>
                   <li>
                     <span class="wf-step-num">2</span>
                     <div>
-                      <strong data-i18n="wf3S2T">历史移调管、无调号铜管与跨音区提示音（Cue Notes）</strong>
-                      <p data-i18n="wf3S2D">自动在 ≥8 小节长休止进入前写入 70% 小音符移调提示音并自动切换提示谱号；支持无音高打击乐高音引导提示。</p>
+                      <strong data-i18n="wf3S2T">历史移调管、无调号铜管与跨音区提示音</strong>
+                      <p data-i18n="wf3S2D">在 ≥8 小节长休止进入前自动写入 70% 移调提示音并按需切换提示谱号，同时支持无固定音高打击乐的高音引导提示。</p>
                     </div>
                   </li>
                   <li>
                     <span class="wf-step-num">3</span>
                     <div>
-                      <strong data-i18n="wf3S3T">首席弓法同步、Divisi/a 2 拆合、Vi-de 跳节与勘误 Diff</strong>
-                      <p data-i18n="wf3S3D">一键将弦乐首席弓法广播至同声部谱，自动合并多小节休止并批量导出全部声部 PDF 与 .mscz。</p>
+                      <strong data-i18n="wf3S3T">首席弓法传递、Divisi 拆合、Vi-de 删节与勘误比对</strong>
+                      <p data-i18n="wf3S3D">一键向同声部分谱广播弦乐首席弓法，支持 div. / a 2 往返拆合、总分谱实音勘误对比及全套分谱 PDF / .mscz 批量导出。</p>
                     </div>
                   </li>
                 </ol>
-                <div class="wf-output-bar" data-i18n="wf3Out">输出成果：可直接进印刷厂双面装订的全套乐团声部 PDF + 交响标准顺序总谱</div>
+                <div class="wf-output-bar" data-i18n="wf3Out">交付产物：可直接送印的双面分谱册 PDF 与标准交响顺序指挥总谱</div>
               </div>
             </div>
           </div>
 
-          <!-- Panel 4: Polyphonic Staff <-> Jianpu & Vector PDF -->
+          <!-- Panel 4 -->
           <div class="wf-panel" role="tabpanel" id="panel-jianpu" aria-labelledby="tab-jianpu" hidden="until-found">
             <div class="wf-panel-inner">
               <figure class="wf-media-frame">
-                <img src="assets/wf-04-jianpu-vector.webp" alt="丝竹雅韵五线谱与简谱双向互转面板，实时生成首调/固定调多声部简谱预览并支持导出 A4 高清矢量 PDF" width="1600" height="900" loading="lazy" decoding="async">
+                <img src="assets/wf-04-jianpu-vector.webp" alt="丝竹雅韵五线谱与简谱双向互转与 A4 矢量 PDF 导出面板" width="1600" height="900" loading="lazy" decoding="async">
                 <figcaption class="wf-media-caption">
-                  <span data-i18n="wf4CapL">原生界面实拍 · 首调/固定调多声部简谱双向互转</span>
+                  <span data-i18n="wf4CapL">原生界面实拍 · 首调与固定调多声部简谱双向互转</span>
                   <span class="mono">Staff ↔ Jianpu · A4 Vector PDF</span>
                 </figcaption>
               </figure>
               <div class="wf-story">
-                <h3 data-i18n="wf4Title">民乐团、合唱团与普及教学：五线谱 ↔ 简谱精准双向转换</h3>
+                <h3 data-i18n="wf4Title">适配民族管弦乐团、合唱团与教学场景的五线谱 ↔ 简谱互转</h3>
                 <p class="wf-story-lead" data-i18n="wf4Lead">
-                  面向民族管弦乐团、合唱团与音乐教学的真实刚需：直接从当前五线谱实时生成首调或固定调简谱，亦支持编辑简谱文本反转为标准五线谱载入画布。
+                  同一份乐谱即可同步服务西洋管弦与简谱使用习惯：由五线谱直接生成规范简谱并导出高清矢量 PDF，亦支持修订简谱草稿反转为五线谱继续编配。
                 </p>
                 <ol class="wf-steps">
                   <li>
                     <span class="wf-step-num">1</span>
                     <div>
-                      <strong data-i18n="wf4S1T">首调 / 固定调双模式一键生成</strong>
-                      <p data-i18n="wf4S1D">自动解析调号、临时升降号、高/低音点、附点、连线与多声部对齐，右侧即时渲染清晰预览并支持放大镜灯箱检视。</p>
+                      <strong data-i18n="wf4S1T">首调与固定调双模式实时渲染</strong>
+                      <p data-i18n="wf4S1D">准确保留调号、临时升降号、高低音点、复附点、连线与多声部纵向对齐，并提供放大灯箱预览核对。</p>
                     </div>
                   </li>
                   <li>
                     <span class="wf-step-num">2</span>
                     <div>
-                      <strong data-i18n="wf4S2T">简谱草稿直编反转标准五线谱</strong>
-                      <p data-i18n="wf4S2D">在草稿框内快速修订或粘贴简谱记谱，一键转为规范五线谱载入中央乐谱画布，继续享受全部编配与播放功能。</p>
+                      <strong data-i18n="wf4S2T">简谱文本编辑反向生成标准五线谱</strong>
+                      <p data-i18n="wf4S2D">可在右侧草稿区直接调整或粘贴简谱记谱，一键回写为标准五线谱载入中央画布，继续使用移调、分谱与播放能力。</p>
                     </div>
                   </li>
                   <li>
                     <span class="wf-step-num">3</span>
                     <div>
-                      <strong data-i18n="wf4S3T">导出 A4 高清矢量简谱 PDF</strong>
-                      <p data-i18n="wf4S3D">纯矢量文字与减时线排版，无论放多大或直接上机印刷都锐利无锯齿。</p>
+                      <strong data-i18n="wf4S3T">A4 纯矢量出版级简谱 PDF 导出</strong>
+                      <p data-i18n="wf4S3D">纯矢量字体与减时线绘制，任意倍率缩放及双面印刷均保持锐利清晰。</p>
                     </div>
                   </li>
                 </ol>
-                <div class="wf-output-bar" data-i18n="wf4Out">输出成果：出版级 A4 矢量简谱 PDF + 可直接回写编辑的标准五线谱</div>
+                <div class="wf-output-bar" data-i18n="wf4Out">交付产物：印刷级 A4 矢量简谱 PDF 与可编辑标准五线谱工程</div>
               </div>
             </div>
           </div>
 
-          <!-- Panel 5: Dark Pit Mode & 10-Language Conservatory UI -->
+          <!-- Panel 5 -->
           <div class="wf-panel" role="tabpanel" id="panel-pit" aria-labelledby="tab-pit" hidden="until-found">
             <div class="wf-panel-inner">
               <figure class="wf-media-frame">
-                <img src="assets/wf-05-dark-pit.webp" alt="丝竹雅韵专业暗夜工作台主题界面，低眩光深灰界面框架搭配清晰乐谱画布，右上角集成 10 国语言下拉选择器" width="1600" height="900" loading="lazy" decoding="async">
+                <img src="assets/wf-05-dark-pit.webp" alt="丝竹雅韵乐池低眩光暗夜工作台主题与多语言切换栏" width="1600" height="900" loading="lazy" decoding="async">
                 <figcaption class="wf-media-caption">
-                  <span data-i18n="wf5CapL">原生界面实拍 · 乐池低眩光暗夜主题 + 实时多语言切换</span>
+                  <span data-i18n="wf5CapL">原生界面实拍 · 乐池低眩光暗夜主题 + 10 语种免重启切换</span>
                   <span class="mono">60fps Qt6 · Dark Studio · 10 Locales</span>
                 </figcaption>
               </figure>
               <div class="wf-story">
-                <h3 data-i18n="wf5Title">乐池暗光不刺眼，10 国乐团成员免重启即时切母语</h3>
+                <h3 data-i18n="wf5Title">低眩光乐池暗夜主题与 10 语种免重启实时切换</h3>
                 <p class="wf-story-lead" data-i18n="wf5Lead">
-                  面向国际交响乐团巡演、后台乐池与夜间改谱：一键切换低眩光暗夜工作台，同时在标题栏直接切换 10 种经过音乐学院专业术语词典逐词校对的界面语言。
+                  兼顾日间桌面校谱与乐池/后台暗光排练环境，并支持跨国乐团与国际巡演团队在不中断当前编辑的前提下即时切换母语界面。
                 </p>
                 <ol class="wf-steps">
                   <li>
                     <span class="wf-step-num">1</span>
                     <div>
-                      <strong data-i18n="wf5S1T">浅色纸质与暗夜舞台双主题一键切换</strong>
-                      <p data-i18n="wf5S1D">深色调界面框架压低后台杂光，保持乐谱纸面清晰易读，长时间夜间校谱不疲劳。</p>
+                      <strong data-i18n="wf5S1T">浅色原典纸面与暗夜舞台双主题</strong>
+                      <p data-i18n="wf5S1D">暗色边框与面板有效降低乐池与后台杂散眩光，同时维持乐谱纸面高对比可读性。</p>
                     </div>
                   </li>
                   <li>
                     <span class="wf-step-num">2</span>
                     <div>
-                      <strong data-i18n="wf5S2T">标题栏 10 国语言免重启热切换</strong>
-                      <p data-i18n="wf5S2D">侧栏面板、对话框、工具提示与系统原生菜单栏同步切换，并联动底层 MuseScore 官方语言包（musescore_*.qm）。</p>
+                      <strong data-i18n="wf5S2T">10 语种免重启热切换并同步系统菜单</strong>
+                      <p data-i18n="wf5S2D">标题栏下拉切换后，全部侧栏面板、对话框、工具提示与系统原生菜单栏及底层 MuseScore 语言包即刻联动更新。</p>
                     </div>
                   </li>
                   <li>
                     <span class="wf-step-num">3</span>
                     <div>
-                      <strong data-i18n="wf5S3T">异常崩溃自动快照恢复</strong>
-                      <p data-i18n="wf5S3D">内置自动保存恢复横幅与诊断日志一键打包，杜绝排练前夜意外丢稿。</p>
+                      <strong data-i18n="wf5S3T">异常退出快照恢复与一键诊断</strong>
+                      <p data-i18n="wf5S3D">内置自动保存恢复横幅、异常转储机制与诊断日志打包导出，保障演出前夕关键编辑的连续性。</p>
                     </div>
                   </li>
                 </ol>
-                <div class="wf-output-bar" data-i18n="wf5Out">输出成果：跨国乐团协作零语言门槛 + 夜间高可靠排练工作台</div>
+                <div class="wf-output-bar" data-i18n="wf5Out">交付产物：适应多语言国际乐团与全天候排练现场的高可靠桌面工作站</div>
               </div>
             </div>
           </div>
@@ -476,58 +476,56 @@
       </div>
     </section>
 
-    <!-- Band 4: Strict Dual-Platform Parity & 10-Language Conservatory Matrix -->
+    <!-- Band 4: Cross-Platform Architecture & 10-Language Conservatory Matrix -->
     <section id="platforms" class="dossier-band">
       <div class="wrap">
         <div class="section-head">
           <div>
-            <h2 data-i18n="platTitle">Windows 与 macOS 严格一致，10 国音乐学院词典级多语言</h2>
+            <h2 data-i18n="platTitle">Windows 与 macOS 同源原生构建，10 语种音乐学院专业术语体系</h2>
             <p data-i18n="platLead">
-              告别“Mac 版阉割功能”或“翻译腔机翻菜单”。两个桌面平台共用同一套 C++20/Qt6/Rust/Python 核心代码，全界面 1,079 条术语均对照德/法/意/英/日/韩/俄/西/繁/简音乐学院权威词典逐词审校。
+              两个桌面平台基于同一套 C++20/Qt6/Rust/Python 工程同源编译，确保跨平台团队在功能逻辑、界面结构与输入输出规范上保持一致；全部 1,079 组界面词条均对照各国音乐学院规范译名逐词校对。
             </p>
           </div>
         </div>
 
         <div class="dossier-split">
-          <!-- Left Dossier Sheet: Windows + macOS Parity -->
           <div class="dossier-sheet">
-            <h3 data-i18n="archTitle">双平台同源原生架构（Win x64 · macOS Apple Silicon）</h3>
+            <h3 data-i18n="archTitle">双平台同源技术架构（Win x64 · macOS Apple Silicon）</h3>
             <p data-i18n="archDesc">
-              除操作系统习惯快捷键（Ctrl vs Cmd）与 macOS 原生顶栏菜单适配外，所有功能模块、UI 动线、谱务算法、输入输出格式与云端/离线识谱能力严格 100% 一致。
+              在遵循各系统操作习惯（如 Ctrl / Cmd 快捷键及 macOS 顶部原生菜单栏）的同时，功能模块、谱务算法、文件格式兼容与识谱工作流在双平台严格对齐。
             </p>
             <dl class="spec-dl">
               <div class="spec-row">
-                <dt data-i18n="sp1K">原生引擎内核</dt>
-                <dd data-i18n="sp1V">C++20 / Qt 6.10.2 原生 60fps 融合 MuseScore 4.7.8 制谱与音频播放内核，无需外装 MuseScore。</dd>
+                <dt data-i18n="sp1K">原生制谱内核</dt>
+                <dd data-i18n="sp1V">C++20 / Qt 6.10.2 原生 60fps 深度融合 MuseScore 4.7.8 制谱与音频播放内核，无需用户另行安装 MuseScore。</dd>
               </div>
               <div class="spec-row">
-                <dt data-i18n="sp2K">高性能计算层</dt>
-                <dd data-i18n="sp2V">内置 Rust（symscore_rs）原生动态库负责毫秒级乐理与图像校验，内嵌独立 Python 谱务引擎。</dd>
+                <dt data-i18n="sp2K">校验与谱务层</dt>
+                <dd data-i18n="sp2V">内置 Rust（symscore_rs）原生二进制库负责毫秒级乐理与图像校验，并内嵌独立 Python 谱务处理引擎。</dd>
               </div>
               <div class="spec-row">
-                <dt data-i18n="sp3K">开箱即用交付</dt>
-                <dd data-i18n="sp3V">Windows 提供免环境单包安装器（.exe）；macOS 提供 Apple Silicon (arm64) 原生包体（.app / .dmg），零依赖双击即用。</dd>
+                <dt data-i18n="sp3K">自包含交付包</dt>
+                <dd data-i18n="sp3V">Windows 提供免环境单包安装器（.exe）；macOS 提供 Apple Silicon (arm64) 原生包体（.app / .dmg），开箱即用。</dd>
               </div>
               <div class="spec-row">
                 <dt data-i18n="sp4K">数据目录规范</dt>
-                <dd data-i18n="sp4V">Windows 遵循 AppData 规范，macOS 遵循 ~/Library/Application Support/GracefulMelody，支持多开隔离与崩溃恢复。</dd>
+                <dd data-i18n="sp4V">Windows 遵循 AppData 规范，macOS 遵循 ~/Library/Application Support/GracefulMelody，支持隔离配置与崩溃恢复。</dd>
               </div>
               <div class="spec-row">
-                <dt data-i18n="sp5K">输入与输出全覆盖</dt>
-                <dd data-i18n="sp5V">输入支持 .mscz / .musicxml / .mxl / PDF / PNG / JPG；输出支持出版级双面分谱 PDF、矢量简谱 PDF、标准 MusicXML、.mscz 与音频。</dd>
+                <dt data-i18n="sp5K">输入输出格式</dt>
+                <dd data-i18n="sp5V">支持 .mscz / .musicxml / .mxl / PDF / PNG / JPG 输入，导出双面分谱 PDF、矢量简谱 PDF、标准 MusicXML、.mscz 与音频。</dd>
               </div>
             </dl>
             <figure class="i18n-proof-figure">
-              <img src="assets/wf-00-main.webp" alt="丝竹雅韵 v1.0.0 完整双平台同源原生工作台界面，左侧 6 栏导航、中央双页乐谱画布、右侧排练精修与 Rust 校验面板" width="1600" height="870" loading="lazy" decoding="async">
-              <figcaption data-i18n="archCap">双平台同源界面实拍：左侧六栏导航、中央 60fps 双页乐谱画布与右侧谱务台在 Win 与 macOS 保持严格一致。</figcaption>
+              <img src="assets/wf-00-main.webp" alt="丝竹雅韵主工作区原生界面实拍" width="1600" height="870" loading="lazy" decoding="async">
+              <figcaption data-i18n="archCap">同源桌面工作区实拍：左侧六栏导航、中央双页乐谱画布与右侧谱务工作台在 Windows 与 macOS 保持统一布局。</figcaption>
             </figure>
           </div>
 
-          <!-- Right Dossier Sheet: 10 Conservatory Languages -->
           <div class="dossier-sheet">
-            <h3 data-i18n="i18nTitle">10 国音乐学院权威术语库（10,790 条逐词校对）</h3>
+            <h3 data-i18n="i18nTitle">10 语种音乐学院术语库（10,790 条校对词条）</h3>
             <p data-i18n="i18nDesc">
-              严格遵循各国交响乐团与音乐学院规范用语——例如德语区统一采用 Partitur / Stimmen / Stichnoten，法语区采用 Partition / Parties séparées / Petites notes，繁体中文严格遵循台湾/香港音乐术语规范（總譜/分譜/移調/譜號）。
+              依据德、法、意、英、日、韩、俄、西及简繁中文音乐学院与交响乐团通用规范审校，确保总谱、分谱、提示音、移调及弓法等专业概念准确贴合当地职业习惯。
             </p>
 
             <div class="lang-matrix" id="langMatrix" aria-label="10 国界面语言术语样例">
@@ -574,87 +572,85 @@
             </div>
 
             <figure class="i18n-proof-figure">
-              <img src="assets/wf-06-multilang-en.webp" alt="丝竹雅韵免重启即时切换英文界面实拍截图，所有谱务按钮、谱号选项与顶部菜单同步切换" width="1400" height="933" loading="lazy" decoding="async">
-              <figcaption data-i18n="i18nCap">原生界面热切换实拍：无需重启软件，标题栏下拉即可秒切 10 国语言并同步底层原生菜单。</figcaption>
+              <img src="assets/wf-06-multilang-en.webp" alt="丝竹雅韵免重启切换英文界面原生实拍" width="1400" height="933" loading="lazy" decoding="async">
+              <figcaption data-i18n="i18nCap">实时语言切换实拍：标题栏下拉即可免重启切换 10 种界面语言，侧栏控件与底层原生菜单同步刷新。</figcaption>
             </figure>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Band 5: Transparent Licensing & Download -->
+    <!-- Band 5: Licensing & Download -->
     <section id="download" class="license-band">
       <div class="wrap">
         <div class="section-head">
           <div>
-            <h2 data-i18n="dlTitle">开源工作站永久免费，旗舰云端识谱按需开通</h2>
+            <h2 data-i18n="dlTitle">清晰的开源与云端服务边界</h2>
             <p data-i18n="dlLead">
-              我们对开源与商业边界保持彻底透明：桌面谱务工作站全部核心功能按 GNU GPL v3.0 永久免费开源；仅有高算力 GPU 成本的云端旗舰 OMR 引擎作为独立服务按次/周期提供。
+              桌面谱务工作站全部核心功能遵循 GNU GPL v3.0 协议永久免费开源；涉及云端 GPU 算力支出的 GracefulOMR Pro 作为独立托管识别引擎按需提供，并向每台设备提供免费试识额度。
             </p>
           </div>
         </div>
 
         <div class="license-grid">
-          <!-- Open-Source Workstation -->
           <article class="edition-panel">
             <div class="edition-top">
-              <h3 data-i18n="edFreeTitle">丝竹雅韵专业谱务工作站 v1.0.0</h3>
-              <span class="edition-price free" data-i18n="edFreeBadge">GNU GPL v3.0 · 永久免费</span>
+              <h3 data-i18n="edFreeTitle">丝竹雅韵桌面工作站 v1.0.0-beta1</h3>
+              <span class="edition-price free" data-i18n="edFreeBadge">GNU GPL v3.0 · 免费开源</span>
             </div>
             <p class="edition-desc" data-i18n="edFreeDesc">
-              100% 本地离线可运行，无功能锁、无水印、无广告弹窗。下载即可使用完整乐团谱务台与免费离线 HOMR 基础识谱。
+              全部制谱、谱务排版、简谱互转与基础光学识谱均可完全离线运行，无功能限制、无水印、无商业弹窗。
             </p>
             <ul class="edition-list">
               <li>
                 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
-                <span data-i18n="edFree1">完整 60fps 融合 MuseScore 4.7.8 制谱、播放与音频导出</span>
+                <span data-i18n="edFree1">完整 60fps 融合 MuseScore 4.7.8 制谱编辑、音频回放与导出</span>
               </li>
               <li>
                 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
-                <span data-i18n="edFree2">全套柏林爱乐级乐团谱务台（拆合、偶页翻谱、双面排版、提示音、弓法同步、勘误 Diff）</span>
+                <span data-i18n="edFree2">完整交响乐团谱务台（分谱拆合、偶页翻谱、双面留白、提示音、弓法传递、勘误比对）</span>
               </li>
               <li>
                 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
-                <span data-i18n="edFree3">多声部五线谱 ↔ 简谱互转 + A4 高清矢量简谱 PDF + Rust 2ms 实时校验</span>
+                <span data-i18n="edFree3">多声部五线谱 ↔ 简谱双向转换、A4 矢量 PDF 导出与 Rust 毫秒级校验</span>
               </li>
               <li>
                 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
-                <span data-i18n="edFree4">内置免费离线 HOMR 基础识谱 + 像素级原稿对照校谱工作台 + 10 国语言</span>
+                <span data-i18n="edFree4">内置免费离线 HOMR 基础识谱、原稿像素对照校对台与 10 国语言界面</span>
               </li>
               <li>
                 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
-                <span data-i18n="edFree5">每台安装设备自动附赠 3 次 GracefulOMR Pro 全功能云端试识额度</span>
+                <span data-i18n="edFree5">每台安装设备默认附赠 3 次 GracefulOMR Pro 全功能云端试识</span>
               </li>
             </ul>
             <div class="edition-actions">
-              <a class="btn btn-brass" href="https://github.com/swy2018/graceful-melody/releases" target="_blank" rel="noopener noreferrer" data-i18n="btnWinDl">下载 Windows x64 安装包</a>
-              <a class="btn btn-ghost-dark" href="https://github.com/swy2018/graceful-melody/releases" target="_blank" rel="noopener noreferrer" data-i18n="btnMacDl">下载 macOS (.dmg)</a>
+              <a class="btn btn-primary" href="https://github.com/swy2018/graceful-melody/releases/tag/v1.0.0-beta1" target="_blank" rel="noopener noreferrer" data-i18n="btnWinDl">下载 Windows x64 安装包</a>
+              <a class="btn btn-secondary" href="https://github.com/swy2018/graceful-melody/releases/tag/v1.0.0-beta1" target="_blank" rel="noopener noreferrer" data-i18n="btnMacDl">下载 macOS (.dmg)</a>
             </div>
-            <p class="privacy-note" data-i18n="edFreeNote">源码与校验哈希同步发布于 GitHub Releases（swy2018/graceful-melody）。</p>
+            <p class="privacy-note" data-i18n="edFreeNote">公开源码、双平台安装包与 SHA-256 校验值均发布于 GitHub（swy2018/graceful-melody）。</p>
           </article>
 
-          <!-- GracefulOMR Pro Cloud Engine -->
           <article class="edition-panel is-pro">
             <div class="edition-top">
-              <h3 data-i18n="edProTitle">GracefulOMR Pro 旗舰云端识谱</h3>
-              <span class="edition-price pro" data-i18n="edProBadge">独立云端服务 · 先试后买</span>
+              <h3 data-i18n="edProTitle">GracefulOMR Pro 云端识别服务</h3>
+              <span class="edition-price pro" data-i18n="edProBadge">独立云端引擎 · 3 次免费试用</span>
             </div>
             <p class="edition-desc" data-i18n="edProDesc">
-              面向手写乐谱、1890s 老印谱、复杂多行钢琴/室内乐与交响总谱的 8B 旗舰视觉-几何识谱引擎。阿里云新加坡节点直连，国内与海外乐团均可稳定访问。
+              面向手写乐谱、历史扫描印本与多行复杂总谱的 8B 视觉-几何融合识谱引擎，部署于阿里云新加坡弹性节点，支持中国大陆及海外乐团稳定直连。
             </p>
-            <div class="tier-strip" id="proTierStrip" aria-label="GracefulOMR Pro 订阅方案">
+            <div class="tier-strip" id="proTierStrip" aria-label="GracefulOMR Pro 授权方案">
               <div class="tier-box">
-                <span class="tier-name" data-i18n="tierDay">天卡（临时加急）</span>
+                <span class="tier-name" data-i18n="tierDay">天卡（临时应急）</span>
                 <span class="tier-val">¥28</span>
                 <span class="tier-note" data-i18n="tierDayNote">24 小时不限页数</span>
               </div>
               <div class="tier-box featured">
-                <span class="tier-name" data-i18n="tierMonth">月卡（演出季主力）</span>
+                <span class="tier-name" data-i18n="tierMonth">月卡（演出季推荐）</span>
                 <span class="tier-val">¥58</span>
                 <span class="tier-note" data-i18n="tierMonthNote">自动发码 · 即买即用</span>
               </div>
               <div class="tier-box">
-                <span class="tier-name" data-i18n="tierYear">年卡（乐团常备）</span>
+                <span class="tier-name" data-i18n="tierYear">年卡（机构常备）</span>
                 <span class="tier-val">¥598</span>
                 <span class="tier-note" data-i18n="tierYearNote">支持最多 2 台设备</span>
               </div>
@@ -662,22 +658,22 @@
             <ul class="edition-list">
               <li>
                 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
-                <span data-i18n="edPro1">5 项权威基准全线领先免费 HOMR（手写多行 4.57×、百年印谱 82.52%、老印谱 ALS +14.89%）</span>
+                <span data-i18n="edPro1">5 项标准及实战基准综合领先内置基线（手写多行 4.57×、历史钢琴印谱 82.52%、老印谱 ALS +14.89%）</span>
               </li>
               <li>
                 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
-                <span data-i18n="edPro2">支持最高 45MP（600 DPI 档案级扫描）直接识别，自动生成小节热力图与像素级疑点框</span>
+                <span data-i18n="edPro2">支持最高 45MP（600 DPI 档案级扫描）直接识别，自动生成小节置信度热力图与像素级疑点锚点</span>
               </li>
               <li>
                 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
-                <span data-i18n="edPro3">工作站内直接输入爱发电激活码即可启用，无需繁琐账号注册</span>
+                <span data-i18n="edPro3">工作站内粘贴爱发电激活码即可启用，无需注册额外云端账号</span>
               </li>
             </ul>
             <div class="edition-actions">
               <a class="btn btn-primary" href="https://afdian.com/a/swy2026" target="_blank" rel="noopener noreferrer" data-i18n="btnAfdian">前往爱发电获取激活码</a>
             </div>
             <p class="privacy-note" data-i18n="edProPrivacy">
-              隐私铁律：仅上传您主动勾选的乐谱页面，返回 MusicXML 后云端服务器立即销毁内存与临时图像，绝不留存、绝不将未出版乐谱用于模型训练。
+              数据安全与零留存承诺：云端仅处理用户主动勾选的乐谱页面，返回 MusicXML 后立即销毁内存与临时图像，不存储任何未出版乐谱，亦不用于模型训练。
             </p>
           </article>
         </div>
@@ -688,13 +684,13 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <div class="footer-brand">
-        <strong data-i18n="footerTitle">丝竹雅韵 · Graceful Melody v1.0.0</strong>
-        <p data-i18n="footerP1">桌面谱务工作站基于 GNU GPL v3.0 协议开源，深度融合 MuseScore 4.7.8 制谱引擎；GracefulOMR Pro 为独立托管闭源云端识谱服务，通过公开 HTTP 协议与工作站解耦通信。</p>
-        <p data-i18n="footerP2">软件名称“丝竹雅韵”致敬《燕云十六声》（Where Winds Meet）中的乐谱演奏与曲谱雅集玩法。</p>
+        <strong data-i18n="footerTitle">丝竹雅韵 · Graceful Melody v1.0.0-beta1 · 苏晚颜软件工作室出品</strong>
+        <p data-i18n="footerP1">作者：Wanyan Su（苏晚颜软件工作室）。桌面谱务工作站依据 GNU GPL v3.0 协议开源，深度融合 MuseScore 4.7.8 制谱引擎；GracefulOMR Pro 为独立托管闭源云端识谱服务，通过公开 HTTP 协议与工作站解耦通信。</p>
+        <p data-i18n="footerP2">名称“丝竹雅韵”源自《燕云十六声》（Where Winds Meet）中的乐谱演奏与曲谱雅集玩法。</p>
       </div>
       <div class="footer-links">
         <a href="https://github.com/swy2018/graceful-melody" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://github.com/swy2018/graceful-melody/releases" target="_blank" rel="noopener noreferrer" data-i18n="footerRel">版本发布</a>
+        <a href="https://github.com/swy2018/graceful-melody/releases/tag/v1.0.0-beta1" target="_blank" rel="noopener noreferrer" data-i18n="footerRel">版本发布</a>
         <a href="https://afdian.com/a/swy2026" target="_blank" rel="noopener noreferrer" data-i18n="footerAfdian">爱发电授权</a>
       </div>
     </div>

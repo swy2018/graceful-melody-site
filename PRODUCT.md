@@ -13,18 +13,18 @@ web
 
 ## Product Purpose
 
-Deliver the world's strongest professional orchestral score librarian workstation paired with the world's strongest optical music recognition (OMR) engine:
+Deliver a professional orchestral score librarian workstation paired with a flagship optical music recognition (OMR) engine, produced by **Wanyan Su Software Studio (苏晚颜软件工作室出品)**:
 - **Graceful Melody Desktop Workstation** (`GNU GPL v3.0`, permanently free & open source, 100% offline-capable): C++20/Qt6 native 60fps shell deeply fused with MuseScore 4.7.8 + native Rust (`symscore_rs`) real-time score/image validation + Berlin Philharmonic Librarian & Conductor Suite + polyphonic Staff ↔ Jianpu conversion + built-in offline free HOMR baseline + pixel-grounded `GSCORE_UNCERTAIN` OMR review workbench with global LIFO undo/redo.
 - **GracefulOMR Pro** (independent closed-source proprietary cloud engine via arms-length `graceful-omr-v1` protocol on Alibaba Cloud Singapore FC 3.0 Serverless GPU, accessible directly from Mainland China and globally): Flagship 8B multimodal OMR with E2 Geometry FPN v4 + I2 geometric verification for handwritten manuscripts, archival 1890s scans, multi-staff systems, and full orchestral scores.
 
 ## Positioning
 
-**最强专业谱务工作站 + 最强 OMR 识别引擎** (The World's Strongest Orchestral Score Workstation + Flagship OMR Recognition Engine).
+**专业谱务工作站 + 旗舰级 OMR 识别引擎** (Professional Orchestral Librarian Workstation + Flagship OMR Engine).
 No existing tool combines a native 60fps MuseScore-fused orchestral librarian workstation (tempo-aware Verso page turns, mirrored duplex gutters, historical crooks, keyless brass, pitched cue clefs, divisi/a 2 round-trip, principal bowing propagation, Vi-de cuts, errata diff, polyphonic Staff ↔ Jianpu) with an in-house 8B vision-geometry OMR engine that handles real handwritten manuscripts and historical prints while mapping uncertain notes directly to original scan pixel coordinates inside the editor.
 
 ## Operating Context
 
-- Bilingual audience: Simplified Chinese (`zh-CN`) and English (`en`), hosted as a static site on GitHub Pages (`https://swy2018.github.io/graceful-melody-site/`) paired with GitHub repository `swy2018/graceful-melody` (currently private until v1.0.0 release approval).
+- Bilingual audience: Simplified Chinese (`zh-CN`) and English (`en`), hosted as a static site on GitHub Pages (`https://swy2018.github.io/graceful-melody-site/`) paired with public GitHub repository `swy2018/graceful-melody` (`v1.0.0-beta1`, authored by `Wanyan Su`).
 - Desktop platforms: Windows x64 self-contained installer + reproducible macOS Apple Silicon `.app` / DMG kit (no separate Python/Rust/Java/MuseScore installation required).
 - Licensing & monetization: Workstation is 100% free (GPL v3.0); GracefulOMR Pro gives every device **3 full free trials**, with paid activation codes sold via official Afdian store (`https://afdian.com/a/swy2026`): Day Pass ¥28 / Month Pass ¥58 / Year Pass ¥598.
 - Privacy boundary: GracefulOMR Pro processes only user-selected score pages and deletes them immediately after returning MusicXML — never retains or trains on unpublished user scores.
@@ -40,7 +40,7 @@ No existing tool combines a native 60fps MuseScore-fused orchestral librarian wo
 
 ## Brand Commitments
 
-- Brand Name: **丝竹雅韵 · Graceful Melody** (originating from the music performance & score collection feature in *Where Winds Meet* / 《燕云十六声》).
+- Brand Name: **丝竹雅韵 · Graceful Melody** (`v1.0.0-beta1`, Author: **Wanyan Su** / **苏晚颜软件工作室出品**, originating from the music performance & score collection feature in *Where Winds Meet* / 《燕云十六声》).
 - Official Brand Logo: `D:\Projects\symphony-score-studio\assets\brand\app_logo.png` (`docs/assets/graceful-icon.png`).
 - Official Licensing Channel: Afdian (`https://afdian.com/a/swy2026`).
 - Tone: Authoritative, empirical, practical for working orchestral musicians and librarians — prove with real scores, real software screens, and measured benchmark numbers, never generic SaaS hype.
